@@ -1,0 +1,6 @@
+services:
+  compendium:
+    build: .
+    ports:
+      - "3456:80"
+    restart: unless-stopped
