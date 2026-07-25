@@ -1,0 +1,3035 @@
+{
+  "name": "Flomple Leagues 6 Task List",
+  "taskType": "LEAGUE_6",
+  "author": "Flomple",
+  "sections": [
+    {
+      "id": "route-section-83d595de-2ad0-4d20-b6d4-67f7ff72b6fd",
+      "name": "Notes",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-d0a9c2d4-13a3-47f2-922a-b50b6cf117b3",
+            "label": "Note",
+            "description": "DO ALL YOUR RANDOM and FORESTRY EVENTS FOR POINTS"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6c75ff0f-793f-4f1c-a1d8-fdd6753055e0",
+            "label": "Note",
+            "description": "When you hit 600 points, unlock your t2 relic. I recommend hotfoot for dad mode"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7b73fd20-d213-4630-b618-f4f5f5b9e599",
+            "label": "Note",
+            "description": "Use bank. Inventory: Gp stack, wooden shield (equipped) bronze sword (equipped)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-930fd4ba-6e14-46f5-9c44-03ded70f3190",
+            "label": "Note",
+            "description": "Run over to Cam Torum (west) and use all the shops"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-de6154a6-d748-49c6-b531-61a925a57b96",
+            "label": "Note",
+            "description": "Bank and bring only pickaxes. Leave Cam Torum and run east to mining spot"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fae3c3c9-e600-4bf7-a328-707a90dfb337",
+            "label": "Note",
+            "description": "Thats it for now! I'll add more when I can."
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-0cedbc13-70c6-4119-97ff-c9adc58fcc5c",
+      "name": "Starting Area",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-e4c7a646-8cff-4f61-9233-912d811bac9d",
+            "label": "Step",
+            "description": "Complete the Leagues Tutorial (Automatic) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c386b8f6-57a3-4107-9aa9-987c4fde12e9",
+            "label": "Step",
+            "description": "Open the Leagues Menu (Automatic) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6713c887-ca09-495a-b89b-8f40885333a0",
+            "label": "Step",
+            "description": "Turn off your run (and back on) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-04c4defe-73b1-454e-b5de-50a796e46fa8",
+            "label": "Step",
+            "description": "Pickpocket a Citizen until lvl 5 thieve for gp (30 gp + 25 gp) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-48dad40c-804d-444f-902d-a96ffb770b63",
+            "label": "Step",
+            "description": "Achieve Your First Level Up [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-939a6628-11b6-4b4c-bd7a-b0e8bf58f188",
+            "label": "Step",
+            "description": "Achieve Your First Level 5 [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-603442ea-0869-49e7-888c-6bf5b842bbab",
+            "label": "Note",
+            "description": "Run south-west and bank everything except dramen staff and wooden shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-de0006fd-0257-4e9f-adba-2f18e681a977",
+            "label": "Step",
+            "description": "Steal some bread. Drop bread, fill inv of cakes. Thieve until 10 (Get more cakes if food needed) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-60987936-ed74-466c-8436-aea5db2290fb",
+            "label": "Step",
+            "description": "Cry near a child [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8fbd3c0d-008b-45bb-bc80-91216131f08f",
+            "label": "Step",
+            "description": "Go south and steal from farmers for 28 coin pouches. Open stack of 28 for task (307 gp) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41396897-194e-4158-920d-8f889ee921b2",
+            "label": "Step",
+            "description": "Achieve Your First Level 10 [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-06c34652-c700-4cc3-9171-81aa374d6caf",
+            "label": "Step",
+            "description": "Run south and do The Ribbiting Tale of a Lily Pad Labour Dispute (very short quest) (10k wc xp!!!) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5d70ef09-dc3c-4b8e-9986-7e46a616ec31",
+            "label": "Step",
+            "description": "Achieve Your First Level 20 [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-9874e9c4-6c3d-4ad2-af4d-c36af40f02ad",
+      "name": "Woodcutting (Auburnvale)",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-7a71ac64-c53e-4987-8822-6d2dc61c6eae",
+            "label": "Step",
+            "description": "Cast Home Teleport [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c9ba0efd-dfc7-45ae-9d52-a5fa0d256419",
+            "label": "Step",
+            "description": "Pet Renu [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6c98fe69-f3b7-4ef6-a033-ce53bd9091ee",
+            "label": "Step",
+            "description": "Bow near a quetzal [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0c1b53f-150e-4da9-befe-6a1e10c79858",
+            "label": "Step",
+            "description": "Travel to Auburnvale [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ad0b7d44-f2c6-4c03-b8bb-f221f8ff1652",
+            "label": "Note",
+            "description": "Use bank. Inventory: Tinderbox, all your gp. Equipped: Dramen staff"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dfb264ec-0da4-4a50-9f3c-97dfe62e18ab",
+            "label": "Note",
+            "description": "Buy a steel axe (200 gp)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-52d144e4-dda1-4b31-a8a1-187bd831b0c1",
+            "label": "Note",
+            "description": "Buy a knife and unlit torch at the Auburnvale general store."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8bc05c6a-f71f-4e28-92d0-71d49d3004eb",
+            "label": "Step",
+            "description": "Light a Torch [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fccc422e-37ee-437e-8849-8b430dbb5cae",
+            "label": "Step",
+            "description": "Admire some beautiful scenery [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41469fad-000d-48c3-b97d-1a2959b2a18e",
+            "label": "Step",
+            "description": "Step onto an Ent trail [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a04c5e9f-79c8-47bf-a982-45e2eb435563",
+            "label": "Note",
+            "description": "Toggle off sending logs to the bank to make next part easier"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dc818178-4256-44ab-a755-38e69b574e8b",
+            "label": "Note",
+            "description": "Walk to just south-west of Nemus Retreat and claim your forestry kit. This allows forestry events to spawn which are all bonus tasks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-59786457-5721-41c4-a852-9284a3bb70c7",
+            "label": "Step",
+            "description": "Pick 6 flax and bank them. Inventory: [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f0aa7097-5aed-4d6b-be98-2bc541045bcd",
+            "label": "Note",
+            "description": "Head back up to Auburnvale and find a dead tree to chop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-238f478f-829a-43af-a612-984e403fcd79",
+            "label": "Step",
+            "description": "Chop Some Logs [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-98ff1386-30fe-4a44-9835-08e5554fb9d5",
+            "label": "Step",
+            "description": "Chop Some Logs With a Steel Axe [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8c99c4b8-417d-4d76-b5be-0f4fff084da4",
+            "label": "Step",
+            "description": "Burn Some Normal Logs [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bbb87293-46ba-4adf-9e71-5b5efafc2818",
+            "label": "Note",
+            "description": "Keep chopping and burning regular logs until 15 fm (12 logs)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2235f2f6-11c1-46d6-9f5a-c5995e30e72e",
+            "label": "Step",
+            "description": "Fletch Some Arrow Shafts [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-687ac146-83ac-47fc-88c1-b4be3fe3e1d5",
+            "label": "Note",
+            "description": "Fletch arrow shafts until lvl 10 (around 47 logs)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ae871797-e42f-4044-afd8-830cda214dbd",
+            "label": "Step",
+            "description": "Achieve your first level 30 (wc) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a565fa4c-e7c1-4d18-93eb-932c451045e7",
+            "label": "Note",
+            "description": "Fletch longbows 10-15 fletching (25 logs)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c0d39fd6-f082-4bbc-aac9-862c2e1bb129",
+            "label": "Note",
+            "description": "Sell longbows to general store and buy mith axe when you have the gp"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41cf1a66-025c-4051-abcd-3b9773319219",
+            "label": "Note",
+            "description": "Chop oak logs and fletch into shafts until you hit level 20 fletching"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-89986fd5-fbaa-407d-8ab6-f185ec30bed0",
+            "label": "Step",
+            "description": "Fletch 1000 arrow shafts [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-78a6789a-d986-4d92-97e3-921eff276611",
+            "label": "Step",
+            "description": "At 20 fletching, Fletch 4 oak shortbows (u) (save these) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-968469bf-1882-41bc-ad7d-c034b2d8166d",
+            "label": "Step",
+            "description": "Burn Some Oak Logs [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3eae20e5-08b9-482c-a443-684ec32a6359",
+            "label": "Note",
+            "description": "Bring knife, axe, 1 oak log, 4 oak shortbows to Ranulph and do 2 minute miniquest"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-02c8c4c5-b9e9-4568-9bd8-e788f9cc3198",
+            "label": "Step",
+            "description": "Complete the Vale totems miniquest (Runelite has quest helper plugin for it!) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-85d18f6a-82dc-4377-ba05-49210cbe2be7",
+            "label": "Step",
+            "description": "Fully decorate an Oak totem in the Auburn Valley [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-58437916-c9cd-4056-a14e-e7d36e556cce",
+            "label": "Note",
+            "description": "Fletch oak shortbows to 24 fletching (sell to general store)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d10c9b42-7214-49b9-ad0d-ed8fb0df2c9d",
+            "label": "Step",
+            "description": "Fletch 25 Oak Stocks (sell to general store) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9619aacf-445a-480b-b2bf-37c3c7b590b6",
+            "label": "Note",
+            "description": "Make Oak longbows 25-35 fletching and sell to store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4b200dc5-7503-4d54-a2d8-fe1d188ebd1e",
+            "label": "Note",
+            "description": "Buy addy axe when you can afford"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-149e7024-c5a4-4698-b666-b61265ea9fb6",
+            "label": "Note",
+            "description": "Turn back on auto-banking of logs. Try to keep track of when you've chopped 150 willows or more"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa257df6-4dd6-424c-9b82-f3a9d3b1eb44",
+            "label": "Step",
+            "description": "Bring 100gp and 1 log to the sawmill and turn Logs Into a Plank (you can drop) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df5564b5-9d6b-411b-968b-5f70b6aacd59",
+            "label": "Note",
+            "description": "Run north of Auburnvale to chop some Willows, by the water"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3305db9e-92e8-440a-a239-fa07a53545d9",
+            "label": "Step",
+            "description": "Fletch a Willow Shortbow (u) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f02d56f0-3019-4238-b9ce-e707815be304",
+            "label": "Note",
+            "description": "Fletch willow shortbows 35-40 (sell to general store) (90 shortbows)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-da753bc2-ae97-427e-b9a0-d5b34d7efeda",
+            "label": "Step",
+            "description": "Chop 100 Willow Logs [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-21cf6035-0960-41ee-ba9b-9411630f1edb",
+            "label": "Step",
+            "description": "Fletch 50 Willow longbow (u) (sell to general store) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d6ebdfc2-c2c5-4e79-b7c6-d4f86355725e",
+            "label": "Step",
+            "description": "Buy and Equip an Elemental Staff (air staff probably best) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9e499e2e-c53a-483b-87ad-5c83278fdd28",
+            "label": "Step",
+            "description": "Obtain a Bird Nest ((not sure exactly when this will happen)) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5476f95a-5410-4304-82a9-ff4d1aaf757b",
+            "label": "Step",
+            "description": "Reach Total Level 100 (start 39) ((not sure exactly when this will happen)) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cff96919-520c-4cd3-a335-c3673b78fc35",
+            "label": "Step",
+            "description": "Achieve Your First Level 40 (woodcut) ((not sure exactly when this will happen)) [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-a41d69d1-de07-429e-95ad-a0c7612a9b1a",
+      "name": "Civitas illa Fortis",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-d5e91c02-311b-4ec2-b885-908520fa28d7",
+            "label": "Note",
+            "description": "Home tele back to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5df1ac5a-342c-40be-a0ac-2f44894167d2",
+            "label": "Step",
+            "description": "Attack a dummy until 5 attack [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5504313e-4478-4837-9827-7d99a8b88893",
+            "label": "Note",
+            "description": "Buy a bronze platebody, platelegs, steel platebody, mithril spear, adamant scimitar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8ac17186-ea76-4788-a22d-2fa32ca63b6f",
+            "label": "Note",
+            "description": "Go east to Fortis Cothon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4e594f5a-0ca6-458d-8230-2daa1dc78aa5",
+            "label": "Note",
+            "description": "Buy a Tyras Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b3e2b9bd-ea20-4c73-bcf8-a767bd48abcb",
+            "label": "Step",
+            "description": "Kill a seagull (start using defence until level 5)(keep bones) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0fcaa9a5-d8f3-47c2-9be2-fcb17858dc12",
+            "label": "Step",
+            "description": "Talk to the Port master north east in the \"Fortis Cothon\" [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba86ef7c-a29e-489a-8bc3-5e08bb94c367",
+            "label": "Note",
+            "description": "Run south and buy some shears and a chisel from the crafting shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa528afc-14e5-47ca-8440-ff4b09f33ee0",
+            "label": "Note",
+            "description": "Use bank. Inventory: Coin stack, a few cakes, bones, small fishing net, tyras helm, steel platebody"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b487cb96-fa5b-4e1c-bc74-247ae7353a4d",
+            "label": "Step",
+            "description": "Talk to a Gladiator inside Colosseum [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c53557cd-b193-41f6-aa1d-c090c630f0f9",
+            "label": "Note",
+            "description": "Leave Colo and run south to mace shop. Buy a steel mace"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1fe7befb-f65f-46c1-9a0f-46855f9fe823",
+            "label": "Step",
+            "description": "Sit emote near a stolen cabbage (dogs) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e81931d8-9584-4f61-b014-3c61615b8227",
+            "label": "Step",
+            "description": "Defeat a Chicken (bury bones, keep raw chicken) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79a4c4e0-451d-4c08-b98c-cbc582e81e8c",
+            "label": "Note",
+            "description": "Run north inside the city to the park to kill some rabbits (by tree icon)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba6f9470-3be6-4bfc-bfb8-c7013b2aa250",
+            "label": "Step",
+            "description": "Defeat 5 Rabbits (use defence until lvl 5)(Pickup raw, bury bones) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-983d92f8-613a-4ef4-8856-fcb1f565f98c",
+            "label": "Step",
+            "description": "Defeat 5 creatures with a mace [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b9cc6cfa-9904-4585-b2e7-ed10f448cfdf",
+            "label": "Step",
+            "description": "Fish a House Key [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4a7da7a-6572-42a1-ad80-1e219bb58bae",
+            "label": "Step",
+            "description": "Bury 6 bones [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9b5cd616-0a27-4ce5-8ea9-073e07f8c522",
+            "label": "Step",
+            "description": "At 5 defence, equip the Tyras helm, and steel platebody for 2 tasks [20 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-60b50e76-1d7a-4e3b-b7fc-328f0c890a9f",
+            "label": "Step",
+            "description": "Cook the 5 rabbits. Burn Some Food is a task [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1b094c8c-d628-4dfa-a14c-6bff1388d339",
+            "label": "Step",
+            "description": "Eat a Rabbit is a task [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3c797915-69a1-4693-9b23-d28caf0c62a6",
+            "label": "Step",
+            "description": "Drink some moon-lite. Buy a cup of tea (keep) buy a stew (keep) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-40ae3cd9-5227-48dd-82ee-6312a2250a09",
+            "label": "Step",
+            "description": "Purchase a Player Owned House at the estate agent [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7ecd10ab-81e1-4c26-a209-9edd556105a5",
+            "label": "Step",
+            "description": "Run south to just east of the altar. Feed a dog some bones [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a1625b71-3366-42cd-860d-ae5d6d1983a7",
+            "label": "Step",
+            "description": "Pet Xolo (should be around the bird bath) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bd533574-2acb-438e-a5fc-0564e69d9b36",
+            "label": "Step",
+            "description": "Drink from a bird bath (You can get poisoned. Eat cakes if so) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3e1da8cc-34a4-490a-b29b-f5141142781a",
+            "label": "Step",
+            "description": "Salute next to a statue of Quoatlos (its a statue beside altar) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6a5ea402-31e1-445b-b81e-f03caba82ffe",
+            "label": "Step",
+            "description": "Activate a prayer near the altar [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-420c52fb-8ac5-45d4-b28e-d389cf643869",
+            "label": "Note",
+            "description": "Buy a bucket from general store north west bazaar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-128c30f2-bdf8-4dd2-8014-144a0e530550",
+            "label": "Step",
+            "description": "Fill bucket up from the water pump inside store. Empty the bucket [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-33e6cc20-bd24-4935-ab58-f83e089e5a4d",
+            "label": "Note",
+            "description": "Buy a white apron and red cape from clothing shop (equip both)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-39c46f93-7561-4e86-86ef-b9bdf2401dca",
+            "label": "Step",
+            "description": "Give Oli some Stew (just to the west of clothing shop) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-efbc6d26-48e2-4240-bab2-9493d0f8ef2b",
+            "label": "Step",
+            "description": "Cook something with an apron (raw chicken) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f3f706ca-9006-4cd2-b7ec-827ffd7d7d44",
+            "label": "Step",
+            "description": "Successfully Cook 5 Pieces of Food (If you burnt too many rabbits/chickens, kill a few more chickens to complete) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-13d20c60-abc9-4961-b8b4-b21d73190109",
+            "label": "Note",
+            "description": "Run south outside the walls to the wheat field. Pick up 6 wheat and drop 5 of them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4223ec39-53cd-4c82-a393-55bec6f4e8dd",
+            "label": "Step",
+            "description": "Defeat a Rat right by the house by the wheat field [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a0fac397-2863-4f16-95b6-13826734ab5c",
+            "label": "Step",
+            "description": "Make some Flour in the windmill (theres a pot on top floor) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b4634f7f-af24-4ea9-bee5-86f17c6f96ac",
+            "label": "Step",
+            "description": "Pick some Sweetcorn from the Field to the west (drop it after) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8810ffd7-75b4-4ad3-9a92-91114f5640d0",
+            "label": "Step",
+            "description": "Pick an onion and eat it (field to west of sweetcorn) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-40372751-7cff-40a4-9b31-8ce1fb518d40",
+            "label": "Step",
+            "description": "Pick 6 cabbages and 6 potatoes (drop all) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b74428e6-6614-4f90-8377-9d60c35bad9a",
+            "label": "Step",
+            "description": "Go to buffalo pen north of the cabbage/potatoes Defeat a Buffalo (cakes for food, or safespot with range if its too tough) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-87230c82-9256-4ab3-9945-b2323ee3b215",
+            "label": "Note",
+            "description": "Buy a rake from farming shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-42faacb7-b023-4590-a89a-49f1db2ac02c",
+            "label": "Step",
+            "description": "Rake a Flower Patch [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a0162c59-9a4a-463f-b071-81b39695ca45",
+            "label": "Step",
+            "description": "Run north to the Dairy Cow icon, and Milk a Buffalo [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-75e21eab-5fe9-4f5e-986e-15c640f2bb54",
+            "label": "Step",
+            "description": "Shear an Alpaca (keep wool) [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-28aed229-2af0-419b-a5ea-d72774ee435c",
+      "name": "Cam Torum",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-02a8ccb9-ac65-4e07-8899-b33179202862",
+            "label": "Step",
+            "description": "Get a haircut [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c4c441fb-2dfe-4178-970d-627c21c63297",
+            "label": "Step",
+            "description": "Trim your beard in Cam torum [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b267f411-69cc-4c36-9264-3e3f2581fc06",
+            "label": "Step",
+            "description": "Buy and eat a slice of Fish Pie (food that heals 6hp task) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af277a27-8094-464a-bb35-1b7df5571e28",
+            "label": "Note",
+            "description": "Buy an iron, steel, mith, and addy pickaxe (for the mining grind). If you have enough gp, buy rune too"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0234deb-aa71-4239-9cec-b85240767a23",
+            "label": "Step",
+            "description": "Buy an iron dagger and equip it [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-502d7ac0-d053-4910-9a69-b4841e13eadd",
+      "name": "Mining",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-0def0cf8-c675-4984-a800-9c746adfa90c",
+            "label": "Step",
+            "description": "Mine 5 Tin Ore [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-39b0db92-1582-4951-981c-d544d790b0f7",
+            "label": "Step",
+            "description": "Smelt a Bronze Bar (Unsure if this auto-completes with hotfoot) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1b5ff13d-0b0d-4153-b879-3f7bd0d7ef64",
+            "label": "Step",
+            "description": "Smelt an Iron Bar (Unsure if this auto-completes with hotfoot) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b2d05680-9413-4ae0-b484-619afcfba64d",
+            "label": "Step",
+            "description": "Mine some Ore With a Steel Pickaxe [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4afe6f73-8bc4-40a2-b07c-f6eac2586eaf",
+            "label": "Step",
+            "description": "Mine 50 Iron Ore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3b3cff08-bc09-4e89-861f-70a53fee7999",
+            "label": "Step",
+            "description": "Smelt a Steel Bar (Unsure if this auto-completes with hotfoot) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f02eed6f-ddfd-4192-856d-89b60c9a24a4",
+            "label": "Note",
+            "description": "If bar auto-smelt doesn't complete tasks, take off Searing boots and save ores and manually use furnace to complete later"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-afb11ddd-0f50-4cfc-8640-5492998fc49a",
+            "label": "Note",
+            "description": "Home tele to Civitas. Bank. Inventory: Cup of tea, best tier pickaxes, dramen staff. Run southeast to Stonecutter Outpost."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f6985732-dfde-4607-84a5-8d429a5c0195",
+            "label": "Step",
+            "description": "Mine some Clay [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9a8a46a2-3ff4-46e8-b09e-ca041024bcd1",
+            "label": "Step",
+            "description": "Mine some coal from Stone cutter outpost [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03c5f9ef-6c7d-43cf-9d98-974f50b3aef6",
+            "label": "Step",
+            "description": "Mine 20 Mithril Ore in the Stonecutter Outpost [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b7f3c151-0bd0-41ea-bb9b-347af38f301c",
+            "label": "Step",
+            "description": "Mine 50 Mithril Ore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-66470a95-e4ed-4f56-86ed-c083e27bbfd9",
+            "label": "Step",
+            "description": "Mine 20 Silver (10 for task, extra 10 for later task) [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-4edb4359-c5b7-4264-ba44-17e203f38fa0",
+      "name": "Aldarin",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9ebb2670-4661-4240-a269-a0aaba8ad3f8",
+            "label": "Step",
+            "description": "Fairy ring to Auburnvale AIS (drink tea for task) then fairy ring to Aldarin CKQ [20 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-240a4885-b8bc-47ab-b2b8-789a0f4b635a",
+            "label": "Step",
+            "description": "Talk to Vineyard foreman. Get barrel from him, collect 4 glistening grapes and give back [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c1594e2b-cc04-41fb-9079-fa0780f3b237",
+            "label": "Note",
+            "description": "Grab gp, bucket and bronze platebody/platelegs from bank"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-42b518f1-da5d-496f-9385-7294d0b3f62d",
+            "label": "Step",
+            "description": "Enter your Player Owned House [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8c1d8e9b-a148-4beb-9ec3-da9266b74ae9",
+            "label": "Step",
+            "description": "Build a Room in Your Player Owned House [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7190faf4-5b24-4ca6-851e-bbb7717e02a6",
+            "label": "Note",
+            "description": "Travel to Sunset coast using boat (Antonia)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-f04bc86a-994a-4bad-883b-7463a55070cb",
+      "name": "Sunset Coast",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-59b08dfa-0175-4a56-98ce-6f7463f6497c",
+            "label": "Step",
+            "description": "Fill a bucket with sand at the Sunset coast [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f32935e1-55d3-4835-aa76-1db85b3475ed",
+            "label": "Step",
+            "description": "Buy bronze full helm. Equip full bronze [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca37ce11-1ad9-467a-8dd3-cbd9f5001b7b",
+            "label": "Step",
+            "description": "Charter a Ship From Sunset Coast to Civitas. Head to bank for bucket, clay [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-d776d00d-21c8-4164-b7c6-b3799eb98d1f",
+      "name": "Clay",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9cfdbdff-6846-42cb-adb7-29899c260442",
+            "label": "Step",
+            "description": "Turn clay into soft clay, then use wheel to make into pot, and use pottery oven [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-a11bbead-9256-46e6-ad9a-f4f5df73017c",
+      "name": "Tal Teklan",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-22b6e711-3737-476e-9d3f-98d637298657",
+            "label": "Note",
+            "description": "Take Quetzle to Tal Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c80cb506-9863-4284-9e60-2b3c1a815070",
+            "label": "Note",
+            "description": "Use bank, furnace, and anvil to:"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88b4d5e4-07ad-47b5-ac5d-d32cf4b13319",
+            "label": "Step",
+            "description": "Smith 150 Iron Arrowtips [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0c43aa42-b1c5-4626-8560-ae6944e77b48",
+            "label": "Step",
+            "description": "Smith 10 Steel bolts (unf) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e450cef-3691-4518-acea-5d1a3cb89fbc",
+            "label": "Step",
+            "description": "Buy an oak, willow, and maple shortbow. Buy 6 iron arrows. Shoot 6 arrows, bank bows [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2786ae9a-3eff-4d3e-afb7-a552a1646254",
+            "label": "Step",
+            "description": "Buy purple dye and dye cape purple [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8ba9396d-29bc-4206-901b-2028b900a290",
+            "label": "Step",
+            "description": "Go onto the western docks and Dance near a bard [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f8930756-cd34-4ab7-aaec-b15f02d7f712",
+            "label": "Step",
+            "description": "Defeat 3 chickens in 6 seconds. (Might not be strong enough yet) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6827a6e6-8de7-464f-acea-faa0d63bbd79",
+            "label": "Note",
+            "description": "Grab gp, an axe, food, and 150 arrow shafts, 150 iron arrow tips from bank"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-ffdd728d-aa0f-4c2e-af93-c4275a735ab6",
+      "name": "Tlati Rainforest",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-f9d5e353-6c6f-4282-8979-36c8b785adcc",
+            "label": "Step",
+            "description": "Witness the gemstone Crab burrow away [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0dff9efa-44ea-461b-9540-64302056534b",
+            "label": "Step",
+            "description": "Defeat a Frog (by entrance of Tonali Cavern) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9646a8f7-e3f7-4bd3-aae5-0806c533a26b",
+            "label": "Step",
+            "description": "Chop a tree in the Tlati Rainforest [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-16b7baab-2b84-40c7-ba5f-c7c31053b1ff",
+            "label": "Step",
+            "description": "Pet the Caique (bird) just south of the statue of ates (north Kastori) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ebddcc1d-2b33-4ac2-b902-1b2bf7ab75f7",
+            "label": "Note",
+            "description": "Buy small and big nets, both fishing rods, harpoon, lobster pot, 1k bait, 1k feathers"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eac16aa4-410c-49ff-8fb9-2f49048badb5",
+            "label": "Step",
+            "description": "Fletch 150 Iron Arrows [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5e8777c1-0f16-4408-a14c-35842ec519b4",
+            "label": "Step",
+            "description": "Travel in Achilka's boat to Tal Teklan [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-118bd3a3-3a13-4d4d-8438-7214b293f757",
+      "name": "Quetzacalli Gorge",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-0a99d18f-a4c8-49dd-8234-a361443c5ae9",
+            "label": "Note",
+            "description": "Quetzle to Quetzacalli gorge"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-12f6b861-2392-4fad-998a-d6d108eca35e",
+            "label": "Step",
+            "description": "Grab wool from bank and spin it into ball of wool [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-1029d3bb-9db4-4e46-b7a7-91e21bd64ebd",
+      "name": "Fishing",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-93c82415-c6f1-4879-b3a8-469f14e1c668",
+            "label": "Note",
+            "description": "Bring all your fishing supplies over to Stonecutter's outpost and start fishing for these tasks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-67b10af4-8e3e-4776-addf-990f9161aef8",
+            "label": "Step",
+            "description": "Catch a Shrimp (small net) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-61705b24-4905-45a1-acd7-420495171024",
+            "label": "Step",
+            "description": "Cook Shrimp [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e4e8c69c-4a35-46f6-9117-d6bcad3b3d21",
+            "label": "Step",
+            "description": "Catch a Herring (fishing rod) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-532103af-ebf7-4625-ab42-67f3d2b16708",
+            "label": "Step",
+            "description": "Catch an Anchovy (small net) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-70b60dc2-0b05-40c2-b4c3-277d66abaf1b",
+            "label": "Step",
+            "description": "Catch 20 mackerel (big net) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4330ef30-2060-435e-bc44-7579ee29a669",
+            "label": "Step",
+            "description": "Obtain a Casket from Fishing (big net) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c5dc8e31-1090-4924-9ebf-1d5b3369f8ef",
+            "label": "Step",
+            "description": "Obtain an old boot from a fishing spot [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4f30da1e-d2f2-48e3-8e69-337f4cee85d3",
+            "label": "Step",
+            "description": "Catch 10 Cod (big net) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c689678f-1b05-471f-9ae4-39c341acc70c",
+            "label": "Note",
+            "description": "Tele to Tal Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6a3f103d-d9d3-4c62-b31a-b161543968db",
+            "label": "Step",
+            "description": "Catch 75 Trout (north east of Tal Teklan [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6f260e4d-b8b6-4076-aa6f-f6656add2694",
+            "label": "Note",
+            "description": "Quetzle to Sunset coast, run south to Cage/Harpoon spots"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-60044870-8f6a-440f-8763-76e8b29c1d88",
+            "label": "Step",
+            "description": "Catch 50 Tuna [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b0960170-ff9a-45f6-829b-a22e31c5875e",
+            "label": "Step",
+            "description": "Catch 100 Tuna [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-611cafee-a261-4f99-88f1-92843e1d4e5f",
+            "label": "Step",
+            "description": "Catch 75 Lobsters [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2c49b870-6fb6-4430-9ee8-caef7727b268",
+            "label": "Step",
+            "description": "Catch 100 Swordfish [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6501c046-8139-478e-b885-d475c35e416a",
+            "label": "Step",
+            "description": "Cook 100 Swordfish [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41fbb779-afce-4cc5-918c-394db6f59d59",
+            "label": "Step",
+            "description": "Cook 50 Tuna [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-eddc3f9d-b944-43a2-9690-4f5eb434b8c1",
+      "name": "Miscellaneous Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-cfccd7fd-a36e-49b6-a4b6-5c2b816d4dda",
+            "label": "Step",
+            "description": "Drink a Strength Potion. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ed67d592-e34c-4674-848b-244ea43b6848",
+            "label": "Step",
+            "description": "Exit civitas via the secret passage. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9445f5af-9dc6-4e03-95de-246c1299ef39",
+            "label": "Step",
+            "description": "Inspect a Green flame, near Salvagers outlook. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3070d637-4a5b-452c-9793-070fc7d119f1",
+            "label": "Step",
+            "description": "Equip enough item to reach a Prayer bonus of 15 or more. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c6fcd8c6-c206-4048-b7d0-18f29573ff12",
+            "label": "Step",
+            "description": "Sacrifice something to Deaths coffer. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8e6878b9-ee63-4286-8043-24f37ab92b61",
+            "label": "Step",
+            "description": "Sell some silk to a silk trader [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-e39bee2e-cdb9-41f1-bb75-0bb1c19ac6d5",
+      "name": "Agility Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-1b5c1098-99eb-4c46-be3d-ac797822442e",
+            "label": "Step",
+            "description": "Complete 10 laps of the Colossal Wyrm Agility Course - Requires: Agility 50 Agility [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ec7d99d1-9854-472c-802e-096b3bf32550",
+            "label": "Step",
+            "description": "Equip an orange. - Requires: 43 agility [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c2a6d76e-cf5b-4ea1-88f9-aaf9d273a7cd",
+            "label": "Step",
+            "description": "Jump on Yama's stepping stones in his League domain 666 times. - Requires: Agility 1 Agility [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-58aebd1c-fe01-4c9c-90cb-fe378c3752ec",
+      "name": "Clue Scroll Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-587440f4-06db-4d83-ba26-2f272b32a406",
+            "label": "Step",
+            "description": "Open a Reward casket for completing an Easy clue scroll. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-70113a6a-1623-442e-bc6f-80195cc3e0f4",
+            "label": "Step",
+            "description": "Open a Reward casket for completing an Elite clue scroll. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-12109213-5d7e-427a-ad6a-e5e9dadfc04f",
+            "label": "Step",
+            "description": "Open a Reward casket for completing a Hard clue scroll. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-320c4e6f-5b08-416c-8497-96c7132dbce6",
+            "label": "Step",
+            "description": "Open a Reward casket for completing a Medium clue scroll. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b4dcd07a-f964-4ce1-8d97-4c2c4f33bc06",
+            "label": "Step",
+            "description": "Obtain 15 unique Collection Log slots. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d4cd5f64-a81a-49fb-bd59-847450fc38e8",
+            "label": "Step",
+            "description": "Open 25 Reward caskets for completing Easy clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ee6789e8-fccc-4c31-9297-43e97305aed5",
+            "label": "Step",
+            "description": "Open 25 Reward caskets for completing Elite clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0d933b71-6be0-4d08-9570-2d74972bd18a",
+            "label": "Step",
+            "description": "Open 25 Reward caskets for completing Hard clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-57eb1546-f459-458d-bcee-67b3a93d63d2",
+            "label": "Step",
+            "description": "Open 25 Reward caskets for completing Medium clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-db2bde43-06c8-497c-8666-30c5f4e76c34",
+            "label": "Step",
+            "description": "Obtain 30 unique Collection Log slots. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cacdd30e-5f73-481a-a47c-c0145067deae",
+            "label": "Step",
+            "description": "Obtain 5 unique Collection Log slots. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e2aeb7bd-6770-4d3a-8a8d-b25860cf6b5e",
+            "label": "Step",
+            "description": "Obtain 50 unique Collection Log slots. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-216f8cf4-0bf5-49af-b62d-b3b92df02f2b",
+            "label": "Step",
+            "description": "Open 75 Reward caskets for completing Easy clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b307133d-f5de-4fe8-89cd-a13560b72901",
+            "label": "Step",
+            "description": "Open 75 Reward caskets for completing Medium clue scrolls. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-30348332-d916-45c6-8b3b-6f8a7223c9fd",
+            "label": "Step",
+            "description": "Burn some logs that have been coloured with a firelighter. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-752ad647-333e-4740-bf1b-6573b56a6503",
+            "label": "Step",
+            "description": "Eat some Purple Sweets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df5dc9ad-0300-41a1-9f02-cca3229347e6",
+            "label": "Step",
+            "description": "Equip a Trimmed Amulet. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-58bbc4ad-a36e-4082-96e7-a968c4a7f7de",
+            "label": "Step",
+            "description": "Equip either a Black Platebody, some Black Platelegs or a Black Full Helm. - Requires: Defence 10 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7a45ab3e-592a-4d74-b034-9f3b736fa8b3",
+            "label": "Step",
+            "description": "Fill 15 slots in the Hard Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e8cf9ead-1ce0-4958-8379-c94d95a30e05",
+            "label": "Step",
+            "description": "Fill 20 slots in the Easy Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a254b2fa-f659-461b-90ba-894bd0e3a603",
+            "label": "Step",
+            "description": "Fill 20 slots in the Medium Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-460e21f6-fb42-4114-aff4-72feadc54050",
+            "label": "Step",
+            "description": "Fill 3 slots in the Elite Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3764eede-d95a-4b2d-aeba-47b8d705aa55",
+            "label": "Step",
+            "description": "Fill 3 slots in the Hard Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c0228fff-ee73-4c11-b792-3d0f7657946b",
+            "label": "Step",
+            "description": "Fill 5 slots in the Easy Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-552a35e5-6e6e-4aa4-8117-393ff863e8af",
+            "label": "Step",
+            "description": "Fill 5 slots in the Medium Clue section of the Collection Log. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f47d400d-4d8f-4a83-8c0f-9d81191c504c",
+            "label": "Step",
+            "description": "Gain 10 unique items from Easy Clue Scroll Reward Caskets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3ba80b48-d3ba-45d2-9e34-622232df9fac",
+            "label": "Step",
+            "description": "Gain 10 unique items from Medium Clue Scroll Reward Caskets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-16903269-bf83-4aca-bf5f-c6a711a55712",
+            "label": "Step",
+            "description": "Gain 20 unique items from Hard Clue Scroll Reward Caskets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f938ce45-6d02-4172-a234-019d611337ac",
+            "label": "Step",
+            "description": "Gain 35 unique items from Easy Clue Scroll Reward Caskets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-916cc165-b945-400f-a98e-9c5667078bf3",
+            "label": "Step",
+            "description": "Gain 5 unique items from Hard Clue Scroll Reward Caskets. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5a582499-eb97-4113-bf76-a4b529b3e033",
+            "label": "Step",
+            "description": "Gain a unique item from a Hard Clue Scroll Reward Casket. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41d04679-0b8c-4ca6-a2d0-26783147908c",
+            "label": "Step",
+            "description": "Gain a unique item from a Master Clue Scroll Reward Casket. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-30ffb2e7-a2d7-430b-955d-26778151c9ae",
+            "label": "Step",
+            "description": "Gain a unique item from a Medium Clue Scroll Reward Casket. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4fca16c8-b03d-4360-bfd5-02392dd60eee",
+            "label": "Step",
+            "description": "Gain a unique item from an Easy Clue Scroll Reward Casket. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-37c004a6-bfab-400b-83c9-6c92b3bf7316",
+      "name": "Colosseum Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-2eaf2996-bd84-4aa7-95a5-c7c5d023fe03",
+            "label": "Step",
+            "description": "Complete Wave 1 of Fortis Colosseum. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca86fcab-5f44-46ff-8b8d-3454597c0737",
+            "label": "Step",
+            "description": "Complete Wave 12 of Fortis Colosseum. [200 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-dc9b0140-a649-4f8f-a4cd-5de4ce966ff1",
+      "name": "Combat Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-e47cdc90-90a0-437b-9d60-d2eef9fdce20",
+            "label": "Step",
+            "description": "Equip any Mithril weapon. - Requires: Attack 20 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03cc8a68-229a-4700-879a-5997a335ade5",
+            "label": "Step",
+            "description": "Equip any Adamant weapon. - Requires: Attack 30 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0f1ebac4-4bc7-4184-bfbf-44499acff908",
+            "label": "Step",
+            "description": "Kill the Hueycoatl in Varlamore. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7c541fc-e498-4285-8717-7e5efa42894d",
+            "label": "Step",
+            "description": "Bury some wyrm bones near a Wyrm skeleton. - Requires: Slayer 62 Slayer [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0ca4f33b-e716-4ac6-8893-fcd175c1176a",
+            "label": "Step",
+            "description": "Bury either some Wyvern Bones or some Dragon Bones. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-53e704d0-6f92-4e61-af24-d26e0b75be92",
+            "label": "Step",
+            "description": "Defeat a Guard in Varlamore underground. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-40a6de04-4d87-4721-95f1-6a821955c66e",
+            "label": "Step",
+            "description": "Defeat a Hill Giant"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-50cb7c9e-23fe-4efd-b83c-21bf4a724451",
+            "label": "Step",
+            "description": "Defeat an Oryx in the Avium Savannah with melee. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3e56cedf-e2b1-4482-a168-945afbe42efe",
+            "label": "Step",
+            "description": "Defeat a Scorpion with a mithril spear as the final hit. - Requires: Attack 20 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-da975763-35e6-47a0-b3ae-f31e130438e2",
+            "label": "Step",
+            "description": "Defeat a thief. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c924c997-9374-4e9b-aed2-cb863757627c",
+            "label": "Step",
+            "description": "Defeat an Icefiend in Varlamore. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bc0dfb18-834d-4319-ac77-a3b08f5e74c1",
+            "label": "Step",
+            "description": "Defeat Awakened Vardorvis. [200 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7302497d-142c-450e-8420-de8e687ac5b0",
+            "label": "Step",
+            "description": "Defeat the Hueycoatl in Varlamore. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3a4fbd24-b96f-4b18-aa9d-9abffd68200d",
+            "label": "Step",
+            "description": "Defeat the Moons of Peril. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e11bd20e-f5e2-4954-a9df-295c63ffefba",
+            "label": "Step",
+            "description": "Defeat the Moons of Peril 10 times. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-81b4dd48-53ea-441d-bd82-03331cc2704f",
+            "label": "Step",
+            "description": "Defeat the Moons of Peril 25 times. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7c5e0c68-8918-42d2-8ec5-16b7f8256888",
+            "label": "Step",
+            "description": "Equip an Adamant Platebody, a Adamant Full Helm and either some Adamant Platelegs or an Adamant Plateskirt. - Requires: Defence 30 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-024736ab-10c0-4022-ad3e-054497601395",
+            "label": "Step",
+            "description": "Equip any Rune weapon. - Requires: Attack 40 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a31577d9-fb57-42d8-95f3-213fbe1458fe",
+            "label": "Step",
+            "description": "Equip a Willow Shield. - Requires: Defence 30 Defence , Fletching 42 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-96c96f85-31b2-432e-9f08-6f9f799a4533",
+            "label": "Step",
+            "description": "Equip a Yew Shortbow. - Requires: Ranged 40 Ranged [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-630d0e9f-b769-4d4a-b79d-4dc248045973",
+            "label": "Step",
+            "description": "Equip either an elemental battlestaff or an elemental mystic staff. - Requires: Magic 30 Magic , Attack 30 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3a8c91d6-3150-424e-893c-3293677af6b2",
+            "label": "Step",
+            "description": "Equip any piece of armour from the Blood, Frost, or Eclipse moon set. - Requires: Defence 50 Defence  and one of Strength 75 Strength , Magic 75 Magic , or Ranged 75 Ranged [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-84c7ac6c-fca7-4b26-9844-11212ce93471",
+            "label": "Step",
+            "description": "Equip Avernic treads. - Requires: Defence 80 Defence , Magic 80 Magic ,Ranged 80 Ranged , Strength 80 Strength [200 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e9b7a41a-44ff-424b-956f-95cdc0e8f9cf",
+            "label": "Step",
+            "description": "Equip the Earthbound tecpatl. - Requires: Attack 55 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2ee31705-b75d-4e19-b53a-3de203eea302",
+            "label": "Step",
+            "description": "Equip the Glacial temotli. - Requires: Slayer 48 Slayer , Attack 55 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0ce6dad8-0a63-4b5b-b3e9-b30143d2f8f6",
+            "label": "Step",
+            "description": "Equip the Sulphur blades. - Requires: Attack 55 Attack [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-21e4f796-be9a-48cd-b18f-3c4f192fed99",
+            "label": "Step",
+            "description": "Obtain a gem drop from a Gorak. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-72c8eb8c-40fc-4ca8-b66d-40cc39a04b5d",
+            "label": "Step",
+            "description": "Kill 1 unique Echo Boss. [80 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bbe22b06-efc0-4c6e-8049-33b1b4bcd93a",
+            "label": "Step",
+            "description": "Kill 2 unique Echo Bosses. [80 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b96a150a-b4ae-4f31-ad9c-22fba2ba1512",
+            "label": "Step",
+            "description": "Kill 3 unique Echo Bosses. [80 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-06be7753-0f11-42ca-9c35-18cc466bbc01",
+            "label": "Step",
+            "description": "Kill 4 unique Echo Bosses [200 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7acc927-384f-4681-8e69-d51139be066c",
+            "label": "Step",
+            "description": "Perform any special attack. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c399b965-639b-4450-b63e-61cafd6ca968",
+            "label": "Step",
+            "description": "Reach Combat Level 25. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca9c1af4-260b-4a9c-b7d0-ba983db5bc2a",
+            "label": "Step",
+            "description": "Reach Combat Level 50. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5097ed60-c542-4cd7-8a68-64cd1269ab2e",
+            "label": "Step",
+            "description": "Reach Combat Level 50. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f5350ed1-08e7-4ba2-a320-60e31083dd63",
+            "label": "Step",
+            "description": "Reach Combat Level 75. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5a60110e-02ee-4523-8a84-73d058f4d5cc",
+            "label": "Step",
+            "description": "Scrape some blue dragonhide. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7b41876a-744e-47d8-a055-e4522f042a99",
+            "label": "Step",
+            "description": "Defeat a fully grown jaguar without taking any damage from it [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-00c652d5-074a-4510-8574-71173f12c35b",
+      "name": "Construction Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-470e9be8-54a4-4a4e-8f91-6dc60c21b63b",
+            "label": "Step",
+            "description": "Build a Mahogany Portal in a Portal Chamber in your Player Owned House. - Requires: Construction 65 Construction [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-62578c63-dd3b-45a4-a86a-8582c0d87d07",
+            "label": "Step",
+            "description": "Build an Oak Larder in a Kitchen in your Player Owned House. - Requires: Construction 33 Construction [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-04c515cb-55c1-4fc7-a721-99a9f6019d10",
+            "label": "Step",
+            "description": "Build a Medium STASH unit and fill it with the relevant items. - Requires: Construction 42 Construction [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a20b5029-e6e9-4452-ae41-67e56f52035d",
+            "label": "Step",
+            "description": "Successfully land a hoop on a stick in the PoH minigame. - Requires: Construction 30 Construction [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2d9a6491-f24b-4082-a6f6-4df6c137016b",
+            "label": "Step",
+            "description": "Redecorate your player Owned house. - Requires: Construction 10 Construction [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-3bd93388-63f1-46e0-8492-550df4e857db",
+      "name": "Cooking Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-a3cab628-f664-4d61-9add-0c3bb70ff5d0",
+            "label": "Step",
+            "description": "Make a Meat Pizza - Requires: Cooking 45 Cooking [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-ff0f492f-c9f4-4204-b0f5-01b41ff58e53",
+      "name": "Crafting Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-8d18a00c-d9dc-4139-b25b-b0bff9c1738e",
+            "label": "Step",
+            "description": "Craft 20 Silver items using Silver bars [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e52a82ae-e06f-4869-85d6-e0711a3122c1",
+            "label": "Step",
+            "description": "Craft a Sapphire amulet. - Requires: Crafting 24 Crafting [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e47b22f4-5f04-4177-9abe-0712ad990559",
+            "label": "Step",
+            "description": "Craft an Emerald Ring. - Requires: Crafting 27 Crafting [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f3d0aa4d-80a5-4f5c-ad04-0324f4c9fc44",
+            "label": "Step",
+            "description": "Craft Leather chaps - Requires: Crafting 18 Crafting [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1a0e1a2f-5616-450e-9701-e17f885b4b3d",
+            "label": "Step",
+            "description": "Create a Green d'hide shield. - Requires: Crafting 62 Crafting [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1bf10ecf-8ef0-4546-a2a0-0ada8a8bede2",
+            "label": "Step",
+            "description": "Cut a Ruby - Requires: Crafting 34 Crafting [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d554b694-df3f-46f6-a22a-7fa70a6e7878",
+            "label": "Step",
+            "description": "Equip a Blue Dragonhide Body, some Blue Dragonhide Chaps and some Blue Dragonhide Vambraces. - Requires: Ranged 50 Ranged , Defence 40 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-404aac62-6e90-469b-9675-63394c4a473f",
+            "label": "Step",
+            "description": "Equip a Red Dragonhide Body, some Red Dragonhide Chaps and some Red Dragonhide Vambraces. - Requires: Ranged 60 Ranged , Defence 40 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fbafb30e-de7e-40ab-9737-49b2b8c7d9b9",
+            "label": "Step",
+            "description": "Successfully Cut a Red Topaz. - Requires: Crafting 16 Crafting [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-f87a15e2-5e30-498e-bc98-728c0098120a",
+      "name": "Farming Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9d934496-c0ce-4f49-b73d-1388e240a053",
+            "label": "Step",
+            "description": "Check the health of any Fruit Tree you've grown. - Requires: Farming 27 Farming [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-54760a3a-5a77-4870-8069-0e8ea429fdae",
+            "label": "Step",
+            "description": "Check the health of any regular Tree you've grown - Requires: Farming 15 Farming [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-71bc087d-6055-44d7-a540-f30f1d10ca14",
+            "label": "Step",
+            "description": "Harvest an Ranarr Weed from any Herb patch. - Requires: Farming 32 Farming [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-2fc9155f-b898-40d7-ab92-05652d16acf2",
+      "name": "Forestry Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-85b2e6df-eaeb-4ab4-a518-e564b2f1eb62",
+            "label": "Step",
+            "description": "Chop some Rising Roots spawned via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0275039d-e5d6-4f22-851f-77cc66a65bea",
+            "label": "Step",
+            "description": "Complete the Flowering Bush event spawned via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-76f5cf3c-8cb7-4776-84a5-edf94ef5959c",
+            "label": "Step",
+            "description": "Complete the Pheasant event spawned via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-996d45dd-d9f3-4ffd-90f5-21920d0e2467",
+            "label": "Step",
+            "description": "Complete the Ritual event spawned via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-74b39105-897a-45fe-97de-36186c8855e8",
+            "label": "Step",
+            "description": "Complete the Struggling Sapling event spawned via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0e3e3121-fd56-44e2-9182-429ba567c7d0",
+            "label": "Step",
+            "description": "Equip the Forestry Basket. - Requires: Woodcutting 75 Woodcutting , Smithing 75 Smithing [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1da53357-0c37-42f0-b0b9-e741f312f3a3",
+            "label": "Step",
+            "description": "Give an entling a haircut via Forestry. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6dc09094-2620-4870-9944-56c2bc84bd4e",
+            "label": "Step",
+            "description": "Have the Forestry leprechaun send something to your bank. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-0b23c356-1d13-4af4-8fe0-5a2ba5714709",
+      "name": "Herblore Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-0cf66da7-93f4-4c9f-bc94-e3b45b480201",
+            "label": "Step",
+            "description": "Clean 15 Grimy Tarromin. - Requires: Herblore 11 Herblore [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5c8602e8-202a-46bc-9ee3-713b4a714505",
+            "label": "Step",
+            "description": "Clean 25 Grimy Guam Leafs. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-57514b60-c808-4c20-82ec-13175d8003c4",
+            "label": "Step",
+            "description": "Clean 50 Grimy Cadantine. - Requires: Herblore 65 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a60c208a-fc45-44be-91a7-8ac30f9f5acc",
+            "label": "Step",
+            "description": "Clean 50 Grimy Ranarr Weed. - Requires: Herblore 25 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-34e74429-9619-4a60-b2ca-b8cf313ac105",
+            "label": "Step",
+            "description": "Clean a Grimy Avantoe. - Requires: Herblore 48 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-451bca80-c9f6-4fb8-9424-acd890757d72",
+            "label": "Step",
+            "description": "Clean a Grimy Guam. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7ecb93a6-6113-499a-9af7-bfb7a09105b6",
+            "label": "Step",
+            "description": "Create a Guthix Rest Tea. - Requires: Herblore 18 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9ed605de-82e1-41ad-afdf-b6265495d530",
+            "label": "Step",
+            "description": "Create an Antipoison. - Requires: Herblore 5 Herblore [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-85f18e61-5568-4b9a-bc8a-8ab1e5eb3617",
+            "label": "Step",
+            "description": "Equip a piece of Alchemists outfit from the Mixology shop. - Requires: Herblore 60 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a49aab15-e905-4975-b94a-67e54bd1abd6",
+            "label": "Step",
+            "description": "Make 20 Stamina Potions. - Requires: Herblore 77 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-12b71979-edb4-419e-9dbb-dd8cab98621f",
+            "label": "Step",
+            "description": "Make 30 Prayer Potions. - Requires: Herblore 38 Herblore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4ad71021-8dec-4e4a-b96d-53cc3326cb78",
+            "label": "Step",
+            "description": "Make any 4 dose potion using an Amulet of Chemistry. - Requires: Magic 27 Magic , Crafting 34 Crafting [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-455b9732-b1bd-4736-8951-e4d348bbdc88",
+            "label": "Step",
+            "description": "Make an Attack Potion. [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-84d16ab8-2e65-46cd-95b9-866f4d4fc942",
+      "name": "Hunter Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-85221c8b-ac6e-4493-82d6-9efc70d8fc8a",
+            "label": "Step",
+            "description": "Build a Quetzal Landing Site. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-979662c5-1997-415e-aac7-245803b8bddf",
+            "label": "Step",
+            "description": "Catch 50 Implings in Puro-Puro. - Requires: Hunter 17 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d57292fa-47a1-44da-84a9-6e02050b9f6d",
+            "label": "Step",
+            "description": "Catch a Baby Impling. - Requires: Hunter 17 Hunter [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a3b56b06-8485-4814-8955-603c1538461d",
+            "label": "Step",
+            "description": "Catch any butterfly - Requires: Hunter 15 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a9c28aec-ecb2-4cdf-8b0c-e149a1702ed7",
+            "label": "Step",
+            "description": "Catch an Embertailed jerboa. - Requires: Hunter 39 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-56943bbb-3bd8-48c8-b7b8-8fd5a4e9f62a",
+            "label": "Step",
+            "description": "Catch a Pyre fox. - Requires: Hunter 57 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-480fcbf0-25e0-41a1-b582-22e735fdd6a4",
+            "label": "Step",
+            "description": "Catch either a Swamp Lizard or any kind of Salamander. - Requires: Either Hunter 29 Hunter  (Morytania Morytania), Hunter 47 Hunter  (Desert Desert), Hunter 59 Hunter  (Kandarin Kandarin, Hunter 67 Hunter  (Wilderness Wilderness), Hunter 79 Hunter  (Varlamore Varlamore✓) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cba1be8e-f9c6-4bb7-b779-852a9b23b9e9",
+            "label": "Step",
+            "description": "Complete 10 Hunter Rumours. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-61fa28bb-79d8-4004-a47a-65a5b1d1f8b0",
+            "label": "Step",
+            "description": "Complete 25 Hunter Rumours. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b1083686-b62c-4cbf-8119-a07ba547088a",
+            "label": "Step",
+            "description": "Complete a Hunter Rumour. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-65ce5b40-6e52-4d7b-829f-3eb182a16e2f",
+            "label": "Step",
+            "description": "Create a Quetzal Whistle. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-19083ee5-2b8a-40f9-94fc-9ebf6d41fa1e",
+            "label": "Step",
+            "description": "Enter a dark cave in varlamore, near the Hunter Guild. - Requires: Hunter 46 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7991f68d-f51c-4ffc-991e-78715df60d53",
+            "label": "Step",
+            "description": "Equip any piece of any Mystic robe set. - Requires: Magic 40 Magic , Defence 20 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d611a5ce-bad7-4625-a01e-b9cb6988ad26",
+            "label": "Step",
+            "description": "Snare 15 Tropical Wagtails - Requires: Hunter 19 Hunter [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4d519bd3-a428-4df4-a182-da6765ee8f89",
+            "label": "Step",
+            "description": "Snare 5 Crimson Swifts [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d380948a-18dd-425c-8f71-d3556f109c54",
+            "label": "Step",
+            "description": "Catch any bird with a Bird Snare. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f0a45110-b835-47f0-bed7-510f7c49298c",
+            "label": "Step",
+            "description": "Snare a Bird 20 times. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b0bc96d2-8396-464c-8a0b-f6d371a0b7bc",
+      "name": "Imp Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-de4c8b0e-67ef-42e7-8561-ca685420796c",
+            "label": "Step",
+            "description": "Defeat an Imp in the Kastori basement in Varlamore. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c793827c-c2c1-4cd8-a0bf-612ee0390669",
+            "label": "Step",
+            "description": "Defeat an Imp with an earth spell. - Requires: Magic 9 Magic [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8a737763-6b2d-4508-98eb-4f8ccc46d643",
+            "label": "Step",
+            "description": "Scatter some Ashes in Yama's lair. [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-e076fe0a-c58a-4b4c-8497-c478fd863781",
+      "name": "Magic Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-db518b40-c982-4a79-be8a-85df5ceffddd",
+            "label": "Step",
+            "description": "Cast an Earth Blast Spell - Requires: Magic 53 Magic [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e6a8eef3-aae4-4cac-93bb-c2294e90dbb6",
+            "label": "Step",
+            "description": "Cast the Low Level Alchemy spell - Requires: Magic 21 Magic [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3b4a7edb-4a4d-420a-bf53-7fa586790e44",
+            "label": "Step",
+            "description": "Chop any kind of logs using a Rune Axe. - Requires: Woodcutting 41 Woodcutting [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-80c21301-29bc-42cd-ad72-e48a308acef0",
+            "label": "Step",
+            "description": "Cast the High Level Alchemy spell to convert an item into 500 coins or more - Requires: Magic 55 Magic [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b5901b24-f710-4d0d-a6c3-bca7fa405618",
+            "label": "Step",
+            "description": "Teleport to Civitas illa Fortis using the standard spellbook. - Requires: Magic 54 Magic [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9840e82c-3e79-49bd-8114-ffeee454f3de",
+            "label": "Step",
+            "description": "Cast any teleport spell that uses Law Runes. - Requires: Magic 25 Magic , or Magic 6 Magic  with Kourend Kourend, or Grimoire [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-07d08cdd-52fa-49cf-b456-3b0c551022d2",
+      "name": "Additional Mining Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-ad37a1fd-60ed-46d3-adf8-cf523fd60b32",
+            "label": "Step",
+            "description": "Defeat a Scorpion with a Mithril Spear [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-305d1b77-66c9-4ac1-a19a-736201fed20a",
+            "label": "Step",
+            "description": "Break down 10 Calcified deposits. - Requires: Mining 41 Mining [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3dccf8d3-2be9-4192-8f9e-7e4efac8dd0c",
+            "label": "Step",
+            "description": "Mine 250 Blessed Bone Shards (at 41 mining)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cbf5bd2c-3bcc-4fc0-8ce6-528ef55f75f1",
+            "label": "Step",
+            "description": "Mine any ore using a Rune Pickaxe. - Requires: Mining 41 Mining [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4f5c328-9840-4941-a399-74ae8d9da1b6",
+            "label": "Step",
+            "description": "Use an Anvil to smith 250 Mithril bolts (unf) - Requires: Smithing 53 Smithing [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-61bc6501-fd25-41e3-9cfd-9f9180156754",
+            "label": "Step",
+            "description": "Use an Anvil to smith a Steel 2h sword. - Requires: Smithing 44 Smithing [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9113bb2c-a9a8-4a35-914a-c51b1650f3bd",
+            "label": "Step",
+            "description": "Teleport to Cam Torum using a Calcified Moth. - Requires: Mining 41 Mining [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b47e0407-d17c-4d73-8ee3-0708d78230ec",
+      "name": "Passive Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-188593cf-6a59-4ec9-b1bb-64c87c5d1236",
+            "label": "Step",
+            "description": "Reach level 50 in any skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e8780e3f-bb4d-480a-9c8e-7c94f50a5d4c",
+            "label": "Step",
+            "description": "Reach level 60 in any skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-861a9503-ad35-4e1e-abd0-7229a996a665",
+            "label": "Step",
+            "description": "Obtain any kind of clue geode whilst Mining a rock. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7dc41090-987f-4c43-8839-b714eeb29609",
+            "label": "Step",
+            "description": "Obtain any kind of gem whilst Mining a rock. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f6c1f02f-c9d9-45b6-8ee0-b6c2dbb8f3a0",
+            "label": "Step",
+            "description": "Reach level 10 in every skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-912b30b2-d756-4a39-9984-e058b76bf19a",
+            "label": "Step",
+            "description": "Reach level 20 in every skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d8e74050-d6fe-4c4a-876e-ca71cd762baa",
+            "label": "Step",
+            "description": "Reach level 30 in every skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e78fcfa5-9c39-45de-9956-21bccdb3dfab",
+            "label": "Step",
+            "description": "Reach level 5 in every skill. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-90cff176-5742-4008-9608-972db8c6d6e8",
+            "label": "Step",
+            "description": "Reach a Total Level of 250. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c708b612-3407-410e-805f-61ade1ef29f6",
+            "label": "Step",
+            "description": "Reach Total Level 666. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-66d711a6-2b6f-44da-85e9-a8beb2dd9bde",
+            "label": "Step",
+            "description": "Reach a Total Level of 750. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-dacea48a-5cc7-4c4e-9fda-a6cd28f1650c",
+      "name": "Potato Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-bc0c2f0d-1c51-4991-975e-eb0ab755e48e",
+            "label": "Step",
+            "description": "Make a potato with butter - Requires: Cooking 39 Cooking [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-31f0330f-336a-4ae6-b39a-8097b619da37",
+            "label": "Step",
+            "description": "Use a churn to make some butter. - Requires: Cooking 38 Cooking [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-54c176ac-4520-44af-95f2-178d6bea8009",
+      "name": "Prayer Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-62c5ca78-d91e-4d14-a896-5350507c37df",
+            "label": "Step",
+            "description": "Activate Smite in your prayer book - Requires: Prayer 52 Prayer [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2d975e18-9add-49d1-a27a-d7b7438233c7",
+            "label": "Step",
+            "description": "Use the Protect from Melee Prayer. - Requires: Prayer 43 Prayer [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-86a6576c-98d9-45be-8dc1-53308dd07a70",
+      "name": "Quest Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-0ae2fd2f-a0d3-4336-8199-7309533f5909",
+            "label": "Step",
+            "description": "Activate all statues of ates. - Requires: Quest points Death on the Isle [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-24d174f4-e583-42f3-ab87-6897a0c53e41",
+            "label": "Step",
+            "description": "Complete the Quest pointsAt First Light  quest. - Requires: Hunter 46 Hunter , Herblore 30 Herblore , Construction 27 Construction [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e820130b-3ca8-4a4f-929e-66f971d68970",
+            "label": "Step",
+            "description": "Complete Death on the Isle . - Requires: Thieving 34 Thieving , Agility 32 Agility [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e3e4df49-7dfa-414a-a387-b0c12a60819b",
+            "label": "Step",
+            "description": "Complete Meat and Greet . [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-699fe487-9816-42c8-bef0-ef6e6d752413",
+            "label": "Step",
+            "description": "Complete the Quest pointsShadows of Custodia  quest. - Requires: Slayer 54 Slayer , Fishing 45 Fishing , Construction 41 Construction , Hunter 36 Hunter [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1ef1854a-df58-412e-b237-86778d085147",
+            "label": "Step",
+            "description": "Defeat 10 Frost Crabs. - Requires: Quest pointsThe Heart of Darkness , Mining 55 Mining , Thieving 48 Thieving , Slayer 48 Slayer , Agility 46 Agility , [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bab59ca8-9eec-46f4-98c1-706c565bc79c",
+            "label": "Step",
+            "description": "Defeat a Dire Wolf in Varlamore. - Requires: Partial completion of Quest points Meat and Greet [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-398f46f7-e47b-4840-8233-4998a820ae0f",
+            "label": "Step",
+            "description": "Defeat the Amoxliatl in Varlamore. - Requires: Quest pointsThe Heart of Darkness , Mining 55 Mining , Thieving 48 Thieving , Slayer 48 Slayer , Agility 46 Agility , [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5f6e64b7-08ac-4d45-a6c5-d873a614c63d",
+            "label": "Step",
+            "description": "Hold an egg in your hands. - Requires: Quest points Scrambled! [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e4a2d558-1e4c-4a3f-9ed2-137f6915e8b7",
+            "label": "Step",
+            "description": "Equip the Pendant of ates. - Requires: Slayer 48 Slayer [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-bdb7cb3d-08b1-4232-a154-31a9d6174e17",
+      "name": "Random Event Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-8b796406-4dee-468b-990f-35441d3a3e37",
+            "label": "Step",
+            "description": "Make the Sandwich lady quite cross with you. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1bf9997a-95e6-4721-b5fa-8a4fd9182719",
+            "label": "Step",
+            "description": "Complete the Evil Bob random event. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ae0d96af-aa09-4d5c-9b26-19bc884c6960",
+            "label": "Step",
+            "description": "Complete Quest pointsThe Heart of Darkness  quest. - Requires: Mining 55 Mining , Thieving 48 Thieving , Slayer 48 Slayer , Agility 46 Agility [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-87cd09be-788f-4708-abb6-1666fb0eb0db",
+            "label": "Step",
+            "description": "Complete the Maze random event. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6351c91b-a478-4bbe-a3f7-cdbb077759f0",
+            "label": "Step",
+            "description": "Complete the Pillory random event [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9808af97-ce5d-4717-806a-ec6697ba821b",
+            "label": "Step",
+            "description": "Complete the Pinball random event [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7db3df73-a04e-4671-bde2-cb93883d0265",
+            "label": "Step",
+            "description": "Complete the Postie Pete random event. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2673173c-7130-45ab-a6df-c99918071277",
+            "label": "Step",
+            "description": "Complete the Prison Pete random event. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d94a2393-182e-4d49-b45b-8a77dbc62c7d",
+            "label": "Step",
+            "description": "Complete the Surprise Exam random event. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ce683cb7-13e3-4ccf-af52-a552d4171990",
+            "label": "Step",
+            "description": "Equip a piece of Beekeeper's Outfit. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-649ce870-71b5-4a52-b58b-a89e01c7e7cf",
+            "label": "Step",
+            "description": "Equip a piece of Camouflage outfit. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1d9e2751-7f15-4c6a-9337-1f74a753fc3f",
+            "label": "Step",
+            "description": "Equip a piece of Hueycoatl armour. - Requires: Crafting 86 Crafting , Ranged 70 Ranged , Defence 40 Defence [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6e94a7da-2bfd-4858-b6c5-87f52ed19a20",
+            "label": "Step",
+            "description": "Equip a piece of Mime Outfit. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7416d1d4-633c-4746-adc9-e16e7d55cbec",
+            "label": "Step",
+            "description": "Equip a piece of Zombie Outfit. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-34d09edc-0127-4ab0-9adf-f5b7de78fd7b",
+            "label": "Step",
+            "description": "Obtain a Kebab from any random event [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5e1b1bf0-a401-4ad6-8f3b-70a8f218196a",
+            "label": "Step",
+            "description": "A boat is a boat, but the mystery box could be anything, even a boat! [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f5a6b0d1-5f81-489f-a807-2ef0672a8534",
+            "label": "Step",
+            "description": "Trade a herb with Jekyll for a potion. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-cd33df1e-d787-40fb-b07e-292c4bef6590",
+      "name": "Runecrafting Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-840aca94-15f2-4a5d-87a8-4cb6e4ceadf7",
+            "label": "Step",
+            "description": "Use Runecrafting Altars to craft 200 essence into runes of any type. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5bb3401b-0455-4799-bd01-1bdf436470d6",
+            "label": "Step",
+            "description": "Use a Runecrafting Altar to craft any type of combination rune. - Requires: Runecraft 6 Runecraft [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9d591dee-f3bc-4a87-9a95-f2458500d3ec",
+            "label": "Step",
+            "description": "Fill a Large Pouch with Essence. - Requires: Runecraft 50 Runecraft [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b5407a61-8372-43d9-8a15-14152ba4c53e",
+      "name": "Slayer Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-12edd9c4-a43f-49cc-84a1-d2279a8b6a84",
+            "label": "Step",
+            "description": "Complete 1 Slayer Task. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2474d00d-8e3d-41ab-be46-463fde085716",
+            "label": "Step",
+            "description": "Defeat 25 Superior slayer monsters. - Requires: Slayer 5 Slayer [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a7118d7a-51ba-446b-8abb-b185f705ead4",
+            "label": "Step",
+            "description": "Defeat 75 Superior slayer creatures - Requires: Slayer 5 Slayer [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-18315827-9b86-4c24-950a-242cff0209c9",
+            "label": "Step",
+            "description": "Defeat a Superior slayer creature. - Requires: Slayer 5 Slayer [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fe9f21b4-2fec-4c64-82a3-5b0d655c4741",
+            "label": "Step",
+            "description": "Fletch either some Broad Arrows or some Broad Bolts. - Requires: Fletching 52 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03debcbe-a31b-4beb-9cb7-982ca903669d",
+            "label": "Step",
+            "description": "Slay 250 creatures whilst on a Slayer Task. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b583a69f-a15b-4be8-aca8-3b8681d72609",
+      "name": "Thieving Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-b58b655f-ec4d-4b54-86f9-66b092d8d009",
+            "label": "Step",
+            "description": "Open a stack of Coin Pouches and obtain at least 800 Coins. - Requires: Thieving 40 Thieving  (can be completed at lower levels depending on luck when pickpocketing NPCs with variable coin amounts) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9cbbddfc-5584-493f-b66d-ff5360f6c6e1",
+            "label": "Step",
+            "description": "Pay an Urchin for Information in the Stealing Valuables minigame. - Requires: Thieving 50 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-89975ac8-2fcb-497c-8195-d2673615937a",
+            "label": "Step",
+            "description": "Pickpocket a Knight of Varlamore 20 times. - Requires: Thieving 55 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dd1b82bd-cc7c-49e2-b62c-4973cf74ecbc",
+            "label": "Step",
+            "description": "Successfully pickpocket from a Master farmer. - Requires: Thieving 38 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79bfeb55-3bad-46d6-b711-71bfcf40bda5",
+            "label": "Step",
+            "description": "Steal 100 Valuables. - Requires: Thieving 50 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fbaf71ed-4b23-4020-b94a-6555e1270b2f",
+            "label": "Step",
+            "description": "Steal 15 House Keys. - Requires: Thieving 50 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-aabd042e-380d-40a5-a51a-e9c3333a0fd6",
+            "label": "Step",
+            "description": "Steal 25 Valuables. - Requires: Thieving 50 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fbd83c3e-ab70-499d-b778-0c29c6052c6a",
+            "label": "Step",
+            "description": "Steal a House Key. - Requires: Thieving 50 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f5c5aec2-aa5d-43ca-83e6-951c1c1c959b",
+            "label": "Step",
+            "description": "Steal from the Fortis Spice Stall. - Requires: Thieving 65 Thieving [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d58fb028-39fd-475a-b188-1a496b805c2f",
+            "label": "Step",
+            "description": "Successfully pickpocket a Citizen 10 times in a row without failing. [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-3654fd11-63e0-4809-a1f6-a165c351e8ff",
+      "name": "Auburn Vale Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-6a12e9fb-8acf-4cf5-8a19-efca08a942af",
+            "label": "Step",
+            "description": "Exchange an Ent seed with an Ent. [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-faa28d45-744d-4eea-b227-39926e52aac8",
+            "label": "Step",
+            "description": "Fully decorate an Maple totem in the Auburn Valley. - Requires: Fletching 50 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4508c43-1068-4af5-9e6a-19f381de4c46",
+            "label": "Step",
+            "description": "Fully decorate a Willow totem in the Auburn Valley. - Requires: Fletching 35 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e2297796-22bb-4085-b47f-39a12f4ac815",
+            "label": "Step",
+            "description": "Fully decorate an Oak totem in the Auburn Valley. - Requires: Fletching 20 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c1cd3f8c-f264-4d78-8a4a-b799c58e7559",
+            "label": "Step",
+            "description": "Make a Greenman statue. - Requires: Fletching 53 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d07b296b-4263-4353-97b5-fdfdfc6d44ef",
+            "label": "Step",
+            "description": "Store some bowstrings inside a bowstring spool. - Requires: Fletching 20 Fletching [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-greenman-mask-equip",
+            "label": "Step",
+            "description": "Equip a Greenman mask. - Reward from Vale Totems (purchase from Ranulph's offering shop with Offerings of the vale) [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b82fceb4-7bf5-4d2d-970e-4a259014d441",
+      "name": "Additional Woodcutting Tasks",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-81d6cdb5-8eb9-41c2-ad17-74d4227fac6d",
+            "label": "Step",
+            "description": "Burn 100 Willow Logs [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e94a63c0-e547-46e0-aeb0-398873c1b6d0",
+            "label": "Step",
+            "description": "Burn 25 Maple Logs [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1c7257cb-351b-4a07-80eb-ebc9f2f9207f",
+            "label": "Step",
+            "description": "Fletch 25 Maple longbow (u) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4575f79c-3bd3-4529-8fe2-eea7c746cfe0",
+            "label": "Step",
+            "description": "Chop 50 Maple Logs. - Requires: Woodcutting 45 Woodcutting [30 pts]"
+          }
+        }
+      ]
+    }
+  ]
+}

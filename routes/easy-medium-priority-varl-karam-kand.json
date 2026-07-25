@@ -1,0 +1,470 @@
+{
+  "name": "Easy+Medium Priority - Varl/Karam/Kand (Completion% Order)",
+  "taskType": "LEAGUE_6",
+  "author": "Claude Code",
+  "build": "Crystal Blessing Air/Smoke Mage",
+  "regions": "Varlamore + Karamja + Kandarin",
+  "sections": [
+    {
+      "id": "section-notes",
+      "name": "Notes",
+      "items": [
+        {
+          "customItem": {
+            "id": "note-priority",
+            "label": "Note",
+            "description": "Tasks ordered HIGH completion% first within each section. Plugin auto-checks completed tasks - scroll past greyed-out ones. Each section is geographic cluster for Shortest Path efficiency."
+          }
+        },
+        {
+          "customItem": {
+            "id": "note-skill-checks",
+            "label": "Note",
+            "description": "SKILL CHECKS: Wild Kebbit needs Hunter 23, Catch Snowy Knight needs Hunter 35, Thieving 35 for Ardougne Market, Agility 60 for Seers Agility Course. If within 5 levels of any req, train first for max efficiency."
+          }
+        }
+      ]
+    },
+    {
+      "id": "section-general-easy",
+      "name": "General Easy (99-55%) - Do First",
+      "items": [
+        { "taskId": 14662 },
+        { "taskId": 14445 },
+        { "taskId": 14740 },
+        { "taskId": 14733 },
+        { "taskId": 14729 },
+        { "taskId": 15108 },
+        { "taskId": 14780 },
+        { "taskId": 14757 },
+        { "taskId": 14755 },
+        { "taskId": 13530 },
+        { "taskId": 14668 },
+        {
+          "taskId": 15355,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 14753 },
+        { "taskId": 14441 },
+        { "taskId": 14454 },
+        { "taskId": 13887 },
+        { "taskId": 14658 },
+        { "taskId": 14665 },
+        { "taskId": 13582 },
+        { "taskId": 14772 },
+        { "taskId": 15114 },
+        { "taskId": 14666 },
+        { "taskId": 13906 },
+        {
+          "taskId": 14756,
+          "location": { "x": 1560, "y": 3116, "plane": 0 }
+        },
+        {
+          "taskId": 14774,
+          "location": { "x": 1560, "y": 3116, "plane": 0 }
+        },
+        { "taskId": 14797 },
+        { "taskId": 14453 },
+        { "taskId": 14664 },
+        { "taskId": 15094 },
+        { "taskId": 14932 },
+        {
+          "taskId": 14818,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14782,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        { "taskId": 14247 },
+        { "taskId": 14798 },
+        { "taskId": 14942 },
+        { "taskId": 15365 },
+        { "taskId": 15353 },
+        { "taskId": 14949 }
+      ]
+    },
+    {
+      "id": "section-varlamore-easy",
+      "name": "Varlamore Easy (87-28%) - Remaining",
+      "items": [
+        { "taskId": 14514 },
+        { "taskId": 14493 },
+        { "taskId": 14519 },
+        { "taskId": 14528 },
+        { "taskId": 14503 },
+        {
+          "taskId": 14489,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14495,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 14531 },
+        { "taskId": 14538 },
+        { "taskId": 14510 },
+        { "taskId": 14504 },
+        {
+          "taskId": 14511,
+          "location": { "x": 3247, "y": 6051, "plane": 0 }
+        },
+        {
+          "taskId": 13629,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        { "taskId": 14509 },
+        {
+          "taskId": 14513,
+          "location": { "x": 1415, "y": 2974, "plane": 0 }
+        },
+        { "taskId": 14533 },
+        {
+          "taskId": 13625,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14507,
+          "location": { "x": 1560, "y": 3116, "plane": 0 }
+        },
+        {
+          "taskId": 14487,
+          "location": { "x": 1653, "y": 3103, "plane": 0 }
+        },
+        { "taskId": 14518 },
+        { "taskId": 14529 },
+        { "taskId": 14872 },
+        { "taskId": 14535 },
+        { "taskId": 6807 },
+        {
+          "taskId": 14527,
+          "location": { "x": 1514, "y": 2971, "plane": 0 }
+        },
+        {
+          "taskId": 14512,
+          "location": { "x": 1342, "y": 3150, "plane": 0 }
+        },
+        { "taskId": 14492 },
+        { "taskId": 14506 },
+        { "taskId": 14530 },
+        {
+          "taskId": 14871,
+          "location": { "x": 1512, "y": 9544, "plane": 1 }
+        },
+        {
+          "taskId": 14671,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        {
+          "taskId": 14870,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 13634 },
+        { "taskId": 13631 },
+        { "taskId": 13627 },
+        { "taskId": 13633 },
+        {
+          "taskId": 14534,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 14517 }
+      ]
+    },
+    {
+      "id": "section-kandarin-easy-gnome",
+      "name": "Kandarin Easy - Gnome Stronghold + Village",
+      "items": [
+        {
+          "taskId": 14479,
+          "location": { "x": 2465, "y": 3489, "plane": 0 }
+        },
+        {
+          "taskId": 14482,
+          "location": { "x": 2504, "y": 3191, "plane": 0 }
+        },
+        {
+          "taskId": 14835,
+          "location": { "x": 2474, "y": 3435, "plane": 0 }
+        },
+        {
+          "taskId": 14532,
+          "location": { "x": 2465, "y": 3489, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-brimstail",
+            "label": "Task",
+            "description": "Brimstail Rune Essence Mine teleport [Easy 10pts] - No req. Right-click Brimstail in Gnome Stronghold cave."
+          },
+          "location": { "x": 2409, "y": 3418, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-poison-chalice",
+            "label": "Task",
+            "description": "Drink a Poison Chalice [Easy 10pts] - No req. Buy from Blurberry Bar in Gnome Stronghold."
+          },
+          "location": { "x": 2465, "y": 3489, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-fire-giant",
+            "label": "Task",
+            "description": "Defeat a Fire Giant in Kandarin [Easy 10pts] - No req. Fire giants under Gnome Stronghold (Brimstail's cave) or Waterfall Dungeon."
+          },
+          "location": { "x": 2413, "y": 9424, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-visit-gnome-village",
+            "label": "Task",
+            "description": "Visit the Tree Gnome Village [Easy 10pts] - No req. Enter the maze SW of Ardougne."
+          },
+          "location": { "x": 2504, "y": 3191, "plane": 0 }
+        }
+      ]
+    },
+    {
+      "id": "section-kandarin-easy-catherby-seers",
+      "name": "Kandarin Easy - Catherby, Seers, Fishing Guild",
+      "items": [
+        {
+          "taskId": 14475,
+          "location": { "x": 2654, "y": 3412, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-pick-wheat",
+            "label": "Task",
+            "description": "Pick Wheat in Catherby [Easy 10pts] - No req. Wheat field east of Catherby bank."
+          },
+          "location": { "x": 2803, "y": 3437, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-bees",
+            "label": "Task",
+            "description": "Get Stung By Bees [Easy 10pts] - No req. Examine or interact with beehives in Catherby (west side of town)."
+          },
+          "location": { "x": 2769, "y": 3443, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-jack-rod",
+            "label": "Task",
+            "description": "Buy Jack's legendary rod [Easy 10pts] - No req. Talk to Jack at the Fishing Guild (requires enter guild = Fishing 68, but check if task just needs purchase)."
+          },
+          "location": { "x": 2594, "y": 3418, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-arnold-gift",
+            "label": "Task",
+            "description": "Receive a gift from Arnold [Easy 10pts] - No req. Talk to Arnold Lydspor at the Fishing Guild."
+          },
+          "location": { "x": 2594, "y": 3418, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-crimson-swift",
+            "label": "Task",
+            "description": "Catch a Crimson Swift in the Feldip Hills [Easy 10pts] - No req. Bird snare in Feldip Hills (south of Kandarin)."
+          },
+          "location": { "x": 2447, "y": 3062, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-wild-kebbit",
+            "label": "Note",
+            "description": "SKILL CHECK: Catch a wild kebbit [Easy 10pts] needs Hunter 23. If you are 18+ Hunter, train to 23 first. Piscatoris area."
+          },
+          "location": { "x": 2370, "y": 3607, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "kand-salarin",
+            "label": "Note",
+            "description": "SKIP UNLESS HIGH AGILITY: Defeat Salarin the Twisted [Easy 10pts] needs Agility 67 to enter Gnome Stronghold Dungeon shortcut."
+          },
+          "location": { "x": 2613, "y": 9523, "plane": 0 }
+        }
+      ]
+    },
+    {
+      "id": "section-karamja-easy",
+      "name": "Karamja Easy (14-9%)",
+      "items": [
+        {
+          "customItem": {
+            "id": "karam-fill-crate",
+            "label": "Task",
+            "description": "Fill a Crate With Bananas [Easy 10pts] - No req. Banana plantation on Karamja, fill crate by loading 10 bananas."
+          },
+          "location": { "x": 2912, "y": 3167, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "karam-pineapple",
+            "label": "Task",
+            "description": "Pick a Pineapple on Karamja [Easy 10pts] - No req. Pineapple plants near banana plantation."
+          },
+          "location": { "x": 2912, "y": 3167, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "karam-agility-ticket",
+            "label": "Task",
+            "description": "Receive an Agility Arena Ticket [Easy 10pts] - No req. Enter Brimhaven Agility Arena, tag one obstacle pillar."
+          },
+          "location": { "x": 2808, "y": 3193, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "karam-snake",
+            "label": "Task",
+            "description": "Defeat a Snake in Karamja [Easy 10pts] - No req. Jungle snakes anywhere on Karamja."
+          },
+          "location": { "x": 2875, "y": 3143, "plane": 0 }
+        },
+        {
+          "taskId": 14605,
+          "location": { "x": 2938, "y": 3149, "plane": 0 }
+        },
+        {
+          "taskId": 14563,
+          "location": { "x": 2754, "y": 3158, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "karam-karambwanji",
+            "label": "Note",
+            "description": "SKILL CHECK: Catch a Karambwanji [Easy 10pts] needs Fishing 5 (trivial). South Karamja shore, small net."
+          },
+          "location": { "x": 2789, "y": 3024, "plane": 0 }
+        },
+        { "taskId": 15190 }
+      ]
+    },
+    {
+      "id": "section-general-medium",
+      "name": "General Medium (93-35%) - High Completion First",
+      "items": [
+        { "taskId": 14730 },
+        { "taskId": 15240 },
+        { "taskId": 14731 },
+        { "taskId": 14732 },
+        { "taskId": 14734 },
+        { "taskId": 15282 },
+        { "taskId": 14735 },
+        { "taskId": 15356 },
+        { "taskId": 14660 },
+        { "taskId": 15360 },
+        { "taskId": 15106 },
+        { "taskId": 14854 },
+        {
+          "taskId": 14777,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        { "taskId": 15104 },
+        {
+          "taskId": 14945,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 13599 },
+        {
+          "taskId": 14817,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14859,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14867,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14750,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        { "taskId": 15099 },
+        {
+          "taskId": 14752,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        { "taskId": 13901 },
+        {
+          "taskId": 14860,
+          "location": { "x": 1486, "y": 3213, "plane": 0 }
+        },
+        {
+          "taskId": 14941,
+          "location": { "x": 1676, "y": 3113, "plane": 0 }
+        },
+        { "taskId": 14226 },
+        { "taskId": 13902 },
+        { "taskId": 14216 },
+        { "taskId": 14256 },
+        { "taskId": 15288 }
+      ]
+    },
+    {
+      "id": "section-kandarin-medium",
+      "name": "Kandarin Medium (55-31%)",
+      "items": [
+        {
+          "customItem": {
+            "id": "note-kand-thiev",
+            "label": "Note",
+            "description": "SKILL CHECK: Ardougne Market tasks need Thieving 35/50/65. If you are 30+ Thieving, train to 35 for the first task."
+          }
+        },
+        {
+          "taskId": 15347,
+          "location": { "x": 2663, "y": 3296, "plane": 0 }
+        },
+        {
+          "taskId": 15361,
+          "location": { "x": 2657, "y": 3314, "plane": 0 }
+        },
+        {
+          "customItem": {
+            "id": "note-kand-agility",
+            "label": "Note",
+            "description": "SKILL CHECK: Seers Village Agility Course needs Agility 60. If you are 55+ Agility, train to 60."
+          }
+        },
+        {
+          "taskId": 15029,
+          "location": { "x": 2729, "y": 3488, "plane": 0 }
+        },
+        {
+          "taskId": 15384,
+          "location": { "x": 2658, "y": 3297, "plane": 0 }
+        }
+      ]
+    },
+    {
+      "id": "section-varlamore-medium",
+      "name": "Varlamore Medium (34-25%)",
+      "items": [
+        {
+          "taskId": 15217,
+          "location": { "x": 1702, "y": 3528, "plane": 0 }
+        },
+        {
+          "taskId": 15250,
+          "location": { "x": 1702, "y": 3528, "plane": 0 }
+        },
+        {
+          "taskId": 15266,
+          "location": { "x": 1700, "y": 3744, "plane": 0 }
+        },
+        {
+          "taskId": 15222,
+          "location": { "x": 1645, "y": 3634, "plane": 0 }
+        }
+      ]
+    }
+  ]
+}

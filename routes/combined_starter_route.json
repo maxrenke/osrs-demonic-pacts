@@ -1,0 +1,1587 @@
+{
+  "name": "Combined Starter Route - Kandarin Unlock",
+  "taskType": "LEAGUE_6",
+  "author": "Combined: Flomple (base) + LAEF + Faux cross-reference",
+  "build": "Crystal Blessing Air/Smoke Mage",
+  "regions": "Varlamore (start) + Karamja (free) -> Kandarin first unlock",
+  "relics": "Endless Harvest (T1) / Hotfoot (T2) / Evil Eye (T3)",
+  "summary": "Flomple task list as base. LAEF as primary augmentation. Faux cross-referenced for missing tasks, GP strategy, ordering fixes. Key changes from Faux: GP target ~50k first Aldarin visit (return at 70 craft for big run); Zanaris moved before Aldarin for cowhide+Chaeldar; hunter simplified to 16 swifts + 15 wagtails only (no rush); ~200pts of missing tasks added. T3 Evil Eye unlocked via general task accumulation, not a hunter rush.",
+  "sections": [
+    {
+      "id": "route-section-83d595de-2ad0-4d20-b6d4-67f7ff72b6fd",
+      "name": "Notes",
+      "items": [
+        {
+          "customItem": {
+            "id": "combined-note-001",
+            "label": "Note",
+            "description": "[BUILD] Air/Smoke Mage - Evil Eye makes air spells +10% accuracy and cheaper. Devil's Element (Kandarin) makes everything air-weak. Endgame: Shadow Flame Quadrant + Devil's Element from Echo Thermy."
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-002",
+            "label": "Note",
+            "description": "[RELICS] T1: Endless Harvest - disable auto-banking during early thieving/farming. Re-enable when bulk mining ore. T2: Hotfoot (unlock at 600 pts) - auto-smelts ore; bar tasks may auto-complete. T3: Evil Eye - unlock via general task accumulation (~2000 pts), NOT a hunter rush."
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-003",
+            "label": "Note",
+            "description": "[HOTFOOT] When Hotfoot active and mining, ores auto-smelt at furnace. Iron/Steel/Mithril bar tasks may complete automatically. Keep track of bar counts. Save 5 steel bars for smithing tasks."
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-004",
+            "label": "Note",
+            "description": "[GP STRATEGY] Aldarin gem shop FIRST VISIT: target ~50k gp. Buy sapphires (to 21 craft), then emeralds (to 34 craft), then rubies. Buy 3 of each cut gem to keep. RETURN VISIT (after 70 crafting from mining grind): cut diamonds at 8x rate for ~400k+ gp. This funds your rune stockpile."
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-005",
+            "label": "Note",
+            "description": "[KANDARIN UNLOCK] First region costs 500 league points. You will hit this partway through Civitas illa Fortis. Unlock Kandarin for Devil's Element and smoke spells."
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-006",
+            "label": "Note",
+            "description": "[LOW ALCH] Low alch everything worthless for magic XP throughout the run. Platebodies, bows sold back from general store, junk items. Critical for Air/Smoke mage to hit magic thresholds early."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d0a9c2d4-13a3-47f2-922a-b50b6cf117b3",
+            "label": "Note",
+            "description": "DO ALL YOUR RANDOM and FORESTRY EVENTS FOR POINTS"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6c75ff0f-793f-4f1c-a1d8-fdd6753055e0",
+            "label": "Note",
+            "description": "When you hit 600 points, unlock your t2 relic. Hotfoot for passive bar smelting while mining."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7b73fd20-d213-4630-b618-f4f5f5b9e599",
+            "label": "Note",
+            "description": "Use bank. Inventory: Gp stack, wooden shield (equipped) bronze sword (equipped)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-930fd4ba-6e14-46f5-9c44-03ded70f3190",
+            "label": "Note",
+            "description": "Run over to Cam Torum (west) and use all the shops"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-de6154a6-d748-49c6-b531-61a925a57b96",
+            "label": "Note",
+            "description": "Bank and bring only pickaxes. Leave Cam Torum and run east to mining spot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-0cedbc13-70c6-4119-97ff-c9adc58fcc5c",
+      "name": "Starting Area",
+      "items": [
+        { "taskId": 2646 },
+        { "taskId": 752648 },
+        {
+          "customItem": {
+            "id": "route-note-e4c7a646-8cff-4f61-9233-912d811bac9d",
+            "label": "Step",
+            "description": "Complete the Leagues Tutorial (Automatic) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c386b8f6-57a3-4107-9aa9-987c4fde12e9",
+            "label": "Step",
+            "description": "Open the Leagues Menu (Automatic) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6713c887-ca09-495a-b89b-8f40885333a0",
+            "label": "Step",
+            "description": "Turn off your run (and back on) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "laef-note-tutor",
+            "label": "Note",
+            "description": "Claim Spade, Impling jar, and Strange device from Leagues Tutor. Equip Dramen Staff and arrows. Complete one lap of Yama Agility Course."
+          }
+        },
+        { "taskId": 1764 },
+        { "taskId": 2648 },
+        {
+          "customItem": {
+            "id": "route-note-04c4defe-73b1-454e-b5de-50a796e46fa8",
+            "label": "Step",
+            "description": "Pickpocket a Citizen until lvl 5 thieve for gp (30 gp + 25 gp) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-48dad40c-804d-444f-902d-a96ffb770b63",
+            "label": "Step",
+            "description": "Achieve Your First Level Up [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-939a6628-11b6-4b4c-bd7a-b0e8bf58f188",
+            "label": "Step",
+            "description": "Achieve Your First Level 5 [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-603442ea-0869-49e7-888c-6bf5b842bbab",
+            "label": "Note",
+            "description": "Run south-west and bank everything except dramen staff and wooden shield"
+          }
+        },
+        { "taskId": 900715 },
+        { "taskId": 673457 },
+        {
+          "customItem": {
+            "id": "route-note-de0006fd-0257-4e9f-adba-2f18e681a977",
+            "label": "Step",
+            "description": "Steal some bread. Drop bread, fill inv of cakes. Thieve until 10 (Get more cakes if food needed) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-60987936-ed74-466c-8436-aea5db2290fb",
+            "label": "Step",
+            "description": "Cry near a child [10 pts]"
+          }
+        },
+        { "taskId": 2649 },
+        {
+          "customItem": {
+            "id": "route-note-8fbd3c0d-008b-45bb-bc80-91216131f08f",
+            "label": "Step",
+            "description": "Go south and steal from farmers for 28 coin pouches. Open stack of 28 for task (307 gp) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41396897-194e-4158-920d-8f889ee921b2",
+            "label": "Step",
+            "description": "Achieve Your First Level 10 [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-buy-early",
+            "label": "Note",
+            "description": "General store: Sell cakes 1 at a time for max GP (need 260+ gp). Buy 1 knife, 1 chisel, 1 spade, 2 bird snares. Clothing shop: buy Pink Skirt, Brown Apron, Red Cape (equip apron)."
+          }
+        },
+        { "taskId": 3795 },
+        {
+          "customItem": {
+            "id": "route-note-06c34652-c700-4cc3-9171-81aa374d6caf",
+            "label": "Step",
+            "description": "Run south and do The Ribbiting Tale of a Lily Pad Labour Dispute (very short quest) (10k wc xp!!!) [30 pts]"
+          }
+        },
+        { "taskId": 2650 },
+        {
+          "customItem": {
+            "id": "route-note-5d70ef09-dc3c-4b8e-9986-7e46a616ec31",
+            "label": "Step",
+            "description": "Achieve Your First Level 20 [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-9874e9c4-6c3d-4ad2-af4d-c36af40f02ad",
+      "name": "Woodcutting (Auburnvale)",
+      "items": [
+        { "taskId": 1924 },
+        {
+          "customItem": {
+            "id": "route-note-7a71ac64-c53e-4987-8822-6d2dc61c6eae",
+            "label": "Step",
+            "description": "Cast Home Teleport [10 pts]"
+          }
+        },
+        { "taskId": 1192 },
+        { "taskId": 581293 },
+        { "taskId": 3812 },
+        {
+          "customItem": {
+            "id": "route-note-c9ba0efd-dfc7-45ae-9d52-a5fa0d256419",
+            "label": "Step",
+            "description": "Pet Renu [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6c98fe69-f3b7-4ef6-a033-ce53bd9091ee",
+            "label": "Step",
+            "description": "Bow near a quetzal [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0c1b53f-150e-4da9-befe-6a1e10c79858",
+            "label": "Step",
+            "description": "Travel to Auburnvale [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ad0b7d44-f2c6-4c03-b8bb-f221f8ff1652",
+            "label": "Note",
+            "description": "Bank. Inventory: Tinderbox, all your gp. Equipped: Dramen staff"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-staffs",
+            "label": "Note",
+            "description": "Staff shop: Buy both Air Staff AND Fire Staff. Equip Air Staff. Fire staff needed later for icefiend in Tlati Rainforest."
+          }
+        },
+        { "taskId": 1923 },
+        {
+          "customItem": {
+            "id": "route-note-d6ebdfc2-c2c5-4e79-b7c6-d4f86355725e",
+            "label": "Step",
+            "description": "Buy and Equip an Elemental Staff (air staff) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dfb264ec-0da4-4a50-9f3c-97dfe62e18ab",
+            "label": "Note",
+            "description": "Axe shop: Buy Steel, Mithril, and Adamant axe."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-52d144e4-dda1-4b31-a8a1-187bd831b0c1",
+            "label": "Note",
+            "description": "General store: Buy knife and unlit torch."
+          }
+        },
+        { "taskId": 1866 },
+        {
+          "customItem": {
+            "id": "route-note-8bc05c6a-f71f-4e28-92d0-71d49d3004eb",
+            "label": "Step",
+            "description": "Light a Torch [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-cowhide-later",
+            "label": "Note",
+            "description": "[LATER] When you have cowhide from Zanaris cow (upcoming step): tan it at the Auburnvale tanner, buy needle+thread at gen store, craft Leather Chaps [10 pts]."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fccc422e-37ee-437e-8849-8b430dbb5cae",
+            "label": "Step",
+            "description": "Admire some beautiful scenery [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41469fad-000d-48c3-b97d-1a2959b2a18e",
+            "label": "Step",
+            "description": "Step onto an Ent trail [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a04c5e9f-79c8-47bf-a982-45e2eb435563",
+            "label": "Note",
+            "description": "EH players: toggle off auto-banking logs. Chop dead tree near river until 45 logs banked, then re-enable."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dc818178-4256-44ab-a755-38e69b574e8b",
+            "label": "Note",
+            "description": "Claim Forestry kit from Forestry shop (SW of Nemus Retreat near water). Equip it to enable Forestry events."
+          }
+        },
+        { "taskId": 781192 },
+        {
+          "customItem": {
+            "id": "route-note-59786457-5721-41c4-a852-9284a3bb70c7",
+            "label": "Step",
+            "description": "Pick 6 flax and bank them [10 pts]"
+          }
+        },
+        { "taskId": 1824 },
+        {
+          "customItem": {
+            "id": "faux-note-spin",
+            "label": "Step",
+            "description": "Spin 1 ball of wool AND 1 bowstring at spinning wheel [10 pts]"
+          }
+        },
+        { "taskId": 4829 },
+        {
+          "customItem": {
+            "id": "route-note-fa257df6-4dd6-424c-9b82-f3a9d3b1eb44",
+            "label": "Step",
+            "description": "Bring 100gp and 1 log to the sawmill and turn Logs Into a Plank (you can drop) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-238f478f-829a-43af-a612-984e403fcd79",
+            "label": "Step",
+            "description": "Chop Some Logs [10 pts]"
+          }
+        },
+        { "taskId": 4826 },
+        {
+          "customItem": {
+            "id": "route-note-98ff1386-30fe-4a44-9835-08e5554fb9d5",
+            "label": "Step",
+            "description": "Chop Some Logs With a Steel Axe [10 pts]"
+          }
+        },
+        { "taskId": 1864 },
+        {
+          "customItem": {
+            "id": "route-note-8c99c4b8-417d-4d76-b5be-0f4fff084da4",
+            "label": "Step",
+            "description": "Burn Some Normal Logs [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bbb87293-46ba-4adf-9e71-5b5efafc2818",
+            "label": "Note",
+            "description": "Keep chopping and burning regular logs until 15 fm (12 logs)"
+          }
+        },
+        { "taskId": 1801 },
+        {
+          "customItem": {
+            "id": "route-note-2235f2f6-11c1-46d6-9f5a-c5995e30e72e",
+            "label": "Step",
+            "description": "Fletch Some Arrow Shafts [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-687ac146-83ac-47fc-88c1-b4be3fe3e1d5",
+            "label": "Note",
+            "description": "Fletch arrow shafts until lvl 10 (around 47 logs)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ae871797-e42f-4044-afd8-830cda214dbd",
+            "label": "Step",
+            "description": "Achieve your first level 30 (wc) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a565fa4c-e7c1-4d18-93eb-932c451045e7",
+            "label": "Note",
+            "description": "Fletch longbows 10-15 fletching (25 logs)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c0d39fd6-f082-4bbc-aac9-862c2e1bb129",
+            "label": "Note",
+            "description": "Sell longbows to general store and buy mith axe when you have the gp"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41cf1a66-025c-4051-abcd-3b9773319219",
+            "label": "Note",
+            "description": "Chop oak logs and fletch into shafts until you hit level 20 fletching. Low alch bows/junk for magic XP."
+          }
+        },
+        { "taskId": 5104 },
+        {
+          "customItem": {
+            "id": "route-note-89986fd5-fbaa-407d-8ab6-f185ec30bed0",
+            "label": "Step",
+            "description": "Fletch 1000 arrow shafts [30 pts]"
+          }
+        },
+        { "taskId": 1802 },
+        {
+          "customItem": {
+            "id": "route-note-78a6789a-d986-4d92-97e3-921eff276611",
+            "label": "Step",
+            "description": "At 20 fletching, Fletch 4 oak shortbows (u) (save these) [10 pts]"
+          }
+        },
+        { "taskId": 1865 },
+        {
+          "customItem": {
+            "id": "route-note-968469bf-1882-41bc-ad7d-c034b2d8166d",
+            "label": "Step",
+            "description": "Burn Some Oak Logs [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3eae20e5-08b9-482c-a443-684ec32a6359",
+            "label": "Note",
+            "description": "Bring knife, axe, 1 oak log, 4 oak shortbows to Ranulph for Vale Totems miniquest (2 min)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-02c8c4c5-b9e9-4568-9bd8-e788f9cc3198",
+            "label": "Step",
+            "description": "Complete the Vale totems miniquest (Runelite quest helper) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-85d18f6a-82dc-4377-ba05-49210cbe2be7",
+            "label": "Step",
+            "description": "Fully decorate an Oak totem in the Auburn Valley [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-58437916-c9cd-4056-a14e-e7d36e556cce",
+            "label": "Note",
+            "description": "Fletch oak shortbows to 24 fletching (sell to general store)"
+          }
+        },
+        { "taskId": 5103 },
+        {
+          "customItem": {
+            "id": "route-note-d10c9b42-7214-49b9-ad0d-ed8fb0df2c9d",
+            "label": "Step",
+            "description": "Fletch 25 Oak Stocks (sell to general store) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9619aacf-445a-480b-b2bf-37c3c7b590b6",
+            "label": "Note",
+            "description": "Make Oak longbows 25-35 fletching and sell to store. Low alch any leftovers."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4b200dc5-7503-4d54-a2d8-fe1d188ebd1e",
+            "label": "Note",
+            "description": "Buy addy axe when you can afford"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-149e7024-c5a4-4698-b666-b61265ea9fb6",
+            "label": "Note",
+            "description": "Turn back on auto-banking of logs. Try to keep track of when you've chopped 150 willows or more"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df5564b5-9d6b-411b-968b-5f70b6aacd59",
+            "label": "Note",
+            "description": "Run north of Auburnvale to chop some Willows, by the water"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3305db9e-92e8-440a-a239-fa07a53545d9",
+            "label": "Step",
+            "description": "Fletch a Willow Shortbow (u) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f02d56f0-3019-4238-b9ce-e707815be304",
+            "label": "Note",
+            "description": "Fletch willow shortbows 35-40 (sell to general store) (90 shortbows). Low alch excess."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-da753bc2-ae97-427e-b9a0-d5b34d7efeda",
+            "label": "Step",
+            "description": "Chop 100 Willow Logs [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-21cf6035-0960-41ee-ba9b-9411630f1edb",
+            "label": "Step",
+            "description": "Fletch 50 Willow longbow (u) (sell to general store) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9e499e2e-c53a-483b-87ad-5c83278fdd28",
+            "label": "Step",
+            "description": "Obtain a Bird Nest ((not sure exactly when this will happen)) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5476f95a-5410-4304-82a9-ff4d1aaf757b",
+            "label": "Step",
+            "description": "Reach Total Level 100 (start 39) ((not sure exactly when this will happen)) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cff96919-520c-4cd3-a335-c3673b78fc35",
+            "label": "Step",
+            "description": "Achieve Your First Level 40 (woodcut) ((not sure exactly when this will happen)) [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-a41d69d1-de07-429e-95ad-a0c7612a9b1a",
+      "name": "Civitas illa Fortis",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-d5e91c02-311b-4ec2-b885-908520fa28d7",
+            "label": "Note",
+            "description": "Home tele back to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5df1ac5a-342c-40be-a0ac-2f44894167d2",
+            "label": "Step",
+            "description": "Attack a dummy until 8 attack [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5504313e-4478-4837-9827-7d99a8b88893",
+            "label": "Note",
+            "description": "Buy a bronze platebody, platelegs, steel platebody, mithril spear, adamant scimitar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8ac17186-ea76-4788-a22d-2fa32ca63b6f",
+            "label": "Note",
+            "description": "Go east to Fortis Cothon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4e594f5a-0ca6-458d-8230-2daa1dc78aa5",
+            "label": "Note",
+            "description": "Buy a Tyras Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-15-pineapples",
+            "label": "Note",
+            "description": "Buy 15 pineapples from charter ship trader. Bank them. Used later for compost bin task."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b3e2b9bd-ea20-4c73-bcf8-a767bd48abcb",
+            "label": "Step",
+            "description": "Kill a seagull (start using defence until level 5)(keep bones) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0fcaa9a5-d8f3-47c2-9be2-fcb17858dc12",
+            "label": "Step",
+            "description": "Talk to the Port master north east in the \"Fortis Cothon\" [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba86ef7c-a29e-489a-8bc3-5e08bb94c367",
+            "label": "Note",
+            "description": "Run south and buy shears and a chisel from the crafting shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa528afc-14e5-47ca-8440-ff4b09f33ee0",
+            "label": "Note",
+            "description": "Bank. Inventory: Coin stack, a few cakes, bones, small fishing net, tyras helm, steel platebody"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b487cb96-fa5b-4e1c-bc74-247ae7353a4d",
+            "label": "Step",
+            "description": "Talk to a Gladiator inside Colosseum [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c53557cd-b193-41f6-aa1d-c090c630f0f9",
+            "label": "Note",
+            "description": "Leave Colo and run south to mace shop. Buy a steel mace"
+          }
+        },
+        { "taskId": 650809 },
+        {
+          "customItem": {
+            "id": "route-note-1fe7befb-f65f-46c1-9a0f-46855f9fe823",
+            "label": "Step",
+            "description": "Sit emote near a stolen cabbage (dogs) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e81931d8-9584-4f61-b014-3c61615b8227",
+            "label": "Step",
+            "description": "Defeat a Chicken (bury bones, keep raw chicken) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79a4c4e0-451d-4c08-b98c-cbc582e81e8c",
+            "label": "Note",
+            "description": "Run north inside the city to the park to kill some rabbits (by tree icon)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba6f9470-3be6-4bfc-bfb8-c7013b2aa250",
+            "label": "Step",
+            "description": "Defeat 5 Rabbits (use defence until lvl 5)(Pickup raw, bury bones) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-983d92f8-613a-4ef4-8856-fcb1f565f98c",
+            "label": "Step",
+            "description": "Defeat 5 creatures with a mace [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b9cc6cfa-9904-4585-b2e7-ed10f448cfdf",
+            "label": "Step",
+            "description": "Fish a House Key at the pond (\"Park\" on map, south of Civitas) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-fish-pond",
+            "label": "Step",
+            "description": "Also fish for Casket [10 pts] and Old Boot [30 pts] at the same pond while here"
+          }
+        },
+        { "taskId": 364687 },
+        {
+          "customItem": {
+            "id": "route-note-a4a7da7a-6572-42a1-ad80-1e219bb58bae",
+            "label": "Step",
+            "description": "Bury 6 bones [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9b5cd616-0a27-4ce5-8ea9-073e07f8c522",
+            "label": "Step",
+            "description": "At 5 defence, equip the Tyras helm, and steel platebody for 2 tasks [20 pts]"
+          }
+        },
+        { "taskId": 1788 },
+        { "taskId": 323813 },
+        {
+          "customItem": {
+            "id": "route-note-60b50e76-1d7a-4e3b-b7fc-328f0c890a9f",
+            "label": "Step",
+            "description": "Cook the 5 rabbits. Burn Some Food is a task [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1b094c8c-d628-4dfa-a14c-6bff1388d339",
+            "label": "Step",
+            "description": "Eat a Rabbit is a task [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3c797915-69a1-4693-9b23-d28caf0c62a6",
+            "label": "Step",
+            "description": "Drink some moon-lite. Buy a cup of tea (keep) buy a stew (keep) [10 pts]"
+          }
+        },
+        { "taskId": 1191 },
+        {
+          "customItem": {
+            "id": "route-note-40ae3cd9-5227-48dd-82ee-6312a2250a09",
+            "label": "Step",
+            "description": "Purchase a Player Owned House at the estate agent [10 pts]"
+          }
+        },
+        { "taskId": 727738 },
+        {
+          "customItem": {
+            "id": "route-note-7ecd10ab-81e1-4c26-a209-9edd556105a5",
+            "label": "Step",
+            "description": "Run south to just east of the altar. Feed a dog some bones [10 pts]"
+          }
+        },
+        { "taskId": 3904 },
+        {
+          "customItem": {
+            "id": "route-note-a1625b71-3366-42cd-860d-ae5d6d1983a7",
+            "label": "Step",
+            "description": "Pet Xolo (should be around the bird bath) [10 pts]"
+          }
+        },
+        { "taskId": 3903 },
+        {
+          "customItem": {
+            "id": "route-note-bd533574-2acb-438e-a5fc-0564e69d9b36",
+            "label": "Step",
+            "description": "Drink from a bird bath (You can get poisoned. Eat cakes if so) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3e1da8cc-34a4-490a-b29b-f5141142781a",
+            "label": "Step",
+            "description": "Salute next to a statue of Quoatlos (statue beside altar) [10 pts]"
+          }
+        },
+        { "taskId": 595182 },
+        {
+          "customItem": {
+            "id": "route-note-6a5ea402-31e1-445b-b81e-f03caba82ffe",
+            "label": "Step",
+            "description": "Activate a prayer near the altar [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-420c52fb-8ac5-45d4-b28e-d389cf643869",
+            "label": "Note",
+            "description": "Buy a bucket from general store north west bazaar"
+          }
+        },
+        { "taskId": 489036 },
+        {
+          "customItem": {
+            "id": "route-note-128c30f2-bdf8-4dd2-8014-144a0e530550",
+            "label": "Step",
+            "description": "Fill bucket up from the water pump inside store. Empty the bucket [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-33e6ca20-bd24-4935-ab58-f83e089e5a4d",
+            "label": "Note",
+            "description": "Buy a white apron and red cape from clothing shop (equip both)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-39c46f93-7561-4e86-86ef-b9bdf2401dca",
+            "label": "Step",
+            "description": "Give Oli some Stew (just to the west of clothing shop) [10 pts]"
+          }
+        },
+        { "taskId": 1833 },
+        { "taskId": 1835 },
+        { "taskId": 4828 },
+        { "taskId": 1789 },
+        {
+          "customItem": {
+            "id": "route-note-efbc6d26-48e2-4240-bab2-9493d0f8ef2b",
+            "label": "Step",
+            "description": "Cook something with an apron (raw chicken) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f3f706ca-9006-4cd2-b7ec-827ffd7d7d44",
+            "label": "Step",
+            "description": "Successfully Cook 5 Pieces of Food [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-13d20c60-abc9-4961-b8b4-b21d73190109",
+            "label": "Note",
+            "description": "Run south outside the walls to the wheat field. Pick up 6 wheat and drop 5 of them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4223ec39-53cd-4c82-a393-55bec6f4e8dd",
+            "label": "Step",
+            "description": "Defeat a Rat right by the house by the wheat field [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a0fac397-2863-4f16-95b6-13826734ab5c",
+            "label": "Step",
+            "description": "Make some Flour in the windmill (theres a pot on top floor) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b4634f7f-af24-4ea9-bee5-86f17c6f96ac",
+            "label": "Step",
+            "description": "Pick some Sweetcorn from the Field to the west (drop it after) [10 pts]"
+          }
+        },
+        { "taskId": 4497 },
+        {
+          "customItem": {
+            "id": "route-note-8810ffd7-75b4-4ad3-9a92-91114f5640d0",
+            "label": "Step",
+            "description": "Pick an onion and eat it (field to west of sweetcorn) [10 pts]"
+          }
+        },
+        { "taskId": 725580 },
+        { "taskId": 205880 },
+        {
+          "customItem": {
+            "id": "route-note-40372751-7cff-40a4-9b31-8ce1fb518d40",
+            "label": "Step",
+            "description": "Pick 6 cabbages and 6 potatoes (drop all) [10 pts]"
+          }
+        },
+        { "taskId": 967877 },
+        {
+          "customItem": {
+            "id": "route-note-b74428e6-6614-4f90-8377-9d60c35bad9a",
+            "label": "Step",
+            "description": "Defeat a Buffalo (cakes for food, or safespot with range) [10 pts]"
+          }
+        },
+        { "taskId": 576161 },
+        {
+          "customItem": {
+            "id": "route-note-87230c82-9256-4ab3-9945-b2323ee3b215",
+            "label": "Note",
+            "description": "Buy a rake from Harminia (farming shop)"
+          }
+        },
+        { "taskId": 378115 },
+        {
+          "customItem": {
+            "id": "route-note-42faacb7-b023-4590-a89a-49f1db2ac02c",
+            "label": "Step",
+            "description": "Rake a Flower Patch [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-farming-allotment",
+            "label": "Step",
+            "description": "Plant potatoes in the allotment patch. Buy 2 compost from Harminia. Protect your potato patch [10+10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-dire-wolf",
+            "label": "Step",
+            "description": "Safespot the dire wolf near the plants (west of allotments) with ranged/magic [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a0162c59-9a4a-463f-b071-81b39695ca45",
+            "label": "Step",
+            "description": "Run north to the Dairy Cow icon, and Milk a Buffalo [10 pts]"
+          }
+        },
+        { "taskId": 1214 },
+        {
+          "customItem": {
+            "id": "route-note-75e21eab-5fe9-4f5e-986e-15c640f2bb54",
+            "label": "Step",
+            "description": "Shear an Alpaca (keep wool) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-butter-potato",
+            "label": "Step",
+            "description": "House east of allotments: churn butter [10 pts]. Pick up potato to SW, bake it in the same house, add butter [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-compost-bin",
+            "label": "Step",
+            "description": "Put 15 pineapples (banked earlier) in the compost bin near farming patch, close the lid [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-guard-dungeon",
+            "label": "Step",
+            "description": "Run northwest to dungeon icon (western Civitas wall). Go downstairs, Kill a Guard [10 pts]. Go upstairs, run to western wall, north to 2nd dungeon icon, go down ladder, run northwest, up ladder, Kill a Thief [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-scorpion",
+            "label": "Step",
+            "description": "Kill a Scorpion near the Civitas walls with mithril spear [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-stealing-valuables",
+            "label": "Step",
+            "description": "Stealing Valuables minigame (Civitas): Thieve from a citizen 10 times without failing [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-coin-pouches",
+            "label": "Step",
+            "description": "Pickpocket Guards near Civitas until 28 coin pouches. Open all 28 at once [30 pts]. Getting 800+ gp from pouches is a separate task [30 pts] - may need 40 thieving"
+          }
+        },
+        { "taskId": 4820 },
+        { "taskId": 4822 },
+        {
+          "customItem": {
+            "id": "faux-note-master-farmer",
+            "label": "Step",
+            "description": "Pickpocket Master Farmer south of Varlamore until 3 potato seeds (need 38 thieving) [30 pts]"
+          }
+        },
+        { "taskId": 5502 },
+        {
+          "customItem": {
+            "id": "laef-note-mine-copper-tin",
+            "label": "Note",
+            "description": "Mine 14 copper and 14 tin (drop all but 1 each). Trader Crewmember: buy 10 buckets of sand, 10 soda ash, glassblowing pipe, shears, 1 seaweed. Crafting shop: buy amulet mould and ring mould. Make molten glass at furnace."
+          }
+        },
+        { "taskId": 2659 }
+      ]
+    },
+    {
+      "id": "route-section-28aed229-2af0-419b-a5ea-d72774ee435c",
+      "name": "Cam Torum",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-02a8ccb9-ac65-4e07-8899-b33179202862",
+            "label": "Step",
+            "description": "Get a haircut (Samurai, Maroon color per Faux) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c4c441fb-2dfe-4178-970d-627c21c63297",
+            "label": "Step",
+            "description": "Trim your beard (clean shaven) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b267f411-69cc-4c36-9264-3e3f2581fc06",
+            "label": "Step",
+            "description": "Buy and eat a slice of Fish Pie (food that heals 6hp task) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af277a27-8094-464a-bb35-1b7df5571e28",
+            "label": "Note",
+            "description": "Mining shop: buy Steel, Mith, Addy, Rune pickaxe. (Steel+Rune if Barbarian relic)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0234deb-aa71-4239-9cec-b85240767a23",
+            "label": "Step",
+            "description": "Buy an iron dagger and equip it [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-rune-shop-early",
+            "label": "Note",
+            "description": "Rune shop: buy 5 of each elemental rune pack, 5 mind rune packs, 5 cosmics, 75 natures, 1 chaos pack, 1 death rune. Low alch anything for mage XP."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-rune-shop-later",
+            "label": "Note",
+            "description": "After big gem grind: return to buy 50 law runes, 500 natures, 100 death runes. More elemental runes as needed for Air/Smoke Mage build."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-low-alch-cam",
+            "label": "Note",
+            "description": "[LOW ALCH] Low alch steel platebodies, bows, any junk in your inv here and throughout for magic XP."
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-502d7ac0-d053-4910-9a69-b4841e13eadd",
+      "name": "Mining",
+      "items": [
+        { "taskId": 1795 },
+        {
+          "customItem": {
+            "id": "route-note-0def0cf8-c675-4984-a800-9c746adfa90c",
+            "label": "Step",
+            "description": "Mine 5 Tin Ore [10 pts]"
+          }
+        },
+        { "taskId": 191883 },
+        {
+          "customItem": {
+            "id": "route-note-39b0db92-1582-4951-981c-d544d790b0f7",
+            "label": "Step",
+            "description": "Smelt a Bronze Bar (Hotfoot may auto-complete) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1b5ff13d-0b0d-4153-b879-3f7bd0d7ef64",
+            "label": "Step",
+            "description": "Smelt an Iron Bar (Hotfoot may auto-complete) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b2d05680-9413-4ae0-b484-619afcfba64d",
+            "label": "Step",
+            "description": "Mine some Ore With a Steel Pickaxe [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4afe6f73-8bc4-40a2-b07c-f6eac2586eaf",
+            "label": "Step",
+            "description": "Mine 50 Iron Ore [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3b3cff08-bc09-4e89-861f-70a53fee7999",
+            "label": "Step",
+            "description": "Smelt a Steel Bar (Hotfoot may auto-complete) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f02eed6f-ddfd-4192-856d-89b60c9a24a4",
+            "label": "Note",
+            "description": "If bar auto-smelt doesn't complete tasks, remove Hotfoot boots temporarily and manually use furnace"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-afb11ddd-0f50-4cfc-8640-5492998fc49a",
+            "label": "Note",
+            "description": "Home tele to Civitas. Bank. Inventory: Cup of tea, best tier pickaxes, dramen staff. Run southeast to Stonecutter Outpost."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f6985732-dfde-4607-84a5-8d429a5c0195",
+            "label": "Step",
+            "description": "Mine some Clay [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9a8a46a2-3ff4-46e8-b09e-ca041024bcd1",
+            "label": "Step",
+            "description": "Mine some coal from Stone cutter outpost [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03c5f9ef-6c7d-43cf-9d98-974f50b3aef6",
+            "label": "Step",
+            "description": "Mine 20 Mithril Ore in the Stonecutter Outpost [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b7f3c151-0bd0-41ea-bb9b-347af38f301c",
+            "label": "Step",
+            "description": "Mine 50 Mithril Ore (mine extra iron to 55 mining first for mithril access) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-66470a95-e4ed-4f56-86ed-c083e27bbfd9",
+            "label": "Step",
+            "description": "Mine 20 Silver (10 for task, extra 10 for silver tiaras later) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-gold-ore",
+            "label": "Step",
+            "description": "Mine 3 gold ore while here [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-hill-giant",
+            "label": "Step",
+            "description": "Run southeast of Stonecutter Outpost, kill a Hill Giant (Demonic Pact point) [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "combined-section-zanaris",
+      "name": "Zanaris (Before Aldarin)",
+      "items": [
+        {
+          "customItem": {
+            "id": "faux-zanaris-note",
+            "label": "Note",
+            "description": "Run southwest to fairy ring (near Civitas). Fairy ring to Zanaris. This happens BEFORE Aldarin gem shop - you need the cowhide for leather chaps."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-zanaris-cow",
+            "label": "Step",
+            "description": "Kill a cow in Zanaris. Pick up cowhide. Bury bones. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-zanaris-chaeldar",
+            "label": "Step",
+            "description": "Claim Slayer task from Chaeldar. Buy Enchanted gem (1 coin) and Anti-dragon shield."
+          }
+        },
+        { "taskId": 1811 },
+        { "taskId": 691535 },
+        {
+          "customItem": {
+            "id": "laef-zanaris-sheep",
+            "label": "Step",
+            "description": "Shear a sheep in Zanaris. Pick some wheat. Make flour at Zanaris windmill."
+          }
+        },
+        { "taskId": 5013 },
+        { "taskId": 3900 },
+        {
+          "customItem": {
+            "id": "faux-zanaris-back",
+            "label": "Note",
+            "description": "Fairy ring AIS back to Auburnvale. Bank cowhide. Run to Auburnvale tanner: tan cowhide into leather. Buy needle+thread at gen store. Craft Leather Chaps [10 pts]. Then fairy ring or quetzal to continue to Aldarin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-4edb4359-c5b7-4264-ba44-17e203f38fa0",
+      "name": "Aldarin + Gem Shop",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9ebb2670-4661-4240-a269-a0aaba8ad3f8",
+            "label": "Step",
+            "description": "Fairy ring to Aldarin CKQ [20 pts]"
+          }
+        },
+        { "taskId": 789017 },
+        { "taskId": 1216 },
+        {
+          "customItem": {
+            "id": "route-note-240a4885-b8bc-47ab-b2b8-789a0f4b635a",
+            "label": "Step",
+            "description": "Talk to Vineyard foreman. Get barrel from him, collect 4 glistening grapes and give back [30 pts]"
+          }
+        },
+        { "taskId": 1215 },
+        { "taskId": 5032 },
+        { "taskId": 260556 },
+        {
+          "customItem": {
+            "id": "faux-gem-shop-note",
+            "label": "Note",
+            "description": "[GEM SHOP - FIRST VISIT] Target ~50k gp. Make empty oil lamps to reach 20 crafting, then drop them. Buy sapphires (cut and sell, -> 21 craft), emeralds (-> 34 craft), rubies. When done: buy 3 of each cut gem to keep for later tasks. RETURN LATER at 70 crafting for big money run (~400k gp via diamonds)."
+          }
+        },
+        { "taskId": 2651 },
+        { "taskId": 137263 },
+        { "taskId": 2652 },
+        { "taskId": 2653 },
+        { "taskId": 2654 },
+        { "taskId": 660840 },
+        {
+          "customItem": {
+            "id": "laef-aldarin-rabbits",
+            "label": "Note",
+            "description": "Trader Stan: Buy 5 raw rabbits. Kill a seagull nearby. Cook rabbits and eat one."
+          }
+        },
+        { "taskId": 756975 },
+        { "taskId": 248975 },
+        {
+          "customItem": {
+            "id": "route-note-c1594e2b-cc04-41fb-9079-fa0780f3b237",
+            "label": "Note",
+            "description": "Grab gp, bucket and bronze platebody/platelegs from bank"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-42b518f1-da5d-496f-9385-7294d0b3f62d",
+            "label": "Step",
+            "description": "Enter your Player Owned House [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8c1d8e9b-a148-4beb-9ec3-da9266b74ae9",
+            "label": "Step",
+            "description": "Build a Room in Your Player Owned House [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "combined-note-kandarin-unlock",
+            "label": "Note",
+            "description": "*** CHECK LEAGUE POINTS *** You should have 500+ by now. If so, UNLOCK KANDARIN as your first region. Access to Devil's Element + smoke spells."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7190faf4-5b24-4ca6-851e-bbb7717e02a6",
+            "label": "Note",
+            "description": "Travel to Sunset Coast using boat (Antonia)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-f04bc86a-994a-4bad-883b-7463a55070cb",
+      "name": "Sunset Coast",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-59b08dfa-0175-4a56-98ce-6f7463f6497c",
+            "label": "Step",
+            "description": "Fill a bucket with sand at the Sunset coast [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f32935e1-55d3-4835-aa76-1db85b3475ed",
+            "label": "Step",
+            "description": "Helmet shop: buy bronze full helm and addy full helm. Equip full bronze [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-raw-fish",
+            "label": "Step",
+            "description": "Fishing shop: buy 50 raw tuna + 100 raw swordfish for later cooking tasks. Bank them. Also buy 1000 feathers and big net if not already obtained."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-jaguar",
+            "label": "Step",
+            "description": "Run east of Sunset Coast to find Jaguars. Defeat a Jaguar without taking damage (safespot or protect prayer) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca37ce11-1ad9-467a-8dd3-cbd9f5001b7b",
+            "label": "Step",
+            "description": "Charter a Ship From Sunset Coast to Civitas [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-d776d00d-21c8-4164-b7c6-b3799eb98d1f",
+      "name": "Clay",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9cfdbdff-6846-42cb-adb7-29899c260442",
+            "label": "Step",
+            "description": "Turn clay into soft clay, then use wheel to make into pot, and use pottery oven [30 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-a11bbead-9256-46e6-ad9a-f4f5df73017c",
+      "name": "Tal Teklan",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-22b6e711-3737-476e-9d3f-98d637298657",
+            "label": "Note",
+            "description": "Take Quetzal to Tal Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-tal-runes",
+            "label": "Note",
+            "description": "Rune shop (north): buy 5 of each elemental rune pack, 5 mind packs, 5 cosmics, 75 natures, 1 chaos pack, 1 death rune. Low alch anything for mage XP. (If already bought at Cam Torum, top up as needed.)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-purple-dye",
+            "label": "Step",
+            "description": "Buy purple dye. Dye cape purple [10 pts]"
+          }
+        },
+        { "taskId": 855507 },
+        {
+          "customItem": {
+            "id": "route-note-8ba9396d-29bc-4206-901b-2028b900a290",
+            "label": "Step",
+            "description": "Go onto the western docks and Dance near a bard [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e450cef-3691-4518-acea-5d1a3cb89fbc",
+            "label": "Step",
+            "description": "Ranged shop: buy oak, willow, maple shortbow + 10 iron arrows. Shoot 6+ arrows, bank bows. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f8930756-cd34-4ab7-aaec-b15f02d7f712",
+            "label": "Step",
+            "description": "Defeat 3 chickens in 6 seconds. (Tip: get all to low HP first, run away, re-engage all 3) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c80cb506-9863-4284-9e60-2b3c1a815070",
+            "label": "Note",
+            "description": "Use bank, furnace, and anvil:"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88b4d5e4-07ad-47b5-ac5d-d32cf4b13319",
+            "label": "Step",
+            "description": "Smith 150 Iron Arrowtips [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0c43aa42-b1c5-4626-8560-ae6944e77b48",
+            "label": "Step",
+            "description": "Smith 10 Steel bolts (unf) [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-silver-tiaras",
+            "label": "Step",
+            "description": "Smelt 20 silver bars at furnace. Smith 20 silver tiaras at anvil [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-oryx",
+            "label": "Step",
+            "description": "Kill Oryx (northwest of Hunter Guild icon). Melee recommended - can mage until last hit for speed [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6827a6e6-8de7-464f-acea-faa0d63bbd79",
+            "label": "Note",
+            "description": "Grab gp, axe, food, 150 arrow shafts, 150 iron arrow tips from bank"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-ffdd728d-aa0f-4c2e-af93-c4275a735ab6",
+      "name": "Tlati Rainforest",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-f9d5e353-6c6f-4282-8979-36c8b785adcc",
+            "label": "Step",
+            "description": "Witness the gemstone Crab burrow away [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0dff9efa-44ea-461b-9540-64302056534b",
+            "label": "Step",
+            "description": "Defeat a Frog (by entrance of Tonali Cavern) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9646a8f7-e3f7-4bd3-aae5-0806c533a26b",
+            "label": "Step",
+            "description": "Chop a tree in the Tlati Rainforest [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-16b7baab-2b84-40c7-ba5f-c7c31053b1ff",
+            "label": "Step",
+            "description": "Pet the Caique (bird on a rock, just south of Statue of Ates, north Kastori) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-icefiend",
+            "label": "Step",
+            "description": "Run east to Mons Gratia. Kill Icefiend with fire spells (equip fire staff) [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ebddcc1d-2b33-4ac2-b902-1b2bf7ab75f7",
+            "label": "Note",
+            "description": "Fishing shop: buy small net, fishing rod, fly fishing rod, harpoon, lobster pot, 50 bait. Fill inv with raw sardines."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eac16aa4-410c-49ff-8fb9-2f49048badb5",
+            "label": "Step",
+            "description": "Fletch 150 Iron Arrows [30 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5e8777c1-0f16-4408-a14c-35842ec519b4",
+            "label": "Step",
+            "description": "Travel in Achilka's boat to Tal Teklan [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "combined-section-early-hunter",
+      "name": "Early Hunter (Points Only, No Rush)",
+      "items": [
+        {
+          "customItem": {
+            "id": "faux-hunter-note",
+            "label": "Note",
+            "description": "Early hunter for points only - NOT a full rush. No Woodsman relic so catch 16 (not 8) Crimson Swifts. Can do during/after Tlati area visit."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-hunter-swifts",
+            "label": "Step",
+            "description": "Run north across bridge then east: Catch 16 Crimson Swifts with bird snare. BURY ALL BONES. [30 pts]"
+          }
+        },
+        { "taskId": 800059 },
+        { "taskId": 844617 },
+        {
+          "customItem": {
+            "id": "faux-hunter-wagtails",
+            "label": "Step",
+            "description": "Run west across bridge, then SW to Tropical Wagtails (near Kastori). Catch 15 Tropical Wagtails. [10 pts]"
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-hunter-done",
+            "label": "Note",
+            "description": "That's it for early hunter. Do NOT pursue hunter further unless you want to unlock Hunter Guild for rumours later as a separate activity. Puro Puro (50 implings) requires 17+ hunter and is optional - skip for now."
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-118bd3a3-3a13-4d4d-8438-7214b293f757",
+      "name": "Quetzacalli Gorge",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-0a99d18f-a4c8-49dd-8234-a361443c5ae9",
+            "label": "Note",
+            "description": "Quetzal to Quetzacalli gorge"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-12f6b861-2392-4fad-998a-d6d108eca35e",
+            "label": "Step",
+            "description": "Grab wool from bank and spin it into ball of wool [10 pts]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "combined-section-late-varlamore",
+      "name": "Late Varlamore Cleanup",
+      "items": [
+        {
+          "customItem": {
+            "id": "faux-note-death-coffer",
+            "label": "Step",
+            "description": "Run west to Death's office in Varlamore. Sacrifice Slayer Staff to Death's coffer [30 pts]. Buy buckets at gen store, fill supercompost at farming patch to the west."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-aldarin-return",
+            "label": "Note",
+            "description": "[ALDARIN RETURN] Once you reach 70 crafting (from mining grind), return to Aldarin gem shop. Cut diamonds at 8x rate for ~400k+ gp. Use to fully stock runes for Air/Smoke Mage endgame."
+          }
+        },
+        {
+          "customItem": {
+            "id": "faux-note-karamja",
+            "label": "Note",
+            "description": "Unlock Karamja when ready (after Kandarin). Karamja content: Brimhaven agility arena (10 tickets), Tzhaar safespotting, Musa Point bananas, Shilo Village, Brimhaven dungeon (black demon safespot), Tai Bwo Wannai cleanup, karambwanji."
+          }
+        }
+      ]
+    }
+  ]
+}

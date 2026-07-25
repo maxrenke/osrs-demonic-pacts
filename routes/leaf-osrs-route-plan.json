@@ -1,0 +1,1579 @@
+{
+  "name": "Starter Route",
+  "taskType": "LEAGUE_6",
+  "author": "Leagues Lizards Route Planner",
+  "sections": [
+    {
+      "id": "01e69a47-3297-4f5a-96b5-c6a4ba3d8d69",
+      "name": "Starting out: Money & Early Hunter",
+      "items": [
+        {
+          "taskId": 821838
+        },
+        {
+          "taskId": 268116
+        },
+        {
+          "customItem": {
+            "id": "route-note-94b9526b-334a-4500-98ce-12daf6d9d084",
+            "label": "Note",
+            "description": "Claim a Spade, Impling jar and Strange device from Tutor Equip Dramen Staff & arrows Complete one lap of Yama Agility Course"
+          }
+        },
+        {
+          "taskId": 605609
+        },
+        {
+          "customItem": {
+            "id": "route-note-efab844c-a2f5-40b3-a883-ec19ef537fe3",
+            "label": "Note",
+            "description": "Deposit all"
+          }
+        },
+        {
+          "taskId": 715588
+        },
+        {
+          "taskId": 403737
+        },
+        {
+          "customItem": {
+            "id": "route-note-331468cb-76fc-4288-a396-cc48ad7dc0f1",
+            "label": "Note",
+            "description": "Fill inventory with 27 cakes"
+          }
+        },
+        {
+          "taskId": 604357
+        },
+        {
+          "taskId": 532949
+        },
+        {
+          "customItem": {
+            "id": "route-note-8b2b1467-95af-4498-ac87-06e7ccab3fa1",
+            "label": "Note",
+            "description": "Sell 26 cakes Keep 1 cake Buy bird snare & 3 box traps Buy hammer, chisel & knife"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fad2f748-6bfd-4724-b5ad-5dbabac15b9d",
+            "label": "Note",
+            "description": "Buy a stew Buy 8 jugs of wine"
+          }
+        },
+        {
+          "taskId": 582846
+        },
+        {
+          "customItem": {
+            "id": "route-note-ee5018dd-200d-4be0-b8c0-60883c6cae3a",
+            "label": "Note",
+            "description": "Buy a Green cape Equip it Everyone should now know that you're the GOAT Don't forget to say 'nice cape' if you see another one"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1b87f2e6-ee94-4c09-8f6f-77a3edf49597",
+            "label": "Note",
+            "description": "Deposit all Take coins Knife & Bucket Bow Air & mind runes (Axe) (Pickaxe)"
+          }
+        },
+        {
+          "taskId": 967877
+        },
+        {
+          "customItem": {
+            "id": "route-note-a3eeb4a6-254e-42ac-a1ea-d2d03233e1e2",
+            "label": "Note",
+            "description": "Buy a rake"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8ae25d54-9468-45cc-bfef-e4f7c880a319",
+            "label": "Note",
+            "description": "Store your Rake"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a21e3bd2-61fe-4cae-9197-fc9f5e53828f",
+            "label": "Note",
+            "description": "Drop it and keep 9"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e115552a-2471-475e-9191-6adaeaa61428",
+            "label": "Note",
+            "description": "Drop it and keep 9"
+          }
+        },
+        {
+          "taskId": 854639
+        },
+        {
+          "taskId": 630107
+        },
+        {
+          "taskId": 253541
+        },
+        {
+          "taskId": 345037
+        },
+        {
+          "customItem": {
+            "id": "route-note-ebf2217d-eca9-4bb5-99cd-4cc9b43238f3",
+            "label": "Note",
+            "description": "Activate a prayer near an altar"
+          }
+        },
+        {
+          "taskId": 990277
+        },
+        {
+          "customItem": {
+            "id": "route-note-5decd627-4fb3-4380-90e8-ac3879ba03db",
+            "label": "Note",
+            "description": "Fletch 15 shafts Drop the shafts Keep 1 log"
+          }
+        },
+        {
+          "taskId": 566430
+        },
+        {
+          "customItem": {
+            "id": "route-note-edc82136-ee9c-4fe9-8c96-3f0bf7af1ea9",
+            "label": "Note",
+            "description": "Blacksmith in the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-28e079a6-8e9f-48f3-a65a-569155f7a132",
+            "label": "Note",
+            "description": "Deposit all Take coins"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b2b4fabb-4816-4ff2-a4e4-4df631e6c1c9",
+            "label": "Note",
+            "description": "Buy 10 Buckets of sand 10 Soda ash Banana Eat the banana"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a3f243fc-663a-4e69-b34b-f518de9e0388",
+            "label": "Note",
+            "description": "Make molten glass"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-017d3f22-46ae-4bb4-a18a-30d86aaed45b",
+            "label": "Note",
+            "description": "Deposit all Take coins"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-05cd2d06-1e03-4662-b133-7a30d108eb00",
+            "label": "Note",
+            "description": "Buy amulet mould Buy ring mould"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-43d4ab2f-a024-4ab9-a133-de211f7057c5",
+            "label": "Note",
+            "description": "Buy 10 Soda ash 10 Buckets of sand Glassblowing pipe Shears 1 Seaweed"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cbbea30d-2c6a-4da1-bbb5-2e167ee2dd6f",
+            "label": "Note",
+            "description": "Make molten glass"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-89cfb0a8-8640-441b-be1d-f32bb8e955b0",
+            "label": "Note",
+            "description": "Deposit all Take 9 Bronze bars Hammer Logs Tinderbox (Small fishig net)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c7c178e1-c0f1-4432-81d9-cd232290c74c",
+            "label": "Note",
+            "description": "Sell them to the shop Make a Bronze full helm. KEEP IT!"
+          }
+        },
+        {
+          "taskId": 244855
+        },
+        {
+          "taskId": 505290
+        },
+        {
+          "taskId": 710025
+        },
+        {
+          "taskId": 861651
+        },
+        {
+          "taskId": 256479
+        },
+        {
+          "taskId": 801195
+        },
+        {
+          "taskId": 879327
+        },
+        {
+          "taskId": 954979
+        },
+        {
+          "customItem": {
+            "id": "route-note-bcd33876-b4b7-46d8-9a0f-bf6878ed5ca3",
+            "label": "Note",
+            "description": "Quetzal to Aldarin"
+          }
+        },
+        {
+          "taskId": 597062
+        },
+        {
+          "customItem": {
+            "id": "route-note-b739d90e-5a67-4a72-a182-3b690dd2b33f",
+            "label": "Note",
+            "description": "Deposit all Take coins Chisel 20 molten glass Glassblowing pipe"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8d8709e9-98ba-4097-8e80-81a8e649159b",
+            "label": "Note",
+            "description": "Make empty oil lamps Get 20 Crafting Drop the lamps Cut and sell gems 21 Sapphire 32 Emerald 573 Ruby 356k coins target, ~10 min Keep 1 of each gem"
+          }
+        },
+        {
+          "taskId": 532982
+        },
+        {
+          "taskId": 533015
+        },
+        {
+          "taskId": 533048
+        },
+        {
+          "taskId": 533081
+        },
+        {
+          "customItem": {
+            "id": "route-note-19d17bab-ef62-4483-a913-ee16d245f0b9",
+            "label": "Note",
+            "description": "Buy 10 Ixcoztic white"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8a8429c0-3b6d-4599-b092-99687f0a5f6f",
+            "label": "Note",
+            "description": "Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b8c56017-57d6-43f3-bfd1-ad0129a8902b",
+            "label": "Note",
+            "description": "Deposit all Take coins Shears Bird snare Knife Tinderbox Hammer (Bronze axe)"
+          }
+        },
+        {
+          "taskId": 452222
+        },
+        {
+          "customItem": {
+            "id": "route-note-2a547e2a-20e3-42ce-a830-e993ae984298",
+            "label": "Note",
+            "description": "AIS to Auburnvale Buy a Steel axe"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-31b223df-3732-4601-a189-605b605db7b9",
+            "label": "Note",
+            "description": "Buy a torch Light and drop it"
+          }
+        },
+        {
+          "taskId": 210649
+        },
+        {
+          "customItem": {
+            "id": "route-note-80f95910-8c58-4a93-ae4c-679cf64c1d09",
+            "label": "Note",
+            "description": "Chop a log"
+          }
+        },
+        {
+          "taskId": 320983
+        },
+        {
+          "customItem": {
+            "id": "route-note-1451d460-37dc-4596-b53d-1130168928f4",
+            "label": "Note",
+            "description": "Unlock your Tier 2 Relic"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-93de1eef-2245-4a04-8228-a077ff103c13",
+            "label": "Note",
+            "description": "SKIP WITH ABUNDANCE We are doing early Hunter You can do Firemaking/Fletching as you hunt, or do this later"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f0f29d3d-c33f-4551-ab02-0b81b71c87a0",
+            "label": "Note",
+            "description": "SKIP WITH ABUNDANCE Catch 4 Crimson Swifts BURY ALL BONES GOOD LUCK Alternative: Cam Torum Moonlight grubs for ~23 min and 17 Hunter"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b26d317a-2e09-4beb-a47b-46b7c8624fe3",
+            "label": "Note",
+            "description": "Catch 5 Copper longtails BURY ALL BONES Aldarin has more birds if spot is crowded"
+          }
+        },
+        {
+          "taskId": 627465
+        },
+        {
+          "taskId": 823250
+        },
+        {
+          "customItem": {
+            "id": "route-note-e84e1b4a-7dd8-426d-b2b7-7424f23431d7",
+            "label": "Note",
+            "description": "AIS to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-36a81b7b-03ce-43b7-9734-d357ff1590b3",
+            "label": "Note",
+            "description": "Deposit all Take coins Steel axe Tinderbox Wool Knife Butterfly net (Bronze axe)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bb019371-dcd3-4774-b59d-41020cff3ba0",
+            "label": "Note",
+            "description": "8 dead trees around the sawmill"
+          }
+        },
+        {
+          "taskId": 856971
+        },
+        {
+          "customItem": {
+            "id": "route-note-78a310e3-2793-4105-b35f-5ba019731a08",
+            "label": "Note",
+            "description": "Arrowshafts"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bebb7ede-850b-4c54-832d-113daf81ec59",
+            "label": "Note",
+            "description": "Catch 21 Ruby harvests Catch 2 Wild kebbits at 23 Keep 1 Kebbit claws BURY ALL BONES"
+          }
+        },
+        {
+          "taskId": 286161
+        },
+        {
+          "customItem": {
+            "id": "route-note-89e69d46-1b0f-4810-b8a3-f15d60041c0d",
+            "label": "Note",
+            "description": "Abundance Activate Statue of Ates"
+          }
+        },
+        {
+          "taskId": 701804
+        },
+        {
+          "taskId": 651098
+        },
+        {
+          "taskId": 994203
+        },
+        {
+          "taskId": 549272
+        },
+        {
+          "taskId": 954142
+        },
+        {
+          "customItem": {
+            "id": "route-note-9ab8cd02-3a78-457e-9730-e18a24e4555f",
+            "label": "Note",
+            "description": "Chop 1 Willow logs (KEEP IT)"
+          }
+        },
+        {
+          "taskId": 880581
+        },
+        {
+          "customItem": {
+            "id": "route-note-195f91ae-5768-4009-9f29-804a57727db3",
+            "label": "Note",
+            "description": "Deposit all Take coins Butterfly net 3 Box traps"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-16095494-ffae-447a-9dfe-dd7e1ecfc5a7",
+            "label": "Note",
+            "description": "Run west to Mons Gratia"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e55034c1-0163-44da-8940-650db3db3fdf",
+            "label": "Note",
+            "description": "51 Sapphire Glacialis Less with Abundance/Woodsman"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6ef1b730-02ef-4a74-a2f3-d75c91c75b7b",
+            "label": "Note",
+            "description": "32 Snowy Knights Less with Abundance/Woodsman"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-task-10375372-866b-4925-864f-473332646eb5",
+            "label": "Fremennik Medium",
+            "icon": 836,
+            "description": ""
+          },
+          "note": "Catch a Snowy knight."
+        },
+        {
+          "customItem": {
+            "id": "route-note-641e24ba-a44a-47dd-a885-a7a4e6773003",
+            "label": "Note",
+            "description": "32 Embertailed jerboa Less with Abundance/Woodsman Optional: Get 57 Hunter with Woodsman (62 more jerboa) Hunter Rumours unlocked!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e9e91c7a-9787-461e-b0ab-330afc2b631f",
+      "name": "Rumours and Wealthy Citizens",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-94221630-39c6-4f17-8143-5d8dabfe3acc",
+            "label": "Note",
+            "description": "HOTFOOT & BARBARIANS CHECK NEXT STEP"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1f36dbc6-ffb8-4a4f-84ad-a8fc9953076a",
+            "label": "Note",
+            "description": "SKIP WITH HOTFOOT. HUNTER RUMOURS FOR 8 MINUTES INSTEAD Get 32 Agility BGs get 55 Mining for 32 Agility"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d3adec5b-eeec-4402-ae41-d27c81c71698",
+            "label": "Note",
+            "description": "Get 34 Thieving"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5fb21331-0807-404b-9b21-dc87f63173c7",
+            "label": "Note",
+            "description": "Deposit all Take coins Bronze full helm Shears & spade (4 Shrimp)"
+          }
+        },
+        {
+          "taskId": 448561
+        },
+        {
+          "customItem": {
+            "id": "route-note-955eb8e8-3acf-48a4-a4d1-dfbf28a1a1e4",
+            "label": "Note",
+            "description": "Buy Steel pickaxe"
+          }
+        },
+        {
+          "taskId": 197154
+        },
+        {
+          "customItem": {
+            "id": "route-note-9819722a-3275-43db-95dd-d67a9cfd5346",
+            "label": "Note",
+            "description": "Run to Chaeldar Pick a Slayer task Buy Enchanted gem Buy Spiny helmet Buy Anti-dragon shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e8fbab17-3918-4e59-a240-c87259368c09",
+            "label": "Note",
+            "description": "Fairy ring AJP"
+          }
+        },
+        {
+          "taskId": 629158
+        },
+        {
+          "taskId": 295558
+        },
+        {
+          "customItem": {
+            "id": "route-note-8e462b4a-88ac-40a0-a9a0-fd14ba47e4d8",
+            "label": "Note",
+            "description": "Take rake from Leprechaun"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c8964dfd-1531-4c3a-92d2-7ce16efde3da",
+            "label": "Note",
+            "description": "Buy 2 compost And seed dibber"
+          }
+        },
+        {
+          "taskId": 338745
+        },
+        {
+          "taskId": 820535
+        },
+        {
+          "taskId": 475068
+        },
+        {
+          "customItem": {
+            "id": "route-note-242f504e-3d75-4646-a4d3-2bd5fd201e6d",
+            "label": "Note",
+            "description": "Find some Guards"
+          }
+        },
+        {
+          "taskId": 185957
+        },
+        {
+          "taskId": 833614
+        },
+        {
+          "customItem": {
+            "id": "route-note-0f622456-f4aa-48b4-b49b-ccf705883d28",
+            "label": "Note",
+            "description": "Deposit all Take coins"
+          }
+        },
+        {
+          "taskId": 378422
+        },
+        {
+          "taskId": 202766
+        },
+        {
+          "taskId": 871878
+        },
+        {
+          "taskId": 940038
+        },
+        {
+          "taskId": 500048
+        },
+        {
+          "taskId": 581496
+        },
+        {
+          "taskId": 726624
+        },
+        {
+          "customItem": {
+            "id": "route-note-3c43be63-ea6c-45e7-b78b-a1c6e2ad8e42",
+            "label": "Note",
+            "description": "Quetzal to Hunter Guild"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-89de968e-d5c7-4ab7-b19f-d9bcdd88e510",
+            "label": "Note",
+            "description": "Deposit all Take Bird snare 3 Box traps Butterfly net"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9cfed56f-c1f4-409c-b766-33aa780c1891",
+            "label": "Note",
+            "description": "Get 57 Hunter Novice: Gillman Adept: Ornus until Pyre fox, then Cervus Exprt: Aco until Sunlight Antelope, then Teco"
+          }
+        },
+        {
+          "taskId": 453889
+        },
+        {
+          "taskId": 483732
+        },
+        {
+          "taskId": 721602
+        },
+        {
+          "taskId": 617626
+        },
+        {
+          "customItem": {
+            "id": "route-note-c6a17834-8188-4ee7-83e5-69d07aa5f1f3",
+            "label": "Note",
+            "description": "Unlock your Tier 3 Relic and Karamja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6d99413-bade-4b2c-b106-16396bae8970",
+      "name": "Prayer and High alchemy",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-c2506557-103d-4999-8620-8bbcc0febb1f",
+            "label": "Note",
+            "description": "Deposit all Take coins Quetzal whistle 10 Quetzal feed 4 Jugs of wine (Bronze pickaxe)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-93e64f3e-2b10-4c49-8662-cab0fc5bd45a",
+            "label": "Note",
+            "description": "Fill Jugs with water"
+          }
+        },
+        {
+          "taskId": 267489
+        },
+        {
+          "customItem": {
+            "id": "route-note-6f1f1a3e-d269-456a-9fbc-e7aa4aec2020",
+            "label": "Note",
+            "description": "Make Soft clay Drop the jugs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4170c9c2-c60f-4382-8a5e-11a939b8ae9a",
+            "label": "Note",
+            "description": "Buy 3 Limestone Bricks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ec445450-fb45-4842-91a5-1d420e480262",
+            "label": "Note",
+            "description": "Buy Mithril full helm Buy Addy full helm"
+          }
+        },
+        {
+          "taskId": 458524
+        },
+        {
+          "customItem": {
+            "id": "route-note-33723c95-26ce-417f-be7f-81034bba504d",
+            "label": "Note",
+            "description": "Buy 15 pineapples"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e873d7c6-1559-4e81-8f1e-9072ccc2c9c1",
+            "label": "Note",
+            "description": "Deposit pineapples Deposit full helms"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0dcf6e1-69b1-453d-a807-a6dc7aa79123",
+            "label": "Note",
+            "description": "Buy a Rune mace"
+          }
+        },
+        {
+          "taskId": 954979
+        },
+        {
+          "customItem": {
+            "id": "route-note-f2cb51d2-6668-4f67-885b-2dd746ec573d",
+            "label": "Note",
+            "description": "Get 8 Attack"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-236ef02b-cfaa-42fe-b6af-a7ae5e556a39",
+            "label": "Note",
+            "description": "Buy Steel platelegs Mithril platelegs Addy platelegs Mithril platebody Addy platebody Mithril spear Addy spear Addy scimitar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba696417-ca0d-4859-922b-a6f396048a4d",
+            "label": "Note",
+            "description": "Deposit weapons and armour Take coins 15 Pineapples Drain your Prayer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c8c23dd1-02d2-4b1c-9d95-61ecd7adb037",
+            "label": "Note",
+            "description": "Store at Leprechaun"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-784a1b91-f460-4325-9fdd-70cf01d2953c",
+            "label": "Note",
+            "description": "Close the bin lol"
+          }
+        },
+        {
+          "taskId": 799280
+        },
+        {
+          "customItem": {
+            "id": "route-note-142fb396-89c6-48e3-a3a7-d79c8020dad5",
+            "label": "Note",
+            "description": "Buy Rune pickaxe Buy 50 Law runes"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79e78bae-8a80-42db-aeb2-1e904cbba852",
+            "label": "Note",
+            "description": "Deposit all Take coins Anti-dragon shield (equip it) Quetzal whistle 617-1600 Blessed bone shards Butterfly net 2-4 Jugs of wine (DO NOT DRINK) Mithril legs, body and helm Steel platelegs Addy legs, body and helm Spiny helmet"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dc84eba3-ecab-41b2-8599-5422a2286e16",
+            "label": "Note",
+            "description": "Quetzal to Tal Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4d539bd9-4049-4158-85f2-c3d3bd014791",
+            "label": "Note",
+            "description": "500 Mind & Chaos runes 800 Nature runes 1500 Air, Water, Earth & Fire 100 Cosmic runes, 50 Death rune"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-94f26c02-48fb-495c-804e-c35fb7cbc049",
+            "label": "Note",
+            "description": "Bury their bones Keep 6 blue dragonhide Defensive cast water spells Low alch Nature runes at 21 Magic"
+          }
+        },
+        {
+          "taskId": 188954
+        },
+        {
+          "taskId": 216809
+        },
+        {
+          "taskId": 577208
+        },
+        {
+          "customItem": {
+            "id": "route-note-227e7c0d-2862-4545-a46d-8204365d7711",
+            "label": "Note",
+            "description": "Keep alching, you goat"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2d74c691-4dde-4cd3-a767-d3f4c436ba26",
+            "label": "Note",
+            "description": "Bless your wine"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a13b45d2-d463-4790-a098-2399b997a9fc",
+            "label": "Note",
+            "description": "Get 43-50 Prayer"
+          }
+        },
+        {
+          "taskId": 815021
+        },
+        {
+          "taskId": 958693
+        },
+        {
+          "customItem": {
+            "id": "route-note-e3d42800-3008-40e6-accc-b1254280b1a3",
+            "label": "Note",
+            "description": "Defeat a Hill Giant"
+          }
+        },
+        {
+          "taskId": 881653
+        },
+        {
+          "customItem": {
+            "id": "route-note-d031a4ae-fa10-4717-a14a-a78c09651cf8",
+            "label": "Note",
+            "description": "Kill 5 bunnies (Kill Tree spirits for Rune axe)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ba09acee-a853-4902-99af-244cb47262d9",
+            "label": "Note",
+            "description": "Ring mould Ball of wool Two Cosmic runes Emerald Ruby Two Gold bars"
+          }
+        },
+        {
+          "taskId": 856888
+        },
+        {
+          "taskId": 490026
+        },
+        {
+          "customItem": {
+            "id": "route-note-e66f618b-bca1-48d6-b8f9-0d99c22bb001",
+            "label": "Note",
+            "description": "Cast Teleport to House"
+          }
+        },
+        {
+          "taskId": 500789
+        },
+        {
+          "taskId": 575483
+        },
+        {
+          "taskId": 100785
+        },
+        {
+          "customItem": {
+            "id": "route-note-68b630d9-ab4e-4ddc-9294-415f7128b5a4",
+            "label": "Note",
+            "description": "Grab an Adamanat scimitar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7648ea27-fcaf-40a1-99ed-94ba04cafb27",
+            "label": "Note",
+            "description": "Hop worlds or relog after doing it Claim back the item"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6a7b2076-76a3-4dce-b2fe-db978f9c61e9",
+            "label": "Note",
+            "description": "Get 55 Magic"
+          }
+        },
+        {
+          "taskId": 876773
+        },
+        {
+          "customItem": {
+            "id": "route-note-bb898719-1062-4493-a291-40dad2b11878",
+            "label": "Note",
+            "description": "Choose Skilling OR Combat route"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5f57a0bf-2566-4f88-9a86-662c77e3d32e",
+      "name": "Skilling route",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-293e25c3-03eb-4146-a046-504c3a2a8757",
+            "label": "Note",
+            "description": "Deposit all Take coins Steel pickaxe Rune pickaxe Tinderbox Seaweed (Steel axe) Staff of air (equip)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-237b0e5f-8fd7-47aa-b304-4e7738e934b1",
+            "label": "Note",
+            "description": "Skip with Barbarian Gathering"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c1c91be2-bdf0-437a-94dc-2be801b6229c",
+            "label": "Note",
+            "description": "Skip with barbarian Fly fishing rod Lobster pot Harpoon Big fishing net 100 bait & 2k feathers"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-00a0f571-23e0-4804-a324-1c1fda634f6a",
+            "label": "Note",
+            "description": "F :Tlatli rainforest: Rock climb with Alacrity"
+          }
+        },
+        {
+          "taskId": 107451
+        },
+        {
+          "taskId": 564462
+        },
+        {
+          "taskId": 533985
+        },
+        {
+          "taskId": 821010
+        },
+        {
+          "taskId": 944660
+        },
+        {
+          "taskId": 681951
+        },
+        {
+          "taskId": 781909
+        },
+        {
+          "customItem": {
+            "id": "route-note-ce04ca09-ff0f-4317-a2ea-8659a0825b3d",
+            "label": "Note",
+            "description": "Find a Cosmic talisman in a Casket"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a3ffa1c6-b947-452e-a350-2c40b839c7e9",
+            "label": "Note",
+            "description": "Lodestone to Karamja"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-35430ee9-b0c5-435a-94d8-61764afc4fc6",
+            "label": "Note",
+            "description": "Receive an Agility Ticket Get 10 tickets"
+          }
+        },
+        {
+          "taskId": 561142
+        },
+        {
+          "taskId": 107550
+        },
+        {
+          "customItem": {
+            "id": "route-note-b7d93524-4092-4f42-b914-2c90cc645786",
+            "label": "Note",
+            "description": "46 for Heart of Darkness 50 for Wyrm Course Skip with Hotfoot/Barbarian"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-07ab8d35-2c9b-4f77-86e3-99115be9ad81",
+            "label": "Note",
+            "description": "Pick and drop 5 seaweed"
+          }
+        },
+        {
+          "taskId": 824653
+        },
+        {
+          "taskId": 478195
+        },
+        {
+          "customItem": {
+            "id": "route-note-3b5e093c-196c-4e9d-b7eb-c956cff30011",
+            "label": "Note",
+            "description": "Use minigame teleport"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-72e4d00e-ed1f-410d-a33b-bd9d5417232b",
+            "label": "Note",
+            "description": "Deposit all Take coins Water runes Chaos runes Earth runes 10 Ixcoztic white Death runes (Steel axe) (Rune pickaxe) Wear Anti-dragon shield"
+          }
+        },
+        {
+          "taskId": 831433
+        },
+        {
+          "customItem": {
+            "id": "route-note-7a9f03e8-cf14-4cc8-8d23-7d362404f5bd",
+            "label": "Note",
+            "description": "Run through hidden wall Visit Crandor Kill a Lesser Demon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-11ed3d78-78a5-4b4e-b88f-f8cb2cb9e60c",
+            "label": "Note",
+            "description": "Lodestone to Karamja"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1db27717-26e3-4bf9-9cf6-df9efee1e187",
+            "label": "Note",
+            "description": "Use the ropeswing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-95f9f062-d74e-44b4-9696-5e929fa7310c",
+            "label": "Note",
+            "description": "Mine some Gold ore"
+          }
+        },
+        {
+          "taskId": 345184
+        },
+        {
+          "taskId": 508160
+        },
+        {
+          "taskId": 491499
+        },
+        {
+          "customItem": {
+            "id": "route-note-26325749-a951-47ab-b9e2-1610cc6fc01d",
+            "label": "Note",
+            "description": "Lodestone to Karamja"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4644c334-dfba-4b25-95c0-27a82cb385dc",
+            "label": "Note",
+            "description": "Use the Cart system"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a2d51830-0fac-4c6f-9f25-f32c28faea36",
+            "label": "Note",
+            "description": "Deposit all (Take fishing rod) (Fly fishing rod) (Bait & feathers)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b90c0129-6e1b-4829-8802-41029fa98beb",
+            "label": "Note",
+            "description": "Catch a Pike Catch 2 inventories"
+          }
+        },
+        {
+          "taskId": 464855
+        },
+        {
+          "customItem": {
+            "id": "route-note-fe3ad9d8-a001-4d4a-91c1-4a8cbcdc064b",
+            "label": "Note",
+            "description": "Deposit all Take coins Chisel & Knife Quetzal whistle Teasing stick Earth & fire runes Law & chaos runes Tinderbox (Small fishing net) (Rune pickaxe) (Steel axe)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-460893f2-3a34-415a-bd20-3876006a7675",
+            "label": "Note",
+            "description": "Mine a red topaz"
+          }
+        },
+        {
+          "taskId": 697313
+        },
+        {
+          "taskId": 297339
+        },
+        {
+          "taskId": 761238
+        },
+        {
+          "taskId": 469934
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e661e94-e034-4eab-b654-95300956524a",
+            "label": "Note",
+            "description": "Exit Shilo"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f9ef8438-8923-4b49-8245-5554f0186383",
+            "label": "Note",
+            "description": "Visit the Cairn Isle"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-aebc2b8b-c63f-4676-bc04-bd2af16d5969",
+            "label": "Note",
+            "description": "Trap a Horned graahk"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9341997f-8cfc-49ee-b4ca-9b962f598f5f",
+            "label": "Note",
+            "description": "Get 1 fur and 2 tatty fur"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9117261f-2b15-4133-95c1-391493dbb8cd",
+            "label": "Note",
+            "description": "Fletch one into arrowshafts"
+          }
+        },
+        {
+          "taskId": 600849
+        },
+        {
+          "customItem": {
+            "id": "route-note-63bd907d-0811-4c7c-be35-7fb6b3faf2a6",
+            "label": "Note",
+            "description": "Make a spider on a shaft Light some logs Cook the spider Did you burn it?"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-330b0c5d-698d-455c-9fcf-618ced922e38",
+            "label": "Note",
+            "description": "Buy a Machete Pestle and Mortar Antipoison Hammer 3 Bronze bars (more if <16 Smithing)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4051d95d-e0c0-4038-97fd-38fa8a285734",
+            "label": "Note",
+            "description": "Kill a Jogre Pick the bones Ez Karamja diary"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-41973c37-13bb-4439-9b34-094deafdc909",
+            "label": "Note",
+            "description": "Lodestone to Karamja"
+          }
+        },
+        {
+          "taskId": 921905
+        },
+        {
+          "customItem": {
+            "id": "route-note-9d26fb00-47ea-4a09-bcff-03b20ed7ed6d",
+            "label": "Note",
+            "description": "Use lamp to get 27 Farming"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-84dfb97b-41e3-4924-aacf-3347120b9466",
+            "label": "Note",
+            "description": "Buy 100 buckets of sand Buy 100 soda ash Make 100 molten glass"
+          }
+        },
+        {
+          "taskId": 707741
+        },
+        {
+          "customItem": {
+            "id": "route-note-49013634-87d1-4043-83c3-579f80a1a55d",
+            "label": "Note",
+            "description": "Grab your Graahk furs and coins"
+          }
+        },
+        {
+          "taskId": 610932
+        },
+        {
+          "customItem": {
+            "id": "route-note-53f0f313-a36a-4a0e-82e9-860a2893df49",
+            "label": "Note",
+            "description": "Run north to The Darkfrost"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3cc52d2b-dbb9-4379-aaf8-42bb4aab980d",
+            "label": "Note",
+            "description": "You can now do Combat route or Next part"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d4aca107-51a0-4699-b0e2-7be916e5f461",
+      "name": "Combat Route",
+      "items": [
+        {
+          "taskId": 751164
+        },
+        {
+          "customItem": {
+            "id": "route-note-569c9090-e116-48bf-be4e-7d7a97fc4dd1",
+            "label": "Note",
+            "description": "Chaeldar my beloved You should get: 55 Attack 55 Strength 55 Defence"
+          }
+        },
+        {
+          "taskId": 243575
+        },
+        {
+          "taskId": 271192
+        },
+        {
+          "customItem": {
+            "id": "route-note-c4fa327a-0268-4c75-bf4f-9ac81893f3fd",
+            "label": "Note",
+            "description": "Quetzal to Cam Torum"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-50e7f35f-5b95-4e41-8f9a-69d3100186e9",
+            "label": "Note",
+            "description": "Kill ~225 Sulphur Naguas Get Sulphur blades Give Sulphurous essence to Eyatlalli in the Lunar Chest room Get ~30 Runecraft passively"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7112dbfd-8882-4883-9642-5d51c763e7ad",
+            "label": "Note",
+            "description": "You can now do skilling route or next part"
+          }
+        }
+      ]
+    },
+    {
+      "id": "48fa9e14-5cdf-4205-ba5b-d67b832db304",
+      "name": "Fire cape",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-5e74693a-da5b-4531-8127-681a89d2918c",
+            "label": "Note",
+            "description": "F :Tlatli rainforest: Rock climb with Alacrity"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0c66153c-18f9-498b-b07f-c76aba821d3f",
+            "label": "Note",
+            "description": "Mine iron rocks For Heart of Darkness"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2fd78477-9004-40d6-8092-82f7427c1ed8",
+            "label": "Note",
+            "description": "Heart of Darkness"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c35924d5-926f-4f74-854d-ee2a94cefde0",
+            "label": "Note",
+            "description": "(Get Pendant of Ates) (Glacial Temotli) (Rune platebody) (Rune platelegs) (Varlamore Echo orb)"
+          }
+        },
+        {
+          "taskId": 396695
+        },
+        {
+          "taskId": 340566
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4a4a145-51fd-4a6f-bd49-0be4abb3854a",
+            "label": "Note",
+            "description": "Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-66d12002-6663-47d1-8529-d620de35a1f6",
+            "label": "Note",
+            "description": "Vale Totems Miniquest"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df9d6de2-7031-448d-a812-4177863093dc",
+            "label": "Note",
+            "description": "Skip with Barbarian Skip if did tree spirits"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-644a3244-7196-4c22-8f08-c5436611b971",
+            "label": "Note",
+            "description": "Get 50 Woodcutting Use Forestry kit Spot to mass spawn events (Get Fletching knife)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a7a40d98-e97b-41fe-a2fb-d267360ce02d",
+            "label": "Note",
+            "description": "Possible skip with Woodsman"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-34d78f12-6bf3-4f61-98dc-6efebb9f4e28",
+            "label": "Note",
+            "description": "Get coins"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2f82b172-3a2c-4fd1-8f12-771bb8cbc1e4",
+            "label": "Note",
+            "description": "Quetzal to Hunter guild"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-caf7f23a-af58-4bc8-b053-41d8847431fe",
+            "label": "Note",
+            "description": "Buy plant pot Trowel Watering can"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9b446872-bf28-436c-b378-156b5649e6ec",
+            "label": "Note",
+            "description": "Pick 9 sweetcorn"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ade6c6f7-00a5-4e95-96b1-11cbf0f05df6",
+            "label": "Note",
+            "description": "Make and water sapling"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-214a2170-29f7-4e58-a704-925c52a49a83",
+            "label": "Note",
+            "description": "Lodestone to Karamja"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-623c7097-66b7-49f1-bcb9-14e4d5282020",
+            "label": "Note",
+            "description": "Protect it Set a timer for 192 min (~3h) Deposit tools at Leprechaun"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6eaf502d-453e-4963-9210-93161e0acf70",
+            "label": "Note",
+            "description": "Shilo: Stepping stones with Alacrity"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-22929835-29a5-4555-a7df-52899d2ba7cb",
+            "label": "Note",
+            "description": "Skip with Barbarian Deposit all Take feathers Fly fishing rod"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0005dcf3-38be-4c7b-b5cd-d0e50b7848f9",
+            "label": "Note",
+            "description": "Optional skip (For Tai Bwo Wannai Trio)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0d755859-be7e-4446-88b5-07f41cc5e101",
+            "label": "Note",
+            "description": "Deposit all Karamja gloves (equip) Take chisel Machete Spade Antipoison (3) 4 pike (Rune pickaxe) (Addy/rune axe)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8d9cef54-0b84-434b-bafc-e015e6f93645",
+            "label": "Note",
+            "description": "Get full inventory of cut gems Topaz, Opal, Jade only Get at least 3 cut Red topaz"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0cef17db-552f-43b6-8e1c-3bafe820804a",
+            "label": "Note",
+            "description": "Exit Shilo"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-393d0917-6567-4ebd-95f9-3df14ab899df",
+            "label": "Note",
+            "description": "Keep 3 cut Red topaz Get 1300 Trading sticks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5ae348ee-d2f7-4ad7-a19d-74faafe46152",
+            "label": "Note",
+            "description": "Repair 1 village fence"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3881c611-b66b-4a30-b72a-a2708c032d84",
+            "label": "Note",
+            "description": "Tell him you've been a good boy Get some Trading sticks"
+          }
+        },
+        {
+          "taskId": 779475
+        },
+        {
+          "customItem": {
+            "id": "route-note-4528930e-1719-4187-9b5b-a9f07e12cb52",
+            "label": "Note",
+            "description": "Cut 1 Teak log Cut 1 Mahogany log"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-de063f10-4013-4337-b88b-ee96c1e10c3c",
+            "label": "Note",
+            "description": "Cut dense jungle Get Gout Tuber GOOD LUCK LOL"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bf2473f4-ffc2-41ff-b94a-1ff9ab4e89a9",
+            "label": "Note",
+            "description": "Exchange 3 Red topaz and tuber Get an Red topaz machete"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fafa85b4-ba9e-403e-9731-e1a5a396e575",
+            "label": "Note",
+            "description": "Do Tiadeche part Catch a Karambwan Apple tree should take 1-2h"
+          }
+        },
+        {
+          "taskId": 823573
+        },
+        {
+          "taskId": 677184
+        },
+        {
+          "customItem": {
+            "id": "route-note-a85d8bf2-8a15-40c2-bbf7-4fc9b5b214ad",
+            "label": "Note",
+            "description": "Big net fish Cosmic talismans Silver bars Mining with Hotfoot OR Trade with Tokkul and smelt Tiara mould at shop to the east Cosmic Tiaras in Zanaris"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a74da3a9-188d-40a5-8aa3-ca8d86dbebfa",
+            "label": "Note",
+            "description": "Kill Sulphur naguas Trade essence to Eyatalli"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2dd00c2d-eb3d-4a0f-8809-d003e1f4bda2",
+            "label": "Note",
+            "description": "Use easier method if possible"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cd61550f-036a-4ba7-b368-177311afafb2",
+            "label": "Note",
+            "description": "Use the lamp on Runecrafting"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79c7eb81-9b42-4dc7-ba1c-a1e77c6aa247",
+            "label": "Note",
+            "description": "Melee only is tough But you're the GOAT Use lamp for 64 Ranged"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d2244dbe-fb74-4869-a4ee-96e73f29e1f3",
+            "label": "Note",
+            "description": "Get Mixed hide armour"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d037b19e-392b-4b22-86d7-a63a3186a391",
+            "label": "Note",
+            "description": "Crab or Slayer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c705ec60-36eb-4075-a186-d7f0afe386c7",
+            "label": "Note",
+            "description": "Vale Totems ftw"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e372f0ab-0399-4449-aba8-19f53d337c4a",
+            "label": "Note",
+            "description": "Get 2000 Sunlight bolts (91 Hunter for Moonlight bolts)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4edf7a57-06c5-42ad-a496-222120bf1636",
+            "label": "Note",
+            "description": "(Rune kite from Wave 2 Colo)"
+          }
+        },
+        {
+          "taskId": 771915
+        },
+        {
+          "customItem": {
+            "id": "route-note-d6c3bc63-4f3c-459e-af2b-1b51f2a8f080",
+            "label": "Note",
+            "description": "Now go have fun"
+          }
+        }
+      ]
+    }
+  ]
+}

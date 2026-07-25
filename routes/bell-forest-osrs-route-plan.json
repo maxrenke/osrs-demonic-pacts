@@ -1,0 +1,665 @@
+{
+  "name": "First 1000 Points in 45 Minutes",
+  "taskType": "LEAGUE_6",
+  "author": "Leagues Lizards Route Planner",
+  "sections": [
+    {
+      "id": "route-section-3c4d068e-a641-4087-86f0-abcc65075e27",
+      "name": "Yama's Lair",
+      "items": [
+        {
+          "taskId": 821838
+        },
+        {
+          "taskId": 268116
+        },
+        {
+          "customItem": {
+            "id": "route-note-dc83d740-2f04-4a3e-ada0-9f270193d938",
+            "label": "Note",
+            "description": "Use at least 1 pact point (important for ammo regen)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6ff34f82-4cbf-4755-9add-99575184c452",
+            "label": "Note",
+            "description": "Keep starter items we will use almost all of them"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-9e2c6add-5ce3-40a7-8852-f40f80c40bb1",
+      "name": "Civitas Area",
+      "items": [
+        {
+          "taskId": 752648
+        },
+        {
+          "taskId": 449061
+        },
+        {
+          "taskId": 581293
+        },
+        {
+          "taskId": 630107
+        },
+        {
+          "customItem": {
+            "id": "route-note-725d85e3-2173-4ef3-b78c-1aad4b978b53",
+            "label": "Note",
+            "description": "Well done Harry! Well done!"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-daaca8ed-8272-4679-80be-d6273b6ca3a2",
+            "label": "Note",
+            "description": "Pickpocket Citizens switching to Bakery Stall if low on HP"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-deceb3e3-039d-4629-95eb-d1ec3d0441f9",
+            "label": "Note",
+            "description": "Aim for ~200gp total from pickpocketing"
+          }
+        },
+        {
+          "taskId": 715588
+        },
+        {
+          "taskId": 605609
+        },
+        {
+          "taskId": 403737
+        },
+        {
+          "taskId": 185957
+        },
+        {
+          "taskId": 900715
+        },
+        {
+          "taskId": 604357
+        },
+        {
+          "taskId": 532949
+        },
+        {
+          "customItem": {
+            "id": "route-note-aa2e4f44-aadd-4e79-a835-ada60fa88676",
+            "label": "Note",
+            "description": "Buy a Silk"
+          }
+        },
+        {
+          "taskId": 371632
+        },
+        {
+          "taskId": 673457
+        },
+        {
+          "customItem": {
+            "id": "route-note-9682f3e8-746f-4f11-81c1-439bb8904488",
+            "label": "Note",
+            "description": "Buy Moon-lite, Stew, Cup of Tea at The Flaming Arrow (pub icon, East)"
+          }
+        },
+        {
+          "taskId": 628088
+        },
+        {
+          "customItem": {
+            "id": "route-note-19aa3818-3d4b-4765-b5a0-210f22a57025",
+            "label": "Note",
+            "description": "Buy Sheers at Artima's Crafting Supplies (needle icon East)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b2a6b9ef-a96c-475c-baef-7313dec0956a",
+            "label": "Note",
+            "description": "Kill Rabbit, take meat and bones (slight bottleneck, you will pass here later)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ae41878d-c382-4aac-9ae0-184e0f408c16",
+            "label": "Note",
+            "description": "Go inside Colosseum and down stairs"
+          }
+        },
+        {
+          "taskId": 369759
+        },
+        {
+          "customItem": {
+            "id": "route-note-54290405-8de0-4e18-aa31-e6fbee0d2dd1",
+            "label": "Note",
+            "description": "Head to Docks North"
+          }
+        },
+        {
+          "taskId": 660840
+        },
+        {
+          "customItem": {
+            "id": "route-note-9de7b11f-6a17-4aa7-b665-97a18784de1a",
+            "label": "Note",
+            "description": "Exit Civitas to the South"
+          }
+        },
+        {
+          "taskId": 650809
+        },
+        {
+          "taskId": 942943
+        },
+        {
+          "taskId": 629158
+        },
+        {
+          "taskId": 725580
+        },
+        {
+          "customItem": {
+            "id": "route-note-24b3e27d-6a1a-4c62-9ebe-e444a2293d8f",
+            "label": "Note",
+            "description": "Many rats around houses south of Civitas"
+          }
+        },
+        {
+          "taskId": 261969
+        },
+        {
+          "customItem": {
+            "id": "route-note-3ecccafc-4ed7-4972-a10b-6aa20ae260c5",
+            "label": "Note",
+            "description": "North back into Civitas (alter icon)"
+          }
+        },
+        {
+          "taskId": 260556
+        },
+        {
+          "taskId": 990277
+        },
+        {
+          "taskId": 345037
+        },
+        {
+          "taskId": 727738
+        },
+        {
+          "customItem": {
+            "id": "route-note-0fc4d5f9-fb89-4d3b-a158-da5dacd448df",
+            "label": "Note",
+            "description": "Buy Apron and any Cape at Floria's Fashion (clothing icon, West)"
+          }
+        },
+        {
+          "taskId": 582846
+        },
+        {
+          "customItem": {
+            "id": "route-note-04ab14c3-97d8-4bff-b08b-b77f449f4a8b",
+            "label": "Note",
+            "description": "Exit West of the City"
+          }
+        },
+        {
+          "taskId": 205880
+        },
+        {
+          "customItem": {
+            "id": "route-note-18781f8a-a3d1-4de0-a2b8-c0393dfd93ed",
+            "label": "Note",
+            "description": "Buy Rake at Agelus' Farm Shop"
+          }
+        },
+        {
+          "taskId": 378115
+        },
+        {
+          "taskId": 576161
+        },
+        {
+          "customItem": {
+            "id": "route-note-a939056a-b5c7-49e9-ba46-ea8a60bda953",
+            "label": "Note",
+            "description": "Grab meat (the Buffalo's)"
+          }
+        },
+        {
+          "taskId": 323813
+        },
+        {
+          "customItem": {
+            "id": "route-note-d4bfdf8f-d360-403d-9f21-59b31a5f70fb",
+            "label": "Note",
+            "description": "Insult someone who is wearing a different color apron than you"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c0b5ade8-49f7-4077-83d4-e1959ebac510",
+            "label": "Note",
+            "description": "Use cooked meat again on Oven/Stove to burn it"
+          }
+        },
+        {
+          "taskId": 861651
+        },
+        {
+          "taskId": 248975
+        },
+        {
+          "taskId": 967877
+        },
+        {
+          "taskId": 475068
+        },
+        {
+          "customItem": {
+            "id": "route-note-2ac03fbc-abd5-4c11-ada0-f4b71b53d7d5",
+            "label": "Note",
+            "description": "Keep Wool for Later"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-bda32101-bda6-43f9-8f89-020215b6de62",
+      "name": "West of Civitas",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-9dcc5b09-f5fc-476f-a8fc-01f7f22e87bd",
+            "label": "Note",
+            "description": "Head West away from the city"
+          }
+        },
+        {
+          "taskId": 855507
+        },
+        {
+          "customItem": {
+            "id": "route-note-d6d89853-ed8a-4ad5-9cb2-8d7394ae9e3c",
+            "label": "Note",
+            "description": "Tin may be a bottleneck, you will pass more tin rocks later"
+          }
+        },
+        {
+          "taskId": 854639
+        },
+        {
+          "customItem": {
+            "id": "route-note-7e071460-80e0-46fa-a739-112df4f62c96",
+            "label": "Note",
+            "description": "Mine and keep at least 1 tin and 1 copper for later"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-7c0f4333-c6fd-4c42-bdfc-5c409db45664",
+      "name": "Cam Torum",
+      "items": [
+        {
+          "taskId": 408881
+        },
+        {
+          "taskId": 924064
+        },
+        {
+          "customItem": {
+            "id": "route-note-58d7f4cd-da80-4b35-8f24-3e8b31ddeb75",
+            "label": "Note",
+            "description": "Buy Meat Pie at Yarnio's Baked Goods"
+          }
+        },
+        {
+          "taskId": 790299
+        },
+        {
+          "customItem": {
+            "id": "route-note-d02beef2-fc23-4f86-9049-3424df194dca",
+            "label": "Note",
+            "description": "Buy Torch at Cam Torum General Store"
+          }
+        },
+        {
+          "taskId": 210649
+        },
+        {
+          "customItem": {
+            "id": "route-note-92ada857-9568-4ab3-8cb1-86da013e42f5",
+            "label": "Note",
+            "description": "Buy Iron Dagger at Cam Torum Blacksmith"
+          }
+        },
+        {
+          "taskId": 254197
+        },
+        {
+          "taskId": 191883
+        },
+        {
+          "customItem": {
+            "id": "route-note-bddad8a5-9865-4438-be8c-53f60419ef3e",
+            "label": "Note",
+            "description": "Empty milk bucket and fill with water (keep for later)"
+          }
+        },
+        {
+          "taskId": 489036
+        },
+        {
+          "taskId": 954979
+        },
+        {
+          "customItem": {
+            "id": "route-note-81b00819-3889-4e72-bbcd-5bc688920246",
+            "label": "Note",
+            "description": "Home Teleport takes you to Civitas near Quetzals"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-e7b8c6e6-f125-48c7-b64f-0057190b3578",
+      "name": "Tal Teklan",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-d8940572-9e81-4806-b937-16de2ff3bcdd",
+            "label": "Note",
+            "description": "Quetzal to Tal Teklan"
+          }
+        },
+        {
+          "taskId": 253541
+        },
+        {
+          "taskId": 595182
+        },
+        {
+          "taskId": 265652
+        },
+        {
+          "customItem": {
+            "id": "route-note-32e45f28-b942-4c13-9b2f-53014fc5fb00",
+            "label": "Note",
+            "description": "Buy Iron Arrows"
+          }
+        },
+        {
+          "taskId": 387737
+        },
+        {
+          "customItem": {
+            "id": "route-note-8042b786-e843-45fd-bc46-fe545fc43737",
+            "label": "Note",
+            "description": "Run East to Lift Platform"
+          }
+        },
+        {
+          "taskId": 149894
+        },
+        {
+          "taskId": 555448
+        },
+        {
+          "taskId": 198611
+        },
+        {
+          "customItem": {
+            "id": "route-note-125d6364-ae7d-4d56-86b9-cf0bdd598ae9",
+            "label": "Note",
+            "description": "Run South East (Kastori Basement)"
+          }
+        },
+        {
+          "taskId": 903325
+        },
+        {
+          "customItem": {
+            "id": "route-note-a1bed057-2574-4252-b018-9e3671114fd0",
+            "label": "Note",
+            "description": "Keep Ashes"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df5a0b8d-452c-47b7-9f7e-9c8b413fd1b8",
+            "label": "Note",
+            "description": "Run back to Tal Teklan, a lot closer than it seems"
+          }
+        },
+        {
+          "taskId": 852138
+        }
+      ]
+    },
+    {
+      "id": "route-section-4282d25a-13ae-440d-9cf4-6b625ad7948d",
+      "name": "Auburn Valley",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-d858bbbc-e994-4fb3-8c4b-af3990fdbfcf",
+            "label": "Note",
+            "description": "Boat to Auburn Valley (Gloomthorn Trail)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7950bb5-da87-433b-98d3-62465f260801",
+            "label": "Note",
+            "description": "Run North-West"
+          }
+        },
+        {
+          "taskId": 286161
+        },
+        {
+          "customItem": {
+            "id": "route-note-5baf8b5c-90c5-4e50-8393-d065cf15d1cf",
+            "label": "Note",
+            "description": "Many Dead Trees, get 15 woodcutting and Firemaking"
+          }
+        },
+        {
+          "taskId": 710025
+        },
+        {
+          "customItem": {
+            "id": "route-note-f0847e89-f865-4b72-8ff4-f1bcd38b6e63",
+            "label": "Note",
+            "description": "Save 1 log for later"
+          }
+        },
+        {
+          "taskId": 566430
+        },
+        {
+          "taskId": 994203
+        },
+        {
+          "taskId": 261062
+        },
+        {
+          "taskId": 781192
+        },
+        {
+          "taskId": 701804
+        },
+        {
+          "customItem": {
+            "id": "route-note-739670ee-4872-4eed-b61e-89d57d04d6a1",
+            "label": "Note",
+            "description": "Head to Sawmill North West"
+          }
+        },
+        {
+          "taskId": 320983
+        },
+        {
+          "customItem": {
+            "id": "route-note-979ac00e-fe78-45a3-a21f-e7f2b419f92b",
+            "label": "Note",
+            "description": "Run South"
+          }
+        },
+        {
+          "taskId": 111544
+        },
+        {
+          "taskId": 789017
+        }
+      ]
+    },
+    {
+      "id": "route-section-41ddbc3b-d02b-4a76-8d5c-5a9d5205dcad",
+      "name": "Aldarin",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-45c10da6-9aa4-46ed-8129-f6a77a4983b3",
+            "label": "Note",
+            "description": "Fairy ring to CKQ"
+          }
+        },
+        {
+          "taskId": 691535
+        },
+        {
+          "taskId": 627465
+        },
+        {
+          "customItem": {
+            "id": "route-note-2ce42455-569d-4f9a-912c-6ff75ad3f86b",
+            "label": "Note",
+            "description": "Look for the shiny grapes!"
+          }
+        },
+        {
+          "taskId": 597062
+        }
+      ]
+    },
+    {
+      "id": "route-section-c38da26e-1bb7-49a6-a9b8-4172b47e08e1",
+      "name": "Sunset Coast",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-8211b8b7-794c-4da8-9aa1-f9dd49c85a14",
+            "label": "Note",
+            "description": "Quetzal to Sunset Coast"
+          }
+        },
+        {
+          "taskId": 828562
+        },
+        {
+          "taskId": 756975
+        },
+        {
+          "customItem": {
+            "id": "route-note-1061375f-89b5-423d-907f-7164dc8b5ec1",
+            "label": "Note",
+            "description": "Kill 2-3 extra seagulls for bones to bury"
+          }
+        },
+        {
+          "taskId": 364687
+        }
+      ]
+    },
+    {
+      "id": "route-section-7f6040ff-7e3a-4291-8051-0663105e316f",
+      "name": "Avium Savannah",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-c6c45b64-fc5e-4ba3-bc12-85c2b3ff8d79",
+            "label": "Note",
+            "description": "Run East"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-36dbdd38-980f-4638-9d6c-0531ae6a2913",
+            "label": "Note",
+            "description": "Very short and easy quest"
+          }
+        },
+        {
+          "taskId": 267489
+        },
+        {
+          "taskId": 150886
+        },
+        {
+          "customItem": {
+            "id": "route-note-9997c8ce-c74e-4fcd-961a-032ca747c52a",
+            "label": "Note",
+            "description": "Make Soft clay (keep for later)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9aee7f6f-7e6b-4e5e-9e85-9e5658c8097b",
+            "label": "Note",
+            "description": "Shrimp Spot North East"
+          }
+        },
+        {
+          "taskId": 244855
+        },
+        {
+          "taskId": 256479
+        },
+        {
+          "taskId": 801195
+        },
+        {
+          "taskId": 505290
+        },
+        {
+          "customItem": {
+            "id": "route-note-1a3c40d4-3cb5-4f09-bc25-7021fbfa216d",
+            "label": "Note",
+            "description": "You will likely be over 100 by now, if not polish off a couple extra levels"
+          }
+        },
+        {
+          "taskId": 879327
+        },
+        {
+          "taskId": 664430
+        },
+        {
+          "customItem": {
+            "id": "route-note-d8df4384-827f-4fa1-9300-6379447a0030",
+            "label": "Note",
+            "description": "Ash Bae"
+          }
+        },
+        {
+          "taskId": 649079
+        },
+        {
+          "customItem": {
+            "id": "route-note-7e116280-ec9a-4f3c-97a7-4e905d9076dd",
+            "label": "Note",
+            "description": "Enjoy Leagues VI!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4300 @@
+{
+  "id": "2aed0c30-bc6a-4ca1-8e11-9ba5361fb660",
+  "name": "Starting guide",
+  "taskType": "LEAGUE_5",
+  "author": "LAEF",
+  "source": "KebabRuneLeagues",
+  "description": "",
+  "completed": [],
+  "sections": [
+    {
+      "id": "f10fff33-fff4-4a07-ba88-3877a1eee54e",
+      "name": "Starting out: Money & Early Hunter",
+      "description": "",
+      "items": [
+        {
+          "taskId": 2645,
+          "note": "Open the Leagues Menu found within the Journal Panel",
+          "location": {
+            "x": 1665,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2646,
+          "note": "Complete the Leagues Tutorial and begin your adventure",
+          "location": {
+            "x": 1665,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6c65fef4-1d42-4b79-9d4b-5c45710d4619",
+            "label": "Leagues Tutor",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Claim a Spade, Impling jar and Strange device from Tutor\nEquip Dramen Staff & arrows\nComplete one lap of Yama Agility Course",
+          "location": {
+            "x": 1665,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2647,
+          "note": "Level up any of your skills for the first time",
+          "location": {
+            "x": 1665,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 752648,
+          "note": "Turn off your run",
+          "location": {
+            "x": 1664,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1902,
+          "note": "Visit Death's Domain",
+          "location": {
+            "x": 1653,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "31617e45-369b-4471-9a10-085bc4ff7a88",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all",
+          "location": {
+            "x": 1648,
+            "y": 3119,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1764,
+          "note": "Pickpocket a Man or a Woman",
+          "location": {
+            "x": 1668,
+            "y": 3107,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2648,
+          "note": "Reach level 5 in any skill (not including Agility, Hitpoints and Runecraft)",
+          "location": {
+            "x": 1668,
+            "y": 3107,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 673457,
+          "note": "Cry near a child.",
+          "location": {
+            "x": 1676,
+            "y": 3108,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e23d8e7b-e42a-4567-ba8c-088a1b3d985d",
+            "label": "Fill inventory with 27 cakes",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1688,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 900715,
+          "note": "<span class=\"scp\" data-skill=\"Thieving\" data-level=\"5\" style=\"position:relative;display:inline-block;height:1em;\"><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"/w/Thieving\" title=\"Thieving\"><img alt=\"Thieving\" src=\"/images/Thieving_icon.png?973fe\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element\" data-file-width=\"25\" data-file-height=\"25\"></a></span> 5 <a href=\"/w/Thieving\" title=\"Thieving\">Thieving</a></span>\nSteal some bread from a Bakery Stall",
+          "location": {
+            "x": 1687,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2649,
+          "note": "Reach level 10 in any skill (not including Agility and Hitpoints)",
+          "location": {
+            "x": 1688,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2650,
+          "note": "Reach level 20 in any skill",
+          "location": {
+            "x": 1688,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "959c0b22-630f-423f-8690-15771710649a",
+            "label": "General store",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Sell 26 cakes\nKeep 1 cake\nBuy bird snare & 3 box traps\nBuy hammer, chisel & knife",
+          "location": {
+            "x": 1670,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3795,
+          "note": "20 Thieving Kandarin, Kourend, Tirannwn, or Varlamore\nSteal some silk from a silk stall",
+          "location": {
+            "x": 1679,
+            "y": 3116,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5ece74e6-05ad-44a4-9067-abe9cffe6b59",
+            "label": "The Flaming Arrow",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy a stew\nBuy 8 jugs of wine",
+          "location": {
+            "x": 1714,
+            "y": 3115,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1191,
+          "note": "Give Oli some Stew in Civitas illa Fortis",
+          "location": {
+            "x": 1653,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b0c63cb8-4cad-4147-a3f2-48fe3303e8e1",
+            "label": "Floria's Fashion",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy a Green cape\nEquip it\nEveryone should now know that you're the GOAT\nDon't forget to say 'nice cape' if you see another one\nBuy a White apron",
+          "location": {
+            "x": 1659,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b7098e66-791a-4914-8176-b8d43d519fe6",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nKnife & Bucket\nBow\nAir & mind runes\n(Axe)\n(Pickaxe)",
+          "location": {
+            "x": 1648,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 967877,
+          "note": "Milk a Buffalo.",
+          "location": {
+            "x": 1587,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "92e88019-366a-4a52-b67e-401303d27a63",
+            "label": "Kill a Buffalo",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Empty your bucket of milk\nKEEP THE BONES!",
+          "location": {
+            "x": 1587,
+            "y": 3113,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 576161,
+          "note": "Defeat a Buffalo.",
+          "location": {
+            "x": 1587,
+            "y": 3113,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2510fe04-f7ea-4e93-8e09-5858c824f6eb",
+            "label": "Agelus' Farm Shop",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy a rake",
+          "location": {
+            "x": 1594,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 378115,
+          "note": "Rake a Flower Patch",
+          "location": {
+            "x": 1586,
+            "y": 3099,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "69090f71-f50f-492e-9da9-6961aadd0023",
+            "label": "Tool Leprechaun",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Store your Rake",
+          "location": {
+            "x": 1590,
+            "y": 3099,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "22b80d97-87a0-4bc1-bb7a-5c9d4805c0b0",
+            "label": "Pick and drop 6 potatoes",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1584,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 855507,
+          "note": "Dance near a bard.",
+          "location": {
+            "x": 1510,
+            "y": 3105,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "68e1f0da-3d7a-4aff-86f5-b7948741f1e3",
+            "label": "Mine 14 Copper in total",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Drop it and keep 1",
+          "location": {
+            "x": 1481,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "42a72670-0fe8-4057-9554-edf878f4b36b",
+            "label": "Mine 14 Tin in total",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Drop it and keep 1",
+          "location": {
+            "x": 1481,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5969,
+          "note": "Mine 5 Tin Ore",
+          "location": {
+            "x": 1481,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1192,
+          "note": "Pet Renu",
+          "location": {
+            "x": 1586,
+            "y": 3056,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3812,
+          "note": "Travel using the Quetzal Transport System",
+          "location": {
+            "x": 1700,
+            "y": 3143,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 581293,
+          "note": "Bow near a quetzal.",
+          "location": {
+            "x": 1700,
+            "y": 3143,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3904,
+          "note": "Pet Xolo in Civitas illa Fortis",
+          "location": {
+            "x": 1707,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 727738,
+          "note": "Feed a dog some bones.",
+          "location": {
+            "x": 1707,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 595182,
+          "note": "Activate a prayer near an altar",
+          "location": {
+            "x": 1707,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3903,
+          "note": "Drink from a bird bath",
+          "location": {
+            "x": 1714,
+            "y": 3087,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1a643a1c-3767-4c04-8937-cc39952a8c8b",
+            "label": "Chop 2 logs",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Fletch 15 shafts\nDrop the shafts\nKeep 1 log",
+          "location": {
+            "x": 1719,
+            "y": 3089,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1801,
+          "note": "Fletch some Arrow Shafts",
+          "location": {
+            "x": 1719,
+            "y": 3089,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "becbe5fc-fc48-434b-b23c-b7a65cdb5d29",
+            "label": "Trader Crewmember",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 10 Buckets of sand\n10 Soda ash",
+          "location": {
+            "x": 1742,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6392667f-2e4d-4266-b404-da44ea0cad52",
+            "label": "Make molten glass",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1770,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 191883,
+          "note": "Use a Furnace to smelt a Bronze Bar.",
+          "location": {
+            "x": 1770,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "815f8117-420b-4c96-913f-39fd91b37d6d",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins",
+          "location": {
+            "x": 1780,
+            "y": 3094,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b6a2a5bc-cbb3-4163-b056-94cec1050969",
+            "label": "Artima's Crafting Supplies",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy amulet mould\nBuy ring mould",
+          "location": {
+            "x": 1766,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5d00d847-ddc5-48b5-8e58-8baee2854a88",
+            "label": "Trader Crewmember",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 10 Soda ash\n10 Buckets of sand\nGlassblowing pipe\nShears\n1 Seaweed",
+          "location": {
+            "x": 1742,
+            "y": 3133,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "f0eed87c-40e5-429a-bca4-dc55d8bf9b56",
+            "label": "Make molten glass",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1770,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ef6e5fce-db8b-42bf-88f1-efa9e28c2b0d",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake an Apron (equip it)\nHammer\nLogs\nTinderbox\n(Small fishig net)",
+          "location": {
+            "x": 1780,
+            "y": 3094,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 650809,
+          "note": "Sit near a stolen cabbage.",
+          "location": {
+            "x": 1747,
+            "y": 3050,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1833,
+          "note": "Get 15 Fishing\nCatch Raw Shrimp while Fishing\nBurn some Logs\nCook 5 food in a row",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1835,
+          "note": "15 Fishing\nCatch a Raw Anchovy whilst Fishing",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1864,
+          "note": "Burn some Normal Logs",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1788,
+          "note": "Cooked meat (if the player has Animal Wrangler)\nBurn any kind of food while trying to cook it",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 323813,
+          "note": "Cook something with an apron equipped",
+          "location": {
+            "x": 1775,
+            "y": 2995,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4828,
+          "note": "Cook Raw Shrimp",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1789,
+          "note": "Cook 5 pieces of food in a row without burning them",
+          "location": {
+            "x": 1775,
+            "y": 2994,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2659,
+          "note": "Reach a Total Level of 100",
+          "location": {
+            "x": 1774,
+            "y": 2995,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1924,
+          "note": "Cast the Home Teleport spell",
+          "location": {
+            "x": 1680,
+            "y": 3143,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "7f71324b-136d-4261-bf36-7d67595274b7",
+            "label": "Quetzal to Aldarin",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1389,
+            "y": 2900,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "54bf813c-002d-4441-a5ca-30b1539c2492",
+            "label": "Pick and drop 6 wheat",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1395,
+            "y": 2904,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5032,
+          "note": "Cry in a wheat field",
+          "location": {
+            "x": 1396,
+            "y": 2905,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1216,
+          "note": "Fill a Grape Barrel for the Foreman in Aldarin",
+          "location": {
+            "x": 1370,
+            "y": 2915,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1215,
+          "note": "3rd floor\nInvestigate Meztlan and find out why he was banished from the lab\nFind out why he was banished",
+          "location": {
+            "x": 1389,
+            "y": 2916,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e18bd5e4-8917-4efb-9b64-4895da8dd19a",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nChisel\n20 molten glass\nGlassblowing pipe",
+          "location": {
+            "x": 1402,
+            "y": 2924,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2422cc07-21bf-40d5-9bad-650ef985832a",
+            "label": "(Optional) Kill a rat",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1404,
+            "y": 2941,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "29258122-1cf0-4f65-8864-af7f129fbf94",
+            "label": "Pick and drop 6 Cabbages",
+            "icon": null,
+            "description": ""
+          },
+          "note": "There is another patch slightly north",
+          "location": {
+            "x": 1405,
+            "y": 2945,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 205880,
+          "note": "Pick 6 wheat, 6 cabbages and 6 potatoes",
+          "location": {
+            "x": 1405,
+            "y": 2946,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 260556,
+          "note": "Salute next to a statue of Quoatlos.",
+          "location": {
+            "x": 1405,
+            "y": 2957,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5f3b6e1c-bfdd-4d5e-9191-ab41370fefd9",
+            "label": "Run to Gem store",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Make empty oil lamps\nGet 20 Crafting\nDrop the lamps\nCut and sell gems\n21 Sapphire\n32 Emerald\n573 Ruby\n356k coins target, ~10 min\nKeep 1 of each gem",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2651,
+          "note": "Cut and sell back\nReach level 30 in any skill\nBuy 32 Emeralds\nCut and sell back\nBuy 573 Rubies\nCut and sell back",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 137263,
+          "note": "<span class=\"scp\" data-skill=\"Crafting\" data-level=\"34\" style=\"position:relative;display:inline-block;height:1em;\"><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"/w/Crafting\" title=\"Crafting\"><img alt=\"Crafting\" src=\"/images/Crafting_icon.png?a1f71\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"22\" class=\"mw-file-element\" data-file-width=\"24\" data-file-height=\"22\"></a></span> 34 <a href=\"/w/Crafting\" title=\"Crafting\">Crafting</a></span>\nCut a Ruby",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2652,
+          "note": "Reach level 40 in any skill",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2653,
+          "note": "Reach level 50 in any skill",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2654,
+          "note": "Keep 1 of each gem\nReach level 60 in any skill\n356k coins",
+          "location": {
+            "x": 1428,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 660840,
+          "note": "Talk to any Port master",
+          "location": {
+            "x": 1453,
+            "y": 2969,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "600e4fad-4a2d-46e8-863a-4e49517b675a",
+            "label": "Trader Stan",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 5 raw rabbits",
+          "location": {
+            "x": 1452,
+            "y": 2969,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 756975,
+          "note": "Defeat a Seagull.",
+          "location": {
+            "x": 1450,
+            "y": 2969,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "bc627473-16e1-4384-9ec1-42ef5352089c",
+            "label": "Cook your rabbits",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1431,
+            "y": 2963,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 248975,
+          "note": "Eat a cooked rabbit.",
+          "location": {
+            "x": 1431,
+            "y": 2963,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b9aa4407-48b8-4297-baf8-0395fd32748a",
+            "label": "Buy an Onion and eat it",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1419,
+            "y": 2981,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 725580,
+          "note": "Eat an Onion, raw.",
+          "location": {
+            "x": 1418,
+            "y": 2981,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "869a9aed-4780-46f2-8179-339a54dbedcd",
+            "label": "Buy 10 Ixcoztic white",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1361,
+            "y": 2923,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "118a2468-551e-4c20-bac3-a83ba39cad1e",
+            "label": "Quetzal to Auburnvale",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1411,
+            "y": 3364,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2f0bad6e-5594-4dcb-b67e-3bcbb97a4a27",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nShears\nBird snare\nKnife\nTinderbox\nHammer\n(Bronze axe)",
+          "location": {
+            "x": 1416,
+            "y": 3353,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1923,
+          "note": "Buy a Staff of Fire\nEquip a basic elemental staff",
+          "location": {
+            "x": 1412,
+            "y": 3344,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "faef9c77-c835-47f7-8853-6ee309dfc488",
+            "label": "Lunami",
+            "icon": null,
+            "description": ""
+          },
+          "note": "AIS to Auburnvale\nBuy a Steel axe",
+          "location": {
+            "x": 1402,
+            "y": 3342,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a90ea033-6c37-4691-93fe-160d45c4e9e4",
+            "label": "General Store",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy a torch\nLight and drop it",
+          "location": {
+            "x": 1379,
+            "y": 3352,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1866,
+          "note": "Light a Torch",
+          "location": {
+            "x": 1379,
+            "y": 3352,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "91678a8c-1304-4a8b-9583-c3560a23649e",
+            "label": "Sawmill",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Chop a log",
+          "location": {
+            "x": 1395,
+            "y": 3369,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4829,
+          "note": "Logs and 100 coins (Coins not required if using Waxwood logs during Daddy's Home)\nUse a Sawmill to turn Logs into a Plank",
+          "location": {
+            "x": 1395,
+            "y": 3369,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "11bdd4a8-8da5-41e8-8228-9d45cadb7595",
+            "label": "Unlock your Tier 2 Relic",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1395,
+            "y": 3369,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "271978b1-f82e-4ed9-82ea-d4ac007a2fdf",
+            "label": "Quetzal to Tal Teklan",
+            "icon": null,
+            "description": ""
+          },
+          "note": "We are doing early Hunter\nYou can do Firemaking/Fletching as you hunt, or do this later",
+          "location": {
+            "x": 1226,
+            "y": 3090,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "d4a84de7-b64d-47bb-a598-d2676d0a1c8b",
+            "label": "The King's Inn",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy moon-lite and cup of tea\nDrink moon-lite and keep tea",
+          "location": {
+            "x": 1224,
+            "y": 3119,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "642904eb-8f57-4b96-b897-2cc03557c5c9",
+            "label": "Get 9 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Abundance: Quetzal to Auburnvale and skip this step\nCatch 5 Crimson Swifts\nBURY ALL BONES\nGOOD LUCK\nAlternative: Cam Torum Moonlight grubs for ~23 min and 17 Hunter",
+          "location": {
+            "x": 1373,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 800059,
+          "note": "Catch any bird with a Bird Snare.",
+          "location": {
+            "x": 1373,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 149894,
+          "note": "Chop a tree in the Tlati Rainforest.\nSkip with Abundance",
+          "location": {
+            "x": 1377,
+            "y": 3152,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 844617,
+          "note": "Snare 5 Crimson Swifts",
+          "location": {
+            "x": 1373,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 789017,
+          "note": "Drink a cup of tea in auburn valley.",
+          "location": {
+            "x": 1349,
+            "y": 3346,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6a52f8c7-fd0c-44f2-95ed-3c1397c8e06b",
+            "label": "Get 17 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Catch 5 Copper longtails\nBURY ALL BONES\nAldarin has more birds if spot is crowded",
+          "location": {
+            "x": 1349,
+            "y": 3346,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 364687,
+          "note": "Bury 6 bones of any kind",
+          "location": {
+            "x": 1349,
+            "y": 3346,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e2990907-9d42-44db-9f51-c938e282ac44",
+            "label": "CKQ to Aldarin",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Enter Zanaris",
+          "location": {
+            "x": 1431,
+            "y": 3324,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 691535,
+          "note": "Travel to Aldarin via Fairy ring.",
+          "location": {
+            "x": 1431,
+            "y": 3324,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5013,
+          "note": "Shear a Sheep\nPick some Wheat\nMake flour at the Zanaris windmmill\nClaim a Butterfly net from Elnock Inquisitor",
+          "location": {
+            "x": 1431,
+            "y": 3324,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3900,
+          "note": "AIS to Auburnvale\nMake some Flour in a windmill",
+          "location": {
+            "x": 1431,
+            "y": 3324,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1872,
+          "note": "17 Hunter\nLeave Puro Puro\nCatch a Baby Impling\nPick some Wheat",
+          "location": {
+            "x": 1431,
+            "y": 3324,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "4036b330-13a5-4cdd-8979-175d78db56a0",
+            "label": "AIS to Auburnvale",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1411,
+            "y": 3364,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "caa5eaa3-d05a-43fd-97cd-db530c2e8b35",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nSteel axe\nTinderbox\nWool\nKnife\nButterfly net\nBucket\n(Bronze axe)",
+          "location": {
+            "x": 1416,
+            "y": 3353,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "3cb7b3c4-1295-4e02-9514-334c3dbe5d81",
+            "label": "Get 15 Firemaking",
+            "icon": null,
+            "description": ""
+          },
+          "note": "8 dead trees around the sawmill",
+          "location": {
+            "x": 1396,
+            "y": 3366,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4826,
+          "note": "6 Woodcutting\nDrop Bronze axe\nChop any kind of logs using a Steel Axe",
+          "location": {
+            "x": 1396,
+            "y": 3366,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1783c30a-7bd1-4307-b576-eb2d965bcc53",
+            "label": "Get 15 Fletching",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Arrowshafts",
+          "location": {
+            "x": 1396,
+            "y": 3366,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "c52940a5-6f3c-472c-9bad-cc1a49993f8e",
+            "label": "Get 25 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Catch 21 Ruby harvests\nCatch 2 Wild kebbits at 23\nKeep 1 Kebbit claws\nBURY ALL BONES",
+          "location": {
+            "x": 1389,
+            "y": 3393,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 261062,
+          "note": "Step onto an Ent trail.",
+          "location": {
+            "x": 1346,
+            "y": 3325,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1190,
+          "location": {
+            "x": 1355,
+            "y": 3290,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "8d2b49b8-c069-4ef6-b74a-a9501b290704",
+            "label": "Get a forestry kit",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Abundance Activate Statue of Ates",
+          "location": {
+            "x": 1351,
+            "y": 3299,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1824,
+          "note": "Use a Spinning Wheel to spin a Ball of Wool",
+          "location": {
+            "x": 1375,
+            "y": 3315,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 489036,
+          "note": "\nFill something up from a water pump.",
+          "location": {
+            "x": 1370,
+            "y": 3307,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 781192,
+          "note": "Pick 6 flax",
+          "location": {
+            "x": 1373,
+            "y": 3321,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5104,
+          "note": "Fletch 1000 arrow shafts",
+          "location": {
+            "x": 1375,
+            "y": 3299,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1865,
+          "note": "15 Firemaking\nBurn some Oak Logs\nFletch 1000 Arrowshafts\nMake an Oak shortbow (u)",
+          "location": {
+            "x": 1375,
+            "y": 3299,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1802,
+          "note": "20 Fletching  15 Woodcutting if chopping own log\nFletch an Oak Shortbow",
+          "location": {
+            "x": 1375,
+            "y": 3299,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5103,
+          "note": "24 Fletching\nFletch 25 Oak Stocks",
+          "location": {
+            "x": 1375,
+            "y": 3299,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "89dea76e-d2de-4a85-a303-7a7d7ec67470",
+            "label": "Get 30 Woodcutting",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Chop 1 Willow logs (KEEP IT)",
+          "location": {
+            "x": 1380,
+            "y": 3323,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2660,
+          "note": "Reach a Total Level of 250",
+          "location": {
+            "x": 1380,
+            "y": 3323,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "78a121fb-635a-4493-9cc6-08fe61cf169a",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nButterfly net\n3 Box traps",
+          "location": {
+            "x": 1386,
+            "y": 3309,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "169045c2-edf9-4670-9b8b-345c4f601018",
+            "label": "Follow Mountain Guide",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Run west to Mons Gratia",
+          "location": {
+            "x": 1359,
+            "y": 3309,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "f9080b50-d95c-45c7-ab56-d7378a4011c7",
+            "label": "Get 35 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "51 Sapphire Glacialis\nLess with Abundance/Woodsman",
+          "location": {
+            "x": 1444,
+            "y": 3236,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2343,
+          "note": "25 Hunter\nCatch a Sapphire Glacialis",
+          "location": {
+            "x": 1444,
+            "y": 3236,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "4823044f-7e40-4f90-890f-8aa066cc1ffe",
+            "label": "Get 39 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "32 Snowy Knights\nLess with Abundance/Woodsman",
+          "location": {
+            "x": 1444,
+            "y": 3236,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2079,
+          "note": "35 Hunter\nCatch a Snowy Knight",
+          "location": {
+            "x": 1444,
+            "y": 3235,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "0e935fae-7ae2-4158-8bba-89570d58ae58",
+            "label": "Get 46 Hunter",
+            "icon": null,
+            "description": ""
+          },
+          "note": "32 Embertailed jerboa\nLess with Abundance/Woodsman\nOptional: Get 57 Hunter with Woodsman (62 more jerboa)\nHunter Rumours unlocked!",
+          "location": {
+            "x": 1516,
+            "y": 3048,
+            "plane": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "e7f315f9-e553-43e0-b262-c8dacafcbaba",
+      "name": "Rumours and Wealthy Citizens",
+      "description": "",
+      "items": [
+        {
+          "customItem": {
+            "id": "adc16dfa-95c3-49d9-bd0e-fc2dca2573d1",
+            "label": "Quetzal to Civitas",
+            "icon": null,
+            "description": ""
+          },
+          "note": "HOTFOOT & BARBARIANS CHECK NEXT STEP",
+          "location": {
+            "x": 1700,
+            "y": 3143,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "79a77141-05c3-4387-a671-c83c5480a68b",
+            "label": "Enter Yamas Lair",
+            "icon": null,
+            "description": ""
+          },
+          "note": "SKIP WITH HOTFOOT. HUNTER RUMOURS FOR 8 MINUTES INSTEAD\nGet 32 Agility\nBGs get 55 Mining for 32 Agility",
+          "location": {
+            "x": 1665,
+            "y": 3139,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "643e462c-cae0-4ccb-863f-a943cc7eda34",
+            "label": "Get 34 Thieving",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1678,
+            "y": 3115,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "249a4aa6-2a17-4599-8118-aba99820ea05",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nBronze full helm\nShears & spade\n(4 Shrimp)",
+          "location": {
+            "x": 1647,
+            "y": 3115,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1935,
+          "note": "34 Thieving,  32 Agility\nComplete Death on the Isle\nUse Bronze helm on Hat stand at backstage entrance",
+          "location": {
+            "x": 1413,
+            "y": 2938,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2147,
+          "note": "Put a hat on a hat stand, or try at least",
+          "location": {
+            "x": 1476,
+            "y": 2928,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2a7bdad1-739d-45ec-9f50-ca48ff51fe7b",
+            "label": "Buy Steel pickaxe",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1400,
+            "y": 2867,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1795,
+          "note": "6 Mining\nMine any ore using a Steel Pickaxe",
+          "location": {
+            "x": 1423,
+            "y": 2876,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6cf7cbe1-6bd2-4424-80a5-8edc8e2e23bf",
+            "label": "Go to Zanaris",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Run to Chaeldar\nPick a Slayer task\nBuy Enchanted gem\nBuy Anti-dragon shield",
+          "location": {
+            "x": 1359,
+            "y": 2944,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1811,
+          "note": "1 coin to purchase an enchanted gem\nUse an Enchanted Gem to check your Slayer Task",
+          "location": {
+            "x": 1359,
+            "y": 2944,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a451b151-0943-4d27-bc1f-2155fe1e4fdb",
+            "label": "Fairy ring AJP",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4497,
+          "note": "Pick some Sweetcorn from a Field",
+          "location": {
+            "x": 1648,
+            "y": 3062,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5502,
+          "note": "38 Thieving\nGet 3 Potato seeds\nSuccessfully pickpocket from a master farmer",
+          "location": {
+            "x": 1585,
+            "y": 3093,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a7686838-f3ce-46b8-b728-f0ce7497cb68",
+            "label": "Take rake from Leprechaun",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1590,
+            "y": 3100,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "77e02f6e-6dac-4ae5-b569-45902514252e",
+            "label": "Harminia",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 2 compost\nAnd seed dibber",
+          "location": {
+            "x": 1589,
+            "y": 3100,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1772,
+          "note": "Seed dibber and one of Asgarnia, Morytania, Kandarin, Kourend, Tirannwn, or Varlamore\nPlant some seeds in an Allotment patch",
+          "location": {
+            "x": 1585,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1773,
+          "note": "Items requested by the farmer to protect the crop\nPay a farmer to protect any of your crops",
+          "location": {
+            "x": 1586,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1214,
+          "note": "Shear an Alpaca",
+          "location": {
+            "x": 1563,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "86d7e735-ed79-4506-8791-696debda8b90",
+            "label": "Find some Guards",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1626,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4820,
+          "note": "Open 28 Coin Pouches at once\nGet 800 Coins From  Coin Pouches",
+          "location": {
+            "x": 1626,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4822,
+          "note": "40 Thieving (can be completed at lower levels depending on luck when pickpocketing NPCs with variable coin amounts)\nOpen a stack of Coin Pouches and obtain at least 800 Coins",
+          "location": {
+            "x": 1626,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2a7a7a0a-46f7-4330-882d-5012e7d36b0e",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins and Silk",
+          "location": {
+            "x": 1647,
+            "y": 3118,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3877,
+          "note": "50 Thieving\nPay an Urchin for Information in the Stealing Valuables minigame",
+          "location": {
+            "x": 1681,
+            "y": 3107,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 371632,
+          "note": "Sell some silk to a silk trader",
+          "location": {
+            "x": 1677,
+            "y": 3115,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3862,
+          "note": "50 Thieving\nSteal a House Key",
+          "location": {
+            "x": 1681,
+            "y": 3107,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3863,
+          "note": "50 Thieving\nSteal 15 House Keys",
+          "location": {
+            "x": 1681,
+            "y": 3107,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3885,
+          "note": "50 Thieving\nSteal 25 Valuables",
+          "location": {
+            "x": 1669,
+            "y": 3093,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3886,
+          "note": "50 Thieving\nSteal 100 Valuables",
+          "location": {
+            "x": 1636,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3884,
+          "note": "50 Thieving\nGet 66 Thieving\nSteal a Blessed Bone Statuette\n(Get 70 Thieving)",
+          "location": {
+            "x": 1637,
+            "y": 3123,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2655,
+          "note": "Reach level 70 in any skill",
+          "location": {
+            "x": 1637,
+            "y": 3123,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3861,
+          "note": "65 Thieving\nSteal from the Fortis Spice Stall",
+          "location": {
+            "x": 1685,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "79b0120e-4462-495d-9bbc-89609cdf552c",
+            "label": "Quetzal to Hunter Guild",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1700,
+            "y": 3143,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "156a4cf0-70e1-45be-9f59-bbe320a48277",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake Bird snare\n3 Box traps\nButterfly net",
+          "location": {
+            "x": 1541,
+            "y": 3041,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ebf9538b-911c-4910-8f8d-663491618ecd",
+            "label": "Complete 4 Novice rumours",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Get 57 Hunter\nNovice: Gillman\nAdept: Ornus until Pyre fox, then Cervus\nExprt: Aco until Sunlight Antelope, then Teco",
+          "location": {
+            "x": 1557,
+            "y": 3047,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3820,
+          "note": "46 Hunter\nComplete a Hunter Rumour",
+          "location": {
+            "x": 1557,
+            "y": 3047,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3821,
+          "note": "46 Hunter\nComplete 10 Hunter Rumours\nClaim Whistle blueprint on top\nMake Whistle using Willow logs",
+          "location": {
+            "x": 1558,
+            "y": 3047,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3894,
+          "note": "57 Hunter\nOpen an Adept Hunter's Loot Sack",
+          "location": {
+            "x": 1557,
+            "y": 3047,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3819,
+          "note": "46 Hunter\nCreate a Quetzal Whistle",
+          "location": {
+            "x": 1541,
+            "y": 3041,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3822,
+          "note": "46 Hunter\nComplete 25 Hunter Rumours\n(Use Ornus until Pyre fox)\n(Switch to Cervus)\n(Get 72 Hunter)",
+          "location": {
+            "x": 1558,
+            "y": 3047,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3860,
+          "note": "72 Hunter\nCatch 25 Sunlight Antelopes\nBuy Teasing stick from Imia\n(Use Aco until Sunlight antelopes)\n(Switch to Teco)\n(Buy 100 Butterfly jars)\n(Store your Moonlight moths)",
+          "location": {
+            "x": 1557,
+            "y": 3048,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3823,
+          "note": "46 Hunter\nComplete 50 Hunter Rumours\n(Upgrade whistle with Yew logs)",
+          "location": {
+            "x": 1557,
+            "y": 3048,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3860,
+          "note": "72 Hunter\nCatch 25 Sunlight Antelopes",
+          "location": {
+            "x": 1746,
+            "y": 3009,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "7a7a1f37-bb92-4816-8f82-bba5bba683e9",
+            "label": "Unlock your Tier 3 Relic and Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1557,
+            "y": 3049,
+            "plane": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "7c3052f0-04bf-4388-8c90-003aa869ae03",
+      "name": "Prayer and High alchemy",
+      "description": "",
+      "items": [
+        {
+          "customItem": {
+            "id": "22280ed7-8acd-454b-ba65-91b4f4450d66",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nQuetzal whistle\n10 Quetzal feed\n4 Jugs of wine\n(Bronze pickaxe)",
+          "location": {
+            "x": 1541,
+            "y": 3041,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "fb8943ce-1b81-4f24-a320-e41b7dcb1cd7",
+            "label": "Drink the wine",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Fill Jugs with water",
+          "location": {
+            "x": 1670,
+            "y": 2974,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3824,
+          "note": "15 Woodcutting\nComplete a Ribbiting Tale of a Lily Pad Labour Dispute",
+          "location": {
+            "x": 1683,
+            "y": 2976,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "01a9a726-831d-4788-a0cf-0c3c9b64fb56",
+            "label": "Mine 4 clay",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Make Soft clay\nDrop the jugs",
+          "location": {
+            "x": 1750,
+            "y": 2965,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 150886,
+          "note": "Mine some Clay",
+          "location": {
+            "x": 1750,
+            "y": 2965,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5c5070dc-0b97-469a-baef-7e3477a434fe",
+            "label": "Buy 3 Limestone Bricks",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1744,
+            "y": 2977,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "158bb9ef-24e6-4ddb-91a4-100f6d13d07b",
+            "label": "Thurid's Brain Buckets",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy Mithril full helm\nBuy Addy full helm",
+          "location": {
+            "x": 1514,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3809,
+          "note": "Take a Charter Ship from Sunset Coast to Civitas illa Fortis",
+          "location": {
+            "x": 1514,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5efb6e21-f952-427f-9885-04e0c9535c16",
+            "label": "Trader Crewmember",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 15 pineapples\nBuy a Tyras helm",
+          "location": {
+            "x": 1742,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "0ae756ce-0ea8-461e-96d5-d3e17a956ea1",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit pineapples\nDeposit helmets",
+          "location": {
+            "x": 1779,
+            "y": 3094,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "fd804a79-0fbf-47e9-aecd-3ca23aa55516",
+            "label": "Buy a Rune mace",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1773,
+            "y": 3061,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1924,
+          "note": "OR Lodestone to Varlamore",
+          "location": {
+            "x": 1681,
+            "y": 3144,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "748bf3f4-7eb1-4150-9a75-ba3b1324d8df",
+            "label": "Get 8 Attack",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Attack a dummy",
+          "location": {
+            "x": 1660,
+            "y": 3150,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 449061,
+          "note": "Attack a dummy.",
+          "location": {
+            "x": 1660,
+            "y": 3150,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "791c78f0-71b9-4f9d-bed4-0775c0df4b74",
+            "label": "Fortis Blacksmith",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy Steel platelegs\nMithril platelegs\nAddy platelegs\nMithril platebody\nAddy platebody\nMithril spear\nAddy spear\nIron dagger\nEquip and drop the dagger",
+          "location": {
+            "x": 1660,
+            "y": 3141,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 254197,
+          "note": "Equip an Iron dagger.",
+          "location": {
+            "x": 1660,
+            "y": 3141,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "fd9e9b24-2754-47a6-823c-55978021981a",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit weapons and armour\nTake coins\n15 Pineapples\nDrain your Prayer",
+          "location": {
+            "x": 1647,
+            "y": 3119,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "9054cd06-8832-40d3-aba6-1c9677bcf6df",
+            "label": "Buy 2 Bucket packs",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Store at Leprechaun",
+          "location": {
+            "x": 1594,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "886562c8-d8d4-464f-b32f-aeb28bd70e3b",
+            "label": "Fill compost bin",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Close the bin lol",
+          "location": {
+            "x": 1588,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3810,
+          "note": "46 Hunter\nBuild a Quetzal Landing Site",
+          "location": {
+            "x": 1448,
+            "y": 3108,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "37bb037a-4bdb-4900-b48e-1d92e38f6f5c",
+            "label": "Enter Cam Torum",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy Rune pickaxe\nBuy 50 Law runes\nGet a haircut and trim your beard at Sonalo",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 408881,
+          "note": "Go and get a haircut.",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 924064,
+          "note": "Trim your beard in Cam torum.",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1ffd13bd-ad06-4755-8b73-a01061207a7a",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nAnti-dragon shield (equip it)\nQuetzal whistle\n617-1600 Blessed bone shards\nButterfly net\n2-4 Jugs of wine (DO NOT DRINK)\nMithril legs, body and helm\nSteel platelegs\nAddy legs, body and helm\nTyras helmet",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "20ed2660-602c-4123-b347-693963d30fc4",
+            "label": "Quetzal to Tal Teklan",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1226,
+            "y": 3090,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2639,
+          "note": "5 Prayer\nRestore 5 or more Prayer Points at any altar",
+          "location": {
+            "x": 1226,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "dee565d9-7917-49b7-a04a-cfca0a81b65d",
+            "label": "Buy Runes",
+            "icon": null,
+            "description": ""
+          },
+          "note": "500 Mind & Chaos runes\n800 Nature runes\n1500 Air, Water, Earth & Fire\n100 Cosmic runes, 50 Death rune",
+          "location": {
+            "x": 1212,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "5bfc6fe3-f1f6-4938-a727-33e4e807b5d5",
+            "label": "Dyes to Die For",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy purple dye and green dye\nUnequip your green cape\nDye the cape purple\nDye the cape green\nPut it back on, you GOAT",
+          "location": {
+            "x": 1203,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 265652,
+          "note": "Dye a cape Purple",
+          "location": {
+            "x": 1203,
+            "y": 3120,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 942943,
+          "note": "Defeat a Chicken",
+          "location": {
+            "x": 1240,
+            "y": 3138,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 555448,
+          "note": "Defeat a Frog.",
+          "location": {
+            "x": 1306,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2b99401b-0293-434c-b50e-c35b7c0c0b55",
+            "label": "Get 9 Magic from the Crab",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1353,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 998227,
+          "note": "Witness the gemstone crab burrow away.",
+          "location": {
+            "x": 1353,
+            "y": 3112,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 564474,
+          "note": "Pet a Caique near the statue of Ates in Kastori or in the north of the Tlati Rainforest.",
+          "location": {
+            "x": 1367,
+            "y": 3085,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "43580a19-1549-4daf-9d26-5d74f7c7a5fb",
+            "label": "Enter the basement",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1379,
+            "y": 3054,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 513725,
+          "note": "<span class=\"scp\" data-skill=\"Magic\" data-level=\"9\" style=\"position:relative;display:inline-block;height:1em;\"><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"/w/Magic\" title=\"Magic\"><img alt=\"Magic\" src=\"/images/Magic_icon.png?334cf\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"23\" class=\"mw-file-element\" data-file-width=\"25\" data-file-height=\"23\"></a></span> 9 <a href=\"/w/Magic\" title=\"Magic\">Magic</a></span>\nDefeat an Imp with an earth spell.",
+          "location": {
+            "x": 1379,
+            "y": 3054,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 903325,
+          "note": "Defeat an Imp in the Kastori basement in Varlamore.",
+          "location": {
+            "x": 1379,
+            "y": 3054,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "f3c5defd-ab37-478d-abf4-ccd301aef85c",
+            "label": "Rowboat to Tal Teklan",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1390,
+            "y": 3075,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 852138,
+          "note": "Travel in Achilka's boat at one of her destinations along the River Varla.",
+          "location": {
+            "x": 1389,
+            "y": 3075,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2c70399b-810d-4f39-9774-fa39c0a4d1b4",
+            "label": "Kill 15 Blue dragons",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Bury their bones\nKeep 6 blue dragonhide\nDefensive cast water spells\nLow alch Nature runes at 21 Magic\nAlch your armour after equipping it\nKeep Adamant armour",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5218,
+          "note": "5 Defence\nEquip either a Steel Platebody, some Steel Platelegs or a Steel Full Helm\nE: Tlatli rainforest: Log balance with 40 Agility and Alacrity\nKill 15 Blue dragons\nBury bones for 30 Prayer\nKeep 6 dragonhides\nDefensive cast water spells\nLow alch nats at 21 Magic",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 968318,
+          "note": "<span class=\"scp\" data-skill=\"Defence\" data-level=\"5\" style=\"position:relative;display:inline-block;height:1em;\"><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"/w/Defence\" title=\"Defence\"><img alt=\"Defence\" src=\"/images/Defence_icon.png?ca0cd\" decoding=\"async\" loading=\"lazy\" width=\"17\" height=\"19\" class=\"mw-file-element\" data-file-width=\"17\" data-file-height=\"19\"></a></span> 5 <a href=\"/w/Defence\" title=\"Defence\">Defence</a></span>\nEquip a Tyras helm",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1910,
+          "note": "20 Defence\nEquip a Mithril Platebody, a Mithril Full Helm and either some Mithril Platelegs or a Mithril Plateskirt",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1911,
+          "note": "30 Defence\nEquip an Adamant Platebody, a Adamant Full Helm and either some Adamant Platelegs or an Adamant Plateskirt",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 577208,
+          "note": "Reach Combat Level 25.",
+          "location": {
+            "x": 1290,
+            "y": 3134,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "006c0866-bec6-4400-8e29-245a3934c6c7",
+            "label": "Quetzal to the Teomat",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Keep alching, you goat",
+          "location": {
+            "x": 1437,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "baba2087-69da-4606-a135-c45ed5038886",
+            "label": "Bless your wine",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1435,
+            "y": 3145,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1fa57631-d3d2-48f2-b2f2-69240aa402b9",
+            "label": "Get 43-50 Prayer",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1458,
+            "y": 3189,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2640,
+          "note": "16 Prayer\nUse both the Superhuman Strength prayer and the Improved Reflexes prayer at the same time",
+          "location": {
+            "x": 1450,
+            "y": 3172,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1880,
+          "note": "43 Prayer\nUse the Protect from Melee prayer\nActivate Superhuman Strength & Improved Reflexes",
+          "location": {
+            "x": 1450,
+            "y": 3172,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5907,
+          "note": "Kill an Icefiend in Varlamore",
+          "location": {
+            "x": 1448,
+            "y": 3212,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1187,
+          "note": "Kill a Dire Wolf in Varlamore",
+          "location": {
+            "x": 1497,
+            "y": 3131,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1775,
+          "note": "Asgarnia, Morytania, Kandarin, Kourend, Tirannwn, or Varlamore\nFill a Bucket with Supercompost from a Compost Bin",
+          "location": {
+            "x": 1588,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "f76bfcab-faad-492b-8ddc-b159201f8ba1",
+            "label": "Defeat a Hill Giant",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1616,
+            "y": 2974,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5013,
+          "note": "Are you still alching?\nGet Gold bars from Eclectics\nGet Mystic gloves or boots from Magpies",
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2638,
+          "note": "40 Magic,  20 Defence\nEquip any piece of any Mystic robe set",
+          "location": {
+            "x": 1649,
+            "y": 3013,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1dcaee3d-7e62-4f2b-be4a-27b32fe64a73",
+            "label": "BKQ Enchanted Valley",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Kill 5 bunnies\n(Kill Tree spirits for Rune axe)",
+          "location": {
+            "x": 1648,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2339,
+          "note": "Kill 5 Bunnies",
+          "location": {
+            "x": 1649,
+            "y": 3013,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "86dd2e69-e206-484d-9023-bb739ae07c2a",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Ring mould\nBall of wool\nTwo Cosmic runes\nEmerald\nSapphire\nTwo Gold bars",
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1828,
+          "note": "27 Crafting\nCraft an Emerald Ring",
+          "location": {
+            "x": 9152,
+            "y": 9408,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 937124,
+          "note": "<span class=\"scp\" data-skill=\"Crafting\" data-level=\"24\" style=\"position:relative;display:inline-block;height:1em;\"><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"/w/Crafting\" title=\"Crafting\"><img alt=\"Crafting\" src=\"/images/Crafting_icon.png?a1f71\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"22\" class=\"mw-file-element\" data-file-width=\"24\" data-file-height=\"22\"></a></span> 24 <a href=\"/w/Crafting\" title=\"Crafting\">Crafting</a></span>\nCraft a Sapphire amulet.",
+          "location": {
+            "x": 1648,
+            "y": 3011,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 600178,
+          "note": "Defeat a thief.",
+          "location": {
+            "x": 1623,
+            "y": 3164,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5714,
+          "note": "Kill a Guard in Varlamore underground",
+          "location": {
+            "x": 1641,
+            "y": 3166,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1849,
+          "note": "1,000 coins or completion of   Daddy's Home\nPurchase a Player Owned House",
+          "location": {
+            "x": 1701,
+            "y": 3103,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ff285ad8-b3c7-4919-b170-ab43fde00b8e",
+            "label": "Cast Teleport to House",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1422,
+            "y": 2964,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1925,
+          "note": "25 Magic, alternatively  6 Magic with Kourend or  17 Magic with the Grimoire relic\nCast any teleport spell that uses Law Runes\nCast Teleport to Civitas",
+          "location": {
+            "x": 1681,
+            "y": 3145,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 749,
+          "note": "1,000 coins or completion of   Daddy's Home\nEnter your Player Owned House",
+          "location": {
+            "x": 1422,
+            "y": 2964,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1850,
+          "note": "1,000 coins\nBuild a room in your Player Owned House",
+          "location": {
+            "x": 1422,
+            "y": 2964,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "90a06efc-2852-4e2b-b858-ab01eb0f8175",
+            "label": "Get 55 Magic",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1422,
+            "y": 2964,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3817,
+          "note": "54 Magic\nTeleport to Civitas illa Fortis using the standard spellbook",
+          "location": {
+            "x": 1681,
+            "y": 3144,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1928,
+          "note": "55 Magic\nCast the High Level Alchemy spell",
+          "location": {
+            "x": 1681,
+            "y": 3144,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "55031557-cf35-431e-bf97-a8ca5d60e373",
+            "label": "YOU DID IT",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Choose Skilling OR Combat route",
+          "location": {
+            "x": 1681,
+            "y": 3144,
+            "plane": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "65e19bbd-eae8-44b7-877b-37bfc7a2d09b",
+      "name": "Skilling route",
+      "description": "",
+      "items": [
+        {
+          "customItem": {
+            "id": "28b28f8f-0a0a-42ee-8108-5a6ee959e4d8",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nSteel pickaxe\nRune pickaxe\nTinderbox\nSeaweed\n(Steel axe)\nStaff of air (equip)",
+          "location": {
+            "x": 1401,
+            "y": 2927,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "68a180f9-417b-4ca7-9d35-043acd59f4af",
+            "label": "Quetzal to Sunset Coast",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Skip with Barbarian Gathering",
+          "location": {
+            "x": 1548,
+            "y": 2997,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e3775c90-1074-4322-a526-27d8cf471d6b",
+            "label": "Buy fishing rod",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Skip with barbarian\nFly fishing rod\nLobster pot\nHarpoon\nBig fishing net\n100 bait & 2k feathers",
+          "location": {
+            "x": 1560,
+            "y": 2960,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "584b7993-254b-4b5b-ac1f-7e597a53df57",
+            "label": "Quetzal to Tal Teklan",
+            "icon": null,
+            "description": ""
+          },
+          "note": "F :Tlatli rainforest: Rock climb with Alacrity",
+          "location": {
+            "x": 1226,
+            "y": 3090,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1797,
+          "note": "15 Mining\nMine 50 Iron Ore\nKeep mining 1600 xp off 40\nKeep 4 iron ore",
+          "location": {
+            "x": 1238,
+            "y": 3044,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5118,
+          "note": "30 Mining\nGet 41 Mining and drop the Steel pickaxe\nMine 15 coal",
+          "location": {
+            "x": 1238,
+            "y": 3048,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1798,
+          "note": "41 Mining\nMine any ore using a Rune Pickaxe",
+          "location": {
+            "x": 1238,
+            "y": 3048,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1841,
+          "note": "15 Smithing\nUse a Furnace to smelt an Iron Bar\nChop 3 logs along the way",
+          "location": {
+            "x": 1208,
+            "y": 3111,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3853,
+          "note": "41 Mining\nMine a Calcified Deposit",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3854,
+          "note": "41 Mining\nMine 250 Blessed Bone Shards",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3855,
+          "note": "41 Mining Partial completion of   Perilous Moons\nTeleport to Cam Torum using a Calcified Moth",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3875,
+          "note": "Fish a House Key",
+          "location": {
+            "x": 1738,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3794,
+          "note": "16 Fishing\nObtain a Casket from Fishing",
+          "location": {
+            "x": 1737,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ab7f3247-ef30-42a8-8cf0-ecf33bf84eb3",
+            "label": "Find a Cosmic talisman in a Casket",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1738,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1859,
+          "note": "Use any talisman to check the location of a Runecrafting Altar",
+          "location": {
+            "x": 1738,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a79314fd-9b74-431e-85fe-604540f0cd3e",
+            "label": "Lodestone to Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2759,
+            "y": 3179,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "565d6877-f6bb-43fd-a976-bac6302fdc07",
+            "label": "Enter Agility Arena",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Receive an Agility Ticket\nGet 10 tickets",
+          "location": {
+            "x": 2810,
+            "y": 3192,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2143,
+          "note": "Receive an Agility Arena Ticket from the Brimhaven Agility Arena",
+          "location": {
+            "x": 2810,
+            "y": 3192,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2144,
+          "note": "Buy a Snapdragon From Pirate Jackie the Fruit in Brimhaven\nExchange tickets for xp",
+          "location": {
+            "x": 2810,
+            "y": 3193,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b708681d-2d87-4a08-8d77-09446784e093",
+            "label": "Get 50 Agility",
+            "icon": null,
+            "description": ""
+          },
+          "note": "46 for  Heart of Darkness\n50 for Wyrm Course\nSkip with Hotfoot/Barbarian",
+          "location": {
+            "x": 2810,
+            "y": 3191,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1220,
+          "note": "Kill an imp\nScatter some Ashes",
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a55d5251-9008-4ae1-ba77-cfd6c0aefc73",
+            "label": "Pick and drop 5 seaweed",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2183,
+          "note": "Fill a crate with Bananas for Luthas at Musa Point",
+          "location": {
+            "x": 2942,
+            "y": 3152,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1834,
+          "note": "10 Fishing\nGet 20 Fishing\nCatch a Raw Herring whilst Fishing\nLight some logs\n(Check the seaweed)",
+          "location": {
+            "x": 2907,
+            "y": 3190,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2004,
+          "note": "5 Fishing\nCatch 25 Sardines",
+          "location": {
+            "x": 2907,
+            "y": 3190,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2011,
+          "note": "Cook 10 Raw Sardines",
+          "location": {
+            "x": 2907,
+            "y": 3190,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e567cbb3-5726-477c-a5c3-4a0bd420e464",
+            "label": "Attempt the TzHaar Fight Pit",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Use minigame teleport",
+          "location": {
+            "x": 2855,
+            "y": 3168,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "c7d97c86-239e-4372-baea-51237b4efc62",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nWater runes\nChaos runes\nEarth runes\n10 Ixcoztic white\nDeath runes\n(Steel axe)\n(Rune pickaxe)\nWear Anti-dragon shield",
+          "location": {
+            "x": 2855,
+            "y": 3167,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2155,
+          "note": "Defeat any TzHaar in Mor Ul Rek",
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1927,
+          "note": "41 Magic\nCast any blast spell",
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1eb7cae9-39c2-4c3f-a0de-727c10010d82",
+            "label": "Leave the TzHaar City",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Run through hidden wall\nVisit Crandor\nKill a Lesser Demon",
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2632,
+          "note": "Defeat a Lesser Demon",
+          "location": {
+            "x": 2855,
+            "y": 3169,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "824bdd6b-1a9b-4f51-a7cb-3e26551838bb",
+            "label": "Lodestone to Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2759,
+            "y": 3178,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "bd6040c2-f6c7-4a7b-a57a-29dfac447f78",
+            "label": "Use the ropeswing",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2710,
+            "y": 3208,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "494115b0-c6cc-4a92-82b2-9e9a360e6419",
+            "label": "Mine some Gold ore",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2733,
+            "y": 3224,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1776,
+          "note": "Kill a Snake in Karamja",
+          "location": {
+            "x": 2755,
+            "y": 3173,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2187,
+          "note": "Pick a Pineapple on Karamja",
+          "location": {
+            "x": 2755,
+            "y": 3168,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2191,
+          "note": "Kill a Moss Giant\nEnter the Brimhaven Dungeon\nRun past the 22 Agility obstacle\nUp the south stairs\nKill a Greater Demon\nDown and south\nKill a Fire Giant\nAll the way south\nKill a Steel dragon",
+          "location": {
+            "x": 2744,
+            "y": 3155,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2631,
+          "note": "Defeat a Moss Giant",
+          "location": {
+            "x": 2744,
+            "y": 3155,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2165,
+          "note": "Defeat a Greater Demon on Karamja",
+          "location": {
+            "x": 2744,
+            "y": 3155,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2178,
+          "note": "Defeat a Steel Dragon on Karamja",
+          "location": {
+            "x": 2744,
+            "y": 3155,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "0c47f116-be7f-4cba-8b31-ff6e167d5a9b",
+            "label": "Lodestone to Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2759,
+            "y": 3178,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "259f4dd7-bb86-4b3a-b767-fea0d721e031",
+            "label": "Use the Cart system",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2781,
+            "y": 3214,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "aa4a1d94-04bc-4a69-8f2b-0c70905568d6",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\n(Take fishing rod)\n(Fly fishing rod)\n(Bait & feathers)",
+          "location": {
+            "x": 2852,
+            "y": 2955,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ce6fc82c-6446-428b-bd7d-54be54e5f924",
+            "label": "Get 25 Fishing",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Catch a Pike\nCatch 2 inventories",
+          "location": {
+            "x": 2859,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2012,
+          "note": "25 Fishing\nCatch 10 Pike",
+          "location": {
+            "x": 2859,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2017,
+          "note": "20 Cooking\nBurn chance is ~60%\nCook 20 Raw Pike",
+          "location": {
+            "x": 2853,
+            "y": 2959,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2150,
+          "note": "30 Fishing\nCatch a Salmon on Karamja",
+          "location": {
+            "x": 2858,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1838,
+          "note": "30 Fishing\nCatch 50 Raw Salmon whilst Fishing",
+          "location": {
+            "x": 2858,
+            "y": 2972,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "781daae0-63b6-4338-bd75-0cc9c95d3440",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nTake coins\nChisel & Knife\nQuetzal whistle\nTeasing stick\nEarth & fire runes\nLaw & chaos runes\nTinderbox\n(Small fishing net)\n(Rune pickaxe)\n(Steel axe)",
+          "location": {
+            "x": 2853,
+            "y": 2955,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "0313fda0-6e3a-4fdc-b6af-214ad271573f",
+            "label": "Mine a red topaz",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2823,
+            "y": 3001,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1796,
+          "note": "Obtain any kind of gem whilst mining a rock",
+          "location": {
+            "x": 2823,
+            "y": 3001,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5096,
+          "note": "16 Crafting Chisel\nSuccessfully Cut a Red Topaz",
+          "location": {
+            "x": 2823,
+            "y": 3000,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2113,
+          "note": "Pay the barkeep to sleep in Paramaya Inn, in Shilo Village",
+          "location": {
+            "x": 2862,
+            "y": 2997,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4887,
+          "note": "32 Agility\nUse the Stepping Stones Agility Shortcut in Shilo Village",
+          "location": {
+            "x": 2864,
+            "y": 2975,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "d9f0b73e-8159-464b-8c86-e9b38604c6bd",
+            "label": "Exit Shilo",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2867,
+            "y": 2953,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "768b1f11-0a1d-4342-8ebd-ae3ab9734b4f",
+            "label": "Visit the Cairn Isle",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2771,
+            "y": 2979,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "fd82da0f-dbed-437a-b14c-4a94e9ea250e",
+            "label": "Trap a Horned graahk",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2787,
+            "y": 3002,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "4de3fd25-e8ab-4118-840c-0594f438e848",
+            "label": "Get 1 fur and 2 tatty fur",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2787,
+            "y": 3002,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "af9924eb-055d-4fc5-80d9-fdbf9591dcf1",
+            "label": "Chop 2 logs",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Fletch one into arrowshafts",
+          "location": {
+            "x": 2792,
+            "y": 3003,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4891,
+          "note": "5 Fishing\nCatch a Karambwanji on Karamja",
+          "location": {
+            "x": 2808,
+            "y": 3013,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "67733ca7-e9c6-4d9e-afbd-d2a240f88f17",
+            "label": "Kill a Jungle spider",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Make a spider on a shaft\nLight some logs\nCook the spider\nDid you burn it?",
+          "location": {
+            "x": 2778,
+            "y": 3079,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "557f0017-f8aa-4e02-b0d5-f9dc46ec7c47",
+            "label": "Jiminua",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy a Machete\nPestle and Mortar\nAntipoison\nHammer\n3 Bronze bars (more if <16 Smithing)",
+          "location": {
+            "x": 2767,
+            "y": 3122,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5120,
+          "note": "16 Smithing\nUse an Anvil to smith a Bronze plateskirt",
+          "location": {
+            "x": 2791,
+            "y": 3102,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "be8c0f88-dc64-415b-8d54-0ec4798dd03b",
+            "label": "Enter Pothole dungeon",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Kill a Jogre\nPick the bones\nEz Karamja diary",
+          "location": {
+            "x": 2825,
+            "y": 3119,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "202503be-dea0-4992-a256-aafc3864c4c9",
+            "label": "Lodestone to Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2759,
+            "y": 3177,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2179,
+          "note": "See   Karamja Diary#Easy\nComplete all of the easy tasks in the Karamja Achievement Diary",
+          "location": {
+            "x": 2805,
+            "y": 3191,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "44201ec6-e66f-4cf1-a37a-2679d7d394e1",
+            "label": "Use lamp to get 27 Farming",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2806,
+            "y": 3191,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "37dc8ddc-4a91-4663-83c2-627f362aceff",
+            "label": "Charter Ship to Civitas Illa Fortis",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy 100 buckets of sand\nBuy 100 soda ash\nMake 100 molten glass",
+          "location": {
+            "x": 1743,
+            "y": 3136,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1827,
+          "note": "46 Crafting\nCraft 100 Unpowered Orbs",
+          "location": {
+            "x": 1770,
+            "y": 3113,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2557fe23-b995-4c93-83be-023424f0d6bd",
+            "label": "Quetzal to Hunter Guild",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Grab your Graahk furs and coins",
+          "location": {
+            "x": 1563,
+            "y": 3061,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1874,
+          "note": "Either  38  (Karamja),  28  (Kandarin), or  52  (Fremennik) to equip  41  to trap horned graahks (Karamja), or  31  to trap spined larupia (Kandarin)\nEquip a full set of Graahk, Larupia or Kyatt attire",
+          "location": {
+            "x": 1563,
+            "y": 3061,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5935,
+          "note": "50 Agility\nComplete 10 laps of the Colossal Wyrm Agility Course",
+          "location": {
+            "x": 1650,
+            "y": 2931,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ea51c358-0148-4856-808b-484a6524f7ac",
+            "label": "Quetzal to Quetzacalli Gorge",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Run north to The Darkfrost",
+          "location": {
+            "x": 1512,
+            "y": 3223,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5919,
+          "note": "Kill the Hueycoatl in Varlamore",
+          "location": {
+            "x": 1512,
+            "y": 3284,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2e14f947-cbcd-4024-b585-60b23d7eef48",
+            "label": "You can now do Combat route or Next part",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1512,
+            "y": 3284,
+            "plane": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "e428849f-f2e4-4aad-a2a6-df22ee35a129",
+      "name": "Combat Route",
+      "description": "",
+      "items": [
+        {
+          "taskId": 5843,
+          "note": "Complete 1 Slayer Task",
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a8411be1-99a5-4456-b1e7-59d60a126f03",
+            "label": "Get 48 Slayer",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Chaeldar my beloved\nYou should get:\n55 Attack\n55 Strength\n55 Defence",
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1905,
+          "note": "20 Attack or  20 Ranged or  20 Strength\nEquip any Mithril weapon",
+          "location": {
+            "x": 1649,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1907,
+          "note": "40 Attack or  40 Ranged or  40 Strength\nEquip any Rune weapon",
+          "location": {
+            "x": 1648,
+            "y": 3012,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "67447e51-ee35-40b8-9eb8-a5133fe2fcf2",
+            "label": "Quetzal to Cam Torum",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1448,
+            "y": 3109,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "9cf3438a-0d3d-4591-9aba-1b63de5f3ce9",
+            "label": "Kill Sulphur naguas",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Kill ~225 Sulphur Naguas\nGet Sulphur blades\nGive Sulphurous essence to Eyatlalli in the Lunar Chest room\nGet ~30 Runecraft passively",
+          "location": {
+            "x": 1436,
+            "y": 3131,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 3848,
+          "note": "Completion of   Perilous Moons\nPrep your supplies\nSubdue the Moons of Peril\n\n\n",
+          "location": {
+            "x": 1436,
+            "y": 3131,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a2b7c760-4d6b-401c-99f5-080063b8d4e2",
+            "label": "YOU DID IT",
+            "icon": null,
+            "description": ""
+          },
+          "note": "You can now do skilling route or next part",
+          "location": {
+            "x": 1436,
+            "y": 3132,
+            "plane": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "7a80436c-e25a-4ca3-9671-7f96dd6ea41b",
+      "name": "Fire cape",
+      "description": "",
+      "items": [
+        {
+          "customItem": {
+            "id": "e37471d9-9605-480a-95f2-cfa867d57918",
+            "label": "Quetzal to Tal Teklan",
+            "icon": null,
+            "description": ""
+          },
+          "note": "F :Tlatli rainforest: Rock climb with Alacrity",
+          "location": {
+            "x": 1226,
+            "y": 3090,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "9f8b39ba-cce6-4bc1-9454-5fd1f38f7f80",
+            "label": "Get 55 Mining",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Mine iron rocks\nFor Heart of Darkness",
+          "location": {
+            "x": 1234,
+            "y": 3035,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "9985bae1-7325-482d-a1f0-168d89b5ecc8",
+            "label": "Heart of Darkness",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1453,
+            "y": 3174,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 1189,
+          "note": "Kill 10 Frost Crabs",
+          "location": {
+            "x": 1694,
+            "y": 3232,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1d36024c-02ef-4997-bd2d-4e60b279b53c",
+            "label": "Defeat Amoxliatl",
+            "icon": null,
+            "description": ""
+          },
+          "note": "(Get Pendant of Ates)\n(Glacial Temotli)\n(Rune platebody)\n(Rune platelegs)\n(Varlamore Echo orb)",
+          "location": {
+            "x": 1694,
+            "y": 3232,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5932,
+          "note": "48 Slayer\nKill the Amoxliatl in Varlamore",
+          "location": {
+            "x": 1693,
+            "y": 3232,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5930,
+          "note": "48 Slayer\nEquip the Pendant of Ates",
+          "location": {
+            "x": 1693,
+            "y": 3232,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5936,
+          "note": "48 Slayer,  55 Attack\nEquip the Glacial Temotli",
+          "location": {
+            "x": 1693,
+            "y": 3232,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "91b60f81-f846-4812-92c7-b74fe265cb41",
+            "label": "Quetzal to Auburnvale",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1411,
+            "y": 3364,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a871261d-27ab-4a6c-9f46-84217c2d7d80",
+            "label": "Vale Totems Miniquest",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1366,
+            "y": 3369,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "c337d300-be7d-4d85-8323-1342fcd8da79",
+            "label": "Buy adamant axe",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Skip with Barbarian\nSkip if did tree spirits",
+          "location": {
+            "x": 1402,
+            "y": 3342,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "82bb9502-c385-4041-8011-a9b01a8df054",
+            "label": "Get 52 Fletching",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Get 50 Woodcutting\nUse Forestry kit\nSpot to mass spawn events\n(Get Fletching knife)",
+          "location": {
+            "x": 1397,
+            "y": 3329,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e411afa7-d4c6-491a-8447-96b2e59eaa31",
+            "label": "Get Apple tree seed",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Possible skip with Woodsman",
+          "location": {
+            "x": 1397,
+            "y": 3330,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "82b3450d-16c9-43b5-a879-e678076b650d",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Get coins",
+          "location": {
+            "x": 1416,
+            "y": 3354,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1be72a92-411b-41a7-ab25-072a9e7cfccb",
+            "label": "Quetzal to Hunter guild",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1585,
+            "y": 3056,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "ebeb1b45-95ce-4da1-938c-8cbd3f88dce3",
+            "label": "Farming Shop",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Buy plant pot\nTrowel\nWatering can",
+          "location": {
+            "x": 1594,
+            "y": 3104,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "12a4f181-c5cb-4207-ba43-114264227b1f",
+            "label": "Pick 9 sweetcorn",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1634,
+            "y": 3063,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "52ae9e14-e35a-4cdb-bdec-2b5980e7db69",
+            "label": "Fill Watering can",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Make and water sapling",
+          "location": {
+            "x": 1654,
+            "y": 3063,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "4f5501b4-f0c3-4e31-accc-b981e0c4c5bc",
+            "label": "Lodestone to Karamja",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2758,
+            "y": 3183,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "64ed3764-400e-410f-b48a-8a3c83d21ef2",
+            "label": "Plant Apple sapling",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Protect it\nSet a timer for 192 min (~3h)\nDeposit tools at Leprechaun",
+          "location": {
+            "x": 2766,
+            "y": 3212,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "1bd217f7-8778-4353-84bd-4ac832eb1b7e",
+            "label": "Travel to Shilo",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Shilo: Stepping stones with Alacrity",
+          "location": {
+            "x": 2781,
+            "y": 3215,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e1f54054-3272-4681-8796-aecd1589c466",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Skip with Barbarian\nDeposit all\nTake feathers\nFly fishing rod",
+          "location": {
+            "x": 2852,
+            "y": 2955,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "29393513-631a-4e9a-8547-e3990bc4c79b",
+            "label": "Get 65 Fishing",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Optional skip (For Tai Bwo Wannai Trio)",
+          "location": {
+            "x": 2859,
+            "y": 2973,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6dc5e666-fd1e-47ac-ae3e-672149c7058f",
+            "label": "Bank",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Deposit all\nKaramja gloves (equip)\nTake chisel\nMachete\nSpade\nAntipoison (3)\n4 pike\n(Rune pickaxe)\n(Addy/rune axe)",
+          "location": {
+            "x": 2852,
+            "y": 2954,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "4aeac4d1-0c7f-494d-97e8-07122e06a24b",
+            "label": "Mine gem rocks",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Get full inventory of cut gems\nTopaz, Opal, Jade only\nGet at least 3 cut Red topaz",
+          "location": {
+            "x": 2824,
+            "y": 3001,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6e7d251a-f757-4706-81c9-ee52459de77f",
+            "label": "Exit Shilo",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2875,
+            "y": 2953,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "38f56c75-694e-4c50-9d7d-a42bcd847bfa",
+            "label": "Sell gems to Safta doc",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Keep 3 cut Red topaz\nGet 1300 Trading sticks",
+          "location": {
+            "x": 2795,
+            "y": 3067,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "a054e32d-e4d1-4bc3-b022-714bfc5cc25d",
+            "label": "Repair 1 village fence",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2806,
+            "y": 3075,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "32473f6c-6773-4904-ac8c-d843d63e46be",
+            "label": "Talk to Murcaily",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Tell him you've been a good boy\nGet some Trading sticks",
+          "location": {
+            "x": 2816,
+            "y": 3084,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2184,
+          "note": "100 coins trading sticks\nEnter the Hardwood Grove in Tai Bwo Wannai",
+          "location": {
+            "x": 2817,
+            "y": 3084,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "6f5bdce3-906a-42f1-bfb7-d54463197546",
+            "label": "Cut logs",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Cut 1 Teak log\nCut 1 Mahogany log",
+          "location": {
+            "x": 2820,
+            "y": 3078,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "daae04ca-0a46-4b7f-86eb-df589dc8d35c",
+            "label": "Earn 100% Favour",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Cut dense jungle\nGet Gout Tuber\nGOOD LUCK LOL",
+          "location": {
+            "x": 2806,
+            "y": 3075,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2189,
+          "note": "35 Woodcutting\nFind a Gout Tuber in Tai Bwo Wannai",
+          "location": {
+            "x": 2806,
+            "y": 3075,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "84cfb413-b9d0-4e1d-a892-19d33956fb70",
+            "label": "Talk to Safta Doc",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Exchange 3 Red topaz and tuber\nGet an Red topaz machete",
+          "location": {
+            "x": 2795,
+            "y": 3066,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 5137,
+          "note": "Equip a Red Topaz Machete",
+          "location": {
+            "x": 2795,
+            "y": 3066,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "b68a28cf-8457-4616-b3f8-ae20ada10866",
+            "label": "Tai Bwo Wannai Trio",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Do Tiadeche part\nCatch a Karambwan\nApple tree should take 1-2h",
+          "location": {
+            "x": 2810,
+            "y": 3086,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 4823,
+          "note": "27 Farming\nCheck the health of any Fruit Tree you've grown",
+          "location": {
+            "x": 2766,
+            "y": 3212,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2180,
+          "note": "See   Karamja Diary#Medium\nComplete all of the medium tasks in the Karamja Achievement Diary",
+          "location": {
+            "x": 2806,
+            "y": 3191,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "78e0339b-508c-4bbb-a481-4c50f8786a99",
+            "label": "52 Runecraft: Route A",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Big net fish Cosmic talismans\nSilver bars Mining with Hotfoot\nOR Trade with Tokkul and smelt \nTiara mould at shop to the east\nCosmic Tiaras in Zanaris",
+          "location": {
+            "x": 1738,
+            "y": 3101,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "e41fbf6e-020a-477f-ac81-030c601d3e47",
+            "label": "52 Runecraft: Route B",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Kill Sulphur naguas\nTrade essence to Eyatalli",
+          "location": {
+            "x": 1436,
+            "y": 3131,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "be6dc001-f9ed-473b-9a67-dc3f6a8150b9",
+            "label": "52 Runecraft: Route C",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Use easier method if possible",
+          "location": {
+            "x": 1633,
+            "y": 3808,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "7a2a6f30-4d9d-40e3-8463-8a55d5bd768f",
+            "label": "Use the lamp on Runecrafting",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 2805,
+            "y": 3191,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "984b01f1-4c0b-4ad0-9622-52af947d5e9e",
+            "label": "Final Dawn",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Melee only is tough\nBut you're the GOAT\nUse lamp for 64 Ranged",
+          "location": {
+            "x": 1678,
+            "y": 3168,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "2f253609-57bf-4770-97c9-cdff894936a5",
+            "label": "Get Mixed hide armour",
+            "icon": null,
+            "description": ""
+          },
+          "location": {
+            "x": 1563,
+            "y": 3061,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "c9c1437a-b93d-4a63-b7bb-4c67a9903d8f",
+            "label": "Get 66 Ranged",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Crab or Slayer",
+          "location": {
+            "x": 1353,
+            "y": 3113,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "c952415a-73b1-4170-bc2f-d7625a186106",
+            "label": "Get 74 Fletching",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Vale Totems ftw",
+          "location": {
+            "x": 1396,
+            "y": 3330,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "f2d1c5d1-e2e4-4a98-82b2-6ecdca1ce075",
+            "label": "Get Sunlight Crossbow",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Get 2000 Sunlight bolts\n(91 Hunter for Moonlight bolts)",
+          "location": {
+            "x": 1746,
+            "y": 3009,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "9ae0f64e-cc66-47fb-b2d6-8b9ca887af4a",
+            "label": "Adamant Kiteshield",
+            "icon": null,
+            "description": ""
+          },
+          "note": "(Rune kite from Wave 2  Colo)",
+          "location": {
+            "x": 1387,
+            "y": 2870,
+            "plane": 0
+          }
+        },
+        {
+          "taskId": 2158,
+          "note": "Completion of   TzHaar Fight Cave\nEquip a Fire Cape",
+          "location": {
+            "x": 2856,
+            "y": 3168,
+            "plane": 0
+          }
+        },
+        {
+          "customItem": {
+            "id": "21a573bb-9f1b-4951-8565-f021d924207b",
+            "label": "YOU DID IT!",
+            "icon": null,
+            "description": ""
+          },
+          "note": "Now go have fun",
+          "location": {
+            "x": 2856,
+            "y": 3168,
+            "plane": 0
+          }
+        }
+      ]
+    }
+  ]
+}

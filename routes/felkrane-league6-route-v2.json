@@ -1,0 +1,3177 @@
+{
+  "name": "Felkrane League 6 Route V2",
+  "taskType": "LEAGUE_6",
+  "author": "Felkrane",
+  "sections": [
+    {
+      "id": "route-section-2cff8f30-6b5c-41d5-9adb-d10d89ec8b13",
+      "name": "Yama's Lair",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-4c661344-b78e-4d39-9b44-edbc33de157b",
+            "label": "Step",
+            "description": "Complete Leagues Tutorial and open Leagues Menu."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ff1c06a8-aef2-4d90-b205-0ed068520c07",
+            "label": "Note",
+            "description": "This route works for any relic, pact, and region choices. If you go Endless I would turn off auto banking until you get to the mining section. If you pick Abundance, other then quest requirements just get 10 less then what I suggest for non combat skills. Abundance will struggle the most with this guide as I don't take advantage of the relic really at all."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8e035bbe-ae63-4034-859e-50064e0653d1",
+            "label": "Step",
+            "description": "Complete the Yama Agility course until 10 Agility"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-7d129240-f477-4ff4-913f-759457344838",
+      "name": "Civitas Part 1",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-baf7edba-9756-418e-9fd3-41f8824a8ba7",
+            "label": "Step",
+            "description": "Exit Yama's Lair and enter Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-624d675d-dd21-4f1d-8dd4-50f8b55283dd",
+            "label": "Step",
+            "description": "Pet Renu"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1adc7e3e-2e61-496b-aabf-70dd114ea40b",
+            "label": "Step",
+            "description": "Pickpocket Citizens until you have 28 coin pouches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b332051b-0eff-4124-b573-0956143a56ee",
+            "label": "Note",
+            "description": "Steal from the bakery store for food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f4255e0c-8f3b-40c4-8d31-f918688874f3",
+            "label": "Step",
+            "description": "Open the coin pouches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-167d7702-c4c8-4b56-8854-1fec4dd1250f",
+            "label": "Step",
+            "description": "Steal from men until you have 210 coins"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-75d1d773-5edd-4256-96a8-80d52a500899",
+            "label": "Note",
+            "description": "Steal from the bakery store for food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-912f4a32-b2a0-4ee6-a952-4bd79c916244",
+            "label": "Step",
+            "description": "Steal a loaf of Bread from a Bakery Stall and get 20 thieving"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fc61afb8-8f74-4266-aada-4db681533634",
+            "label": "Step",
+            "description": "Steal some silk from a silk stall"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a36a4d6e-57b4-4b4d-9a4e-83076bbd63ee",
+            "label": "Step",
+            "description": "Bank Everything but gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-39378ff2-ec28-42cb-bf7c-27287d493f84",
+            "label": "Step",
+            "description": "Buy 10 Buckets of Sand+Soda Ash, a chisel, and a Glassblowing Pipe from a trade crewmember"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8e2a5c79-7079-4680-8521-c2b98feeb09e",
+            "label": "Step",
+            "description": "Craft these into Molten Glass at the nearby furnace, bank them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f1d40daa-ffe2-4d40-b51a-2ff50619eef2",
+            "label": "Step",
+            "description": "Buy 10 more Buckets of Sand and Soda Ash"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0ce02e5d-813e-4935-8743-d57f549790f1",
+            "label": "Step",
+            "description": "Craft these into Molten Glass"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c31328aa-761a-4a27-b76e-f7b91f917be9",
+            "label": "Step",
+            "description": "Blow the 20 Glass into empty oil lamps"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-59eac9ee-5b67-459f-bac6-cd0ce0c39303",
+            "label": "Step",
+            "description": "Withdraw gold and a pot"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-44fb202a-9290-4070-808f-8cbfd0087daa",
+            "label": "Step",
+            "description": "Pet a Xolo East of the Shrine in Southern Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-28b1aca7-d4c3-495e-9fd8-890938a2a5f3",
+            "label": "Step",
+            "description": "Collect 6 wheat from the wheatfield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5babe787-76e5-477d-91bc-b13c89a447ba",
+            "label": "Step",
+            "description": "Make flour in the windmill"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d7c27a8f-f7f1-4782-93d3-bce0e79d269e",
+            "label": "Step",
+            "description": "Run West and pick some Sweetcorn from the field"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca703f2b-d47a-4e9e-a4ef-7605a26c28ac",
+            "label": "Step",
+            "description": "Run west to the farming patches, and buy a rake and a bucket from Agelus Farm Shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6d2ccf44-198d-45e5-8cd1-9366d346d3ff",
+            "label": "Step",
+            "description": "Rake the flower farming patch"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5b24486f-fc5c-4f20-bd4a-be1739c08a07",
+            "label": "Step",
+            "description": "Pick up 6 potatoes in the southern field"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b3bd1738-f9df-4d8e-85af-74ffb8f5d9e8",
+            "label": "Step",
+            "description": "Run north and Milk a Buffalo at Ortus's farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2e0dfaf4-df7c-4d99-8c69-9292f9c9faa6",
+            "label": "Step",
+            "description": "Run north near the altar and drink from a bird bath"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4200b132-75e7-45e8-bef0-09f0de3b2a72",
+            "label": "Step",
+            "description": "Activate any prayer beside the altar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4b49fe2e-ca42-4b4e-a65b-59ab4400936e",
+            "label": "Step",
+            "description": "Run to northwest to Quetzacil Gorge"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-06ed19ec-8227-4b5e-87d0-f98f37b08e3a",
+            "label": "Step",
+            "description": "Buy a torch and shears from the general store, sell the lamps"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa9c0c28-2c6d-4d84-9766-0297f15de013",
+            "label": "Step",
+            "description": "Light the torch"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9de66a24-81e5-491b-9271-00d43e682e1f",
+            "label": "Step",
+            "description": "Shear two Alpacas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6cde590c-6ebe-4215-9f31-d3ddcc651db2",
+            "label": "Step",
+            "description": "Pick 10-15 flax, you will need a few spaces for grapes later"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eaac25a6-9438-4caa-b6b8-09dceb56ba0a",
+            "label": "Step",
+            "description": "Spin 2 Balls of Wool and the flax into Bowstrings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-2613e926-605b-41a9-b269-a1f13cd0189b",
+      "name": "Aldarin Part 1",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-647c8273-caf7-42e6-959a-3ff581b8185d",
+            "label": "Step",
+            "description": "Take a Quetzal to Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7ddd4692-1145-4fdd-ad81-ab4f7ffa4c64",
+            "label": "Step",
+            "description": "Run northwest and get a grape barrel from the foreman"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e6ed4ca4-c713-4581-b045-755c1de54a81",
+            "label": "Step",
+            "description": "Fill the grape barrel and turn it into the foreman"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2aaa3f81-5423-4d9f-9be6-6e1d21921efe",
+            "label": "Step",
+            "description": "Bank all but Chisel and Gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dab5ae4d-6b52-41aa-a656-ff6837a91ce3",
+            "label": "Step",
+            "description": "Run north to the cabbage field and pick up+drop 6 Cabbages"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3ccb3e98-f397-442b-bc37-4028e6d9d08b",
+            "label": "Step",
+            "description": "Run to the gem shop to the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-49c41a6f-c0d6-4817-8838-07ef9c05024f",
+            "label": "Step",
+            "description": "Purchase sapphires to 27, cut them, sell them back 1 at a time"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bf97e0f8-f8b1-4f83-b21a-5da19b8c2b59",
+            "label": "Note",
+            "description": "150 Profit Per"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a2026c2e-ec49-4528-b75b-801d10393e45",
+            "label": "Step",
+            "description": "Purchase emeralds to 34, cut them, sell them back 1 at a time"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5490e1b9-4bf9-48f8-94b0-409409d0371e",
+            "label": "Note",
+            "description": "450 profit per"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c22e6e51-b801-4a1c-9cc0-a98e1df8dece",
+            "label": "Step",
+            "description": "Purchase rubies to 46, cut them, sell them back 1 at a time"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-68097a29-780b-4504-a701-630dffbba304",
+            "label": "Note",
+            "description": "900 profit per, we need a lot of gold. Abundance can stop much earlier if you want."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d5b39edc-8e09-44c0-950b-6e427e4dbe22",
+            "label": "Step",
+            "description": "Buy, cut, and keep 1 Sapphire, Emerald, and Ruby"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-b858a9c3-804d-46aa-a2b1-040fd7653b17",
+      "name": "Tel Teklan/Kastori Part 1",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-cc5c19ca-7800-42ff-87f0-cb929be8e19d",
+            "label": "Step",
+            "description": "Take the Quetzal to Tel Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-899cba5b-605a-45d5-adf5-ae8bc3c38e64",
+            "label": "Step",
+            "description": "Buy 10 Air Rune Packs, 3 Mind Rune packs, and 2 Chaos Rune Packs from the Rune Shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa83b4ff-83d7-48e3-a473-4e6133085676",
+            "label": "Step",
+            "description": "Purchase Purple Dye from the Dye Shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8d898f5b-f8bf-4517-b404-9ea92a7d42c3",
+            "label": "Step",
+            "description": "Purchase a pestle and mortar from the general store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1ad97677-d295-410f-b72f-9096c73b4340",
+            "label": "Step",
+            "description": "Buy a willow and maple shortbow. And a Maple Longbow"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a5a30d2a-afa8-455f-9c83-8a8483b2be0b",
+            "label": "Step",
+            "description": "Bank everything, withdraw gold, axe, tinderbox, small fishing net"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b3634fe3-c7e5-483f-934b-2586e7ca92c5",
+            "label": "Step",
+            "description": "Take the rowboat to the east to Kastori"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a7cb9368-be16-4ae6-9458-81378dd7e76e",
+            "label": "Step",
+            "description": "Run northwest and catch shrimp until 5 fishing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8f2bd7a0-1be1-4f45-bb8e-e0df5512e86f",
+            "label": "Note",
+            "description": "Chop a log and cook the fish whenever you have 1 slot open"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cd65570f-973d-4047-a219-1fd744ed0e56",
+            "label": "Step",
+            "description": "Catch Sardines and Herring until 20 fishing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-29bde415-b4ea-4bd3-8e52-f311cc4567a3",
+            "label": "Note",
+            "description": "Get 25+ sardines, cook 5 in a row"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bef4469e-7821-4cae-955d-f95b57867a96",
+            "label": "Step",
+            "description": "Catch an anchovy"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-05fa1256-72b0-4faa-a6f7-85534ef94a50",
+            "label": "Step",
+            "description": "In the fishing shop buy big fishing net, fishing rod, fly fishing rod, harpoon, lobster pot, 10 bait packs, and 20 feather packs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-27ad5b69-5dc0-4e4a-b31d-ee5b81713fb2",
+            "label": "Step",
+            "description": "Cast Home Teleport"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6f5cfcb3-cb69-4d47-b22f-030f6bb8480f",
+            "label": "Step",
+            "description": "Purchase Iron through Adamant Scimitars, Mithril Spear, Steel Platelegs, and Adamant Platebody+Platelegs at the Fortis Blacksmith"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1f2cdd4c-3747-4890-8d1b-9a047883ea13",
+            "label": "Step",
+            "description": "Give Oli the Stew"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88c34202-d28a-4b9e-9c9d-ad46319885b0",
+            "label": "Step",
+            "description": "Purchase 5+ Bird Snares and Box Traps from the General Store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f539d097-b044-4a96-b666-3bc156b445ba",
+            "label": "Step",
+            "description": "Purchase a cape from the clothes shop, use the Purple dye on it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f2b75778-6d7c-4fbf-a98b-eab6110920b8",
+            "label": "Step",
+            "description": "Purchase a POH from the Agent across the Bazaar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca9d1bd0-39e7-4d16-a1d4-4565e193dfb7",
+            "label": "Step",
+            "description": "Fish Up a House Key and a Casket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-3e017371-1fc2-499a-907b-093bdacc4556",
+      "name": "Aburnvale Part 1",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-f7f484fc-3dea-4132-ac85-725947d5899a",
+            "label": "Step",
+            "description": "Take a Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-86052d75-c697-46fd-b3d5-f615963bcfc1",
+            "label": "Step",
+            "description": "Deposit all withdraw runes, food, gold, dramen staff"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-be287155-de55-4bbb-8147-a2b181c236ea",
+            "label": "Step",
+            "description": "Purchase a staff of fire from the staff shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5c3f2df6-34ce-4cf2-96ae-088e6d1f734d",
+            "label": "Step",
+            "description": "Equip the dramen staff"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b8dc280c-74a0-4a38-9168-bdf701e8c716",
+            "label": "Step",
+            "description": "Run southeast down the bridge, go to fairy ring BKQ"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3a000823-6736-4165-be96-af3205481b83",
+            "label": "Step",
+            "description": "Equip the staff of fire"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-988a75a8-d75b-4254-99f8-e0bf9e57f34d",
+            "label": "Step",
+            "description": "Spawn and kill Tree Spirits via safespot until you get a rune axe"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bc36d110-3d6b-46e9-acb6-3dd1c29a7ef2",
+            "label": "Note",
+            "description": "It is 1/32. This is skippable as adamant axe is buyable, but there isnt a much easier method to get a rune axe outside of kourend"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-22c2d394-e837-46b1-9236-558e6c92afbb",
+            "label": "Step",
+            "description": "Kill 6 rabbits here, use defensive casting. Get 5 Defense and bury their bones. Keep at least one raw Rabbit"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88171edf-2104-481b-999f-ca4934a81c36",
+            "label": "Step",
+            "description": "Requip the dramen staff and enter zanaris"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6bf5694d-0836-42c1-8629-f3fb1189ef39",
+            "label": "Step",
+            "description": "Go grab a task from the slayer master"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f898df12-8b10-4f1e-b7d5-bb4f39ec8875",
+            "label": "Note",
+            "description": "If easily doable at any point in the guide, do it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ebb846c0-d45b-496f-a8da-8d052cad93c4",
+            "label": "Step",
+            "description": "Buy Anti Dragon Fire Shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7cd1f88f-4ee5-4b59-bd17-76e7cf4acbea",
+            "label": "Step",
+            "description": "Fairy ring to CKQ then fairy ring back to Auburnvale AIS"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b7e1ea09-e20a-4f4d-b4b5-6a4d6249afe3",
+            "label": "Step",
+            "description": "Purchase any axe you didn't recieve from the tree spirits"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-34ecb868-c875-49f2-b516-421457f233f2",
+            "label": "Step",
+            "description": "Bank everything but axes up to mithril, knife, feathers, tinderbox"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-caa5f9d8-3c0d-4dbc-a3ce-c76eef0089fe",
+            "label": "Note",
+            "description": "You can drop Iron-Steel Axe when done with them, keep mith-rune axes though"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6eabadc8-5ca2-4b06-be3f-b525ba8c86d9",
+            "label": "Step",
+            "description": "Run southwest and get a forestry kit, equip it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0947413f-3a23-4344-8d0b-b35a3849fec3",
+            "label": "Note",
+            "description": "I would run back into Auburnvale for WC"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3f24318e-56db-4792-b645-1116afadb84f",
+            "label": "Step",
+            "description": "Chop 14 Trees"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2495e7f7-86d9-4fb9-abb6-743394d2432d",
+            "label": "Step",
+            "description": "Burn 13 Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-14a5a208-da00-498e-ad30-a9be9a7d1eea",
+            "label": "Note",
+            "description": "Keep 1 Log"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e57edb1-697d-4a86-9201-313514c9824a",
+            "label": "Step",
+            "description": "Withdraw Gold, and turn at least 1 log into a plank at the sawmill. Purchase a saw here as well"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c1b18caf-3a6d-4399-9692-9a87bb73df12",
+            "label": "Step",
+            "description": "Deposit all and withdraw gold, staff of fire, air/chaos/mind runes, dramen staff."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-391a44c0-142e-43de-8211-9184c40b7d96",
+            "label": "Note",
+            "description": "You will need 40k or so gold here"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-833c3bad-5930-469b-a000-69433bec9257",
+            "label": "Step",
+            "description": "Use the nearby Fairy Ring to AJP"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03708ddf-790f-4d27-b0e9-e5c5b7ec92a7",
+            "label": "Step",
+            "description": "Complete a Ribbiting Tale of a Lily Pad Labour Dispute"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f8d78be1-64fb-4969-88b5-22e96192032e",
+            "label": "Step",
+            "description": "Defeat a Hill Giant west of the quest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-2b1f08ba-5781-4d4d-b29b-9b790bc99ba0",
+      "name": "Cam Torum Part 1",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-7e76ed40-bdfa-4cc4-b0ef-24f8de21cd86",
+            "label": "Step",
+            "description": "Run west to Cam Torum and enter it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-958c6335-d4c2-4ddb-9d56-d6f7f7e8e2d8",
+            "label": "Step",
+            "description": "Buy Iron through Rune Pickaxe from the Pickaxe shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eb625c10-e2d0-418a-b5fd-ac068357c83d",
+            "label": "Step",
+            "description": "Buy 5 Law+Earth+Nature Runes at the rune shop here"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-870313f7-6ffe-46c2-be93-1472676f2cb2",
+            "label": "Step",
+            "description": "Buy two Jug packs from the general store here"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a0c8ccae-880e-44d8-8d8c-7570aaaf7556",
+            "label": "Step",
+            "description": "Buy 100 or more pie dishes and deposit them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d098f58f-6777-4c82-b429-6696822ce978",
+            "label": "Step",
+            "description": "Buy an eye of newt pack and a water vial pack"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-38ef71f5-7568-4ef7-9629-9fd2d269eb7d",
+            "label": "Step",
+            "description": "Deposit everything but the pickaxes"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f933ace1-a85d-434b-b9f0-0beed15db453",
+            "label": "Step",
+            "description": "Exit Cam Torum and go to Ralos's Rise mine"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-91c8d468-254c-4166-a720-c25631ac960e",
+            "label": "Note",
+            "description": "If you are endless harvest reenable banking of items you collect"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-094bb333-2916-4ba5-82c9-d43319d86360",
+            "label": "Step",
+            "description": "Mine 19 Tin and Copper"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5e85297e-f558-4e98-b85f-14ad53ca07a7",
+            "label": "Note",
+            "description": "This is for 16 Smithing as well. Mine at least 5 tin and copper even if you are hotfoot. Drop pickaxes once you move onto the next tier"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9a258168-1868-444f-a7ff-77eb6154521c",
+            "label": "Step",
+            "description": "Mine 273 Iron Ore"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b8c49e30-0b39-4480-b375-56f0d8d4e58b",
+            "label": "Note",
+            "description": "If you have Abundance it might be worth going to Mistrock or south of Tel Teklan for your iron. If you are hotfoot you will need 10 Iron Bars moving forward, so 25 or so Iron in ore form at least. Yes, this is a lot but it doesn't get much easier later so no reason to delay this grind IMO"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fe0a6d6b-d489-499c-a208-fc00e278faef",
+            "label": "Step",
+            "description": "Reenter Cam Torum and go to the mine"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d3a5fc43-a6e3-46a7-8141-0306c565e5bf",
+            "label": "Step",
+            "description": "Mine 25 Coal"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0f34de55-042b-401c-8e31-4a90855b1091",
+            "label": "Step",
+            "description": "Mine Calcified Rocks until you get 10 Calcified Deposits and a Calcified Moth from breaking down one. Get 1775+ Shards"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-277b7510-d1d9-4fe3-8d5c-7910f1cc62a7",
+            "label": "Note",
+            "description": "Deposits are 1/75 and a moth is 1/4 from there"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-deb77cba-c643-4b6c-bc6c-5e52a6323c23",
+            "label": "Step",
+            "description": "Use the moth to teleport you to Cam Torum"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-94578518-e66f-4e66-bff4-39655f33fd3a",
+            "label": "Step",
+            "description": "Smith 16 Bronze Bars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5d4b5427-7cff-437f-b9e0-434cb5489bc9",
+            "label": "Step",
+            "description": "Smelt 16 sets of Bronze Arrowtips"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-350ed8de-2af5-409d-bbb3-5d761b2ad6f7",
+            "label": "Step",
+            "description": "Smith a Bronze Full Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a841233b-b838-4083-bc04-925710ee54e7",
+            "label": "Step",
+            "description": "Smith all but 35 Iron Ore into Bars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a767b820-6a68-4fb6-9b56-2238c49a30a3",
+            "label": "Note",
+            "description": "This should make 119 Iron bars, if you make less you will need to go collect more Iron :("
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-82f5b6c0-cf09-4770-852e-e7b74f355272",
+            "label": "Step",
+            "description": "Smith 50+ sets of Iron Arrowtips"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-87d32e27-534c-4667-9a55-cfce9949c192",
+            "label": "Step",
+            "description": "Smith a Bronze Plateskirt"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4bb59b5-3cec-4321-a354-d02d0fb78881",
+            "label": "Step",
+            "description": "Smith 20 Steel bars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-68ba38c1-d488-49dc-b609-2c492a4d3b2e",
+            "label": "Note",
+            "description": "SAVE 5 BARS FOR LATER"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5fbf62d9-efd3-42ae-92d1-38e1c68ffa35",
+            "label": "Step",
+            "description": "Smith 10 Sets of Steel Bolts (unf)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ed742ae0-dd00-41b9-8578-d1aa78ad413d",
+            "label": "Step",
+            "description": "Smith 5 Sets of Steel Arrowtips"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0dc9cf25-c903-41e4-8f89-b7386c94aa56",
+            "label": "Step",
+            "description": "Withdraw Gold, Exit Cam Torum, run southeast to Sunset Coast"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b56f12a7-dead-4ddb-836e-6fc6ba3d697e",
+            "label": "Step",
+            "description": "Purchase a Steel Full helm and equip it, also buy a Mithril and Adamant Full Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-42e9ccb4-f1c5-448a-901d-9bc5512a5406",
+            "label": "Step",
+            "description": "Charter a Ship From Sunset Coast to Civitas"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-55c715a8-3b0b-40fc-9246-e2f98bf51f70",
+      "name": "Auburnvale Part 2",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-4e11af01-3a53-4d30-aa35-3d010d890802",
+            "label": "Step",
+            "description": "Take the Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ff1cc18f-5694-4869-b494-53cbf8de8161",
+            "label": "Step",
+            "description": "Deposit all. Withdraw Steel-Rune Axes, Knife, Feathers, Forestry Kit (Equip), and Arrowtips"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-166bf62b-c313-4f82-8494-590cea3b13d0",
+            "label": "Note",
+            "description": "If you don't have arrowtips, compensate for XP with headless arrows or unstrung bows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3bbcbf15-f9ac-4e5f-822e-65c8488de621",
+            "label": "Step",
+            "description": "Chop 8 Trees"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ec4305b2-f805-4ac8-8d2b-7128d0702bd7",
+            "label": "Note",
+            "description": "Drop Axes as you no longer need them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-783f03db-cb31-470a-abf5-f852dad00876",
+            "label": "Step",
+            "description": "Fletch 8 sets of Arrowshafts"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-67c992f8-6013-4bb2-8a57-0b816692b6c9",
+            "label": "Step",
+            "description": "Fletch 8 sets of Headless Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c278bd2c-c7f9-4db3-b670-f8df3f67ac50",
+            "label": "Step",
+            "description": "Fletch 8 sets of Bronze Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ee993d86-b70f-4c12-a5b7-69615ca33c62",
+            "label": "Step",
+            "description": "Chop 50 Oak Logs in Western Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f2039425-8462-4bdb-bfc6-30c335807812",
+            "label": "Note",
+            "description": "Make the arrows when the inventory fills"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fec12ba2-b8fd-444b-affa-3f2833724261",
+            "label": "Step",
+            "description": "Fletch 50 sets of Arrowshafts from Oak Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9556c76a-cb7c-4738-ba4e-14805ab95be3",
+            "label": "Step",
+            "description": "Fletch 100 sets of Headless Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e8c4fd2-1587-45e7-b62c-189a2d58aecc",
+            "label": "Step",
+            "description": "Fletch 100 sets of Iron Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8c1fd818-9c2e-4f82-b107-db8bb8d4494e",
+            "label": "Step",
+            "description": "Make one Oak Shortbow (u)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-00099b73-8636-4b67-af67-20889de3f342",
+            "label": "Step",
+            "description": "Withdraw and string the shortbow, then deposit it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4bde9648-6e5f-4902-9304-fe5d25481114",
+            "label": "Step",
+            "description": "Chop 25 Oak Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b72ece20-10db-4fe4-aaf8-68a698a97d3a",
+            "label": "Step",
+            "description": "Create 25 Oak Stocks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af8fde17-7590-4d78-9ecd-268e4bbc77cf",
+            "label": "Step",
+            "description": "Chop 9 Willow Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-19698891-d6eb-4aa4-912d-e3140d940f26",
+            "label": "Note",
+            "description": "Willows are in southern Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b81dff6b-5adc-4dcc-b0c0-692e5b895317",
+            "label": "Step",
+            "description": "Fletch 2 sets of Arrowshafts from Willow Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-652303ac-628d-43a6-acb0-aa5dedcd317c",
+            "label": "Step",
+            "description": "Fletch 6 sets of Headless Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a37a4084-209f-40d7-ab2e-742ce2624a66",
+            "label": "Step",
+            "description": "Fletch 5 sets of Steel Arrows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cd5059eb-cdda-4213-aea7-d186e1162aa2",
+            "label": "Step",
+            "description": "Fletch 5 Willow Shortbow (u)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b103e9f4-f70d-42cb-b366-c2a5c9cebb13",
+            "label": "Step",
+            "description": "Fletch 1 Willow Shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-135e5381-716c-4556-aea6-e2c24c2a9bc9",
+            "label": "Step",
+            "description": "Deposit all, withdraw best axe and Tinderbox"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d7a1c6cf-9a55-47c1-aff5-f836080921e3",
+            "label": "Step",
+            "description": "Chop 20 Oak Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7a026f4a-3b79-40ef-85d5-93eac114237b",
+            "label": "Step",
+            "description": "Burn 20 Oak logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9f2f0c6c-8b85-474d-b051-0b3806f59e36",
+            "label": "Step",
+            "description": "Chop 100 Willow Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cc0b8de1-4424-4fc8-9ad6-d7e00e0b43dd",
+            "label": "Step",
+            "description": "Burn 100 Willow Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-59a21c2a-5201-482f-a0f1-7b417825ed4f",
+            "label": "Step",
+            "description": "Chop 50 Maple Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-26b2c991-008a-40d8-9e95-6183f3b67709",
+            "label": "Step",
+            "description": "Burn 50 Maple Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8a5d1bf3-3d99-4894-a704-0fadce0ffe85",
+            "label": "Step",
+            "description": "Deposit all, withdraw best axe and Gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8cfbd455-516a-43d7-ac94-d8258ab1e430",
+            "label": "Step",
+            "description": "Chop 22 Normal Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0287a7d8-afd9-4226-b999-f7683f3f7216",
+            "label": "Step",
+            "description": "Turn these into Planks and purchase 250 Bronze Nails"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c1bdd440-b061-44dd-a7f8-b7e54a8d1b7d",
+            "label": "Step",
+            "description": "Chop 60 Oak Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a2cbe71f-e6c5-4db6-85b3-4fa1d8ff9f4f",
+            "label": "Step",
+            "description": "Turn these into Oak Planks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af352520-e35b-42f8-a962-878c1c830fdd",
+            "label": "Step",
+            "description": "Purchase a Staff of Water from the Staff shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-14327873-912c-4694-978d-772d0dd9e9a3",
+            "label": "Step",
+            "description": "Quetzal to Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c489a3c4-62a7-4dde-84be-1d43a370676b",
+            "label": "Step",
+            "description": "Deposit all withdraw chisel and gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-57c503ba-1d39-4a8a-bfa1-6738cb1ccc1f",
+            "label": "Step",
+            "description": "Deposit all, withdraw hammer, saw, gold, nails, and planks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-984cfdd4-7d7b-41c1-b346-7614c76bb322",
+            "label": "Note",
+            "description": "IF EVER SHORT ON GOLD BUY, CRAFT, AND SELL RUBIES."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-802b48f3-c49c-4797-b90b-b5752e99c9a1",
+            "label": "Step",
+            "description": "Enter your POH and buy a Parlour"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-97d15d55-3c79-4c5b-9083-6cfcb6ac8f63",
+            "label": "Step",
+            "description": "Create 11 Crude wooden chairs to 15 Construction"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0e6d92a2-ae5a-48fa-baf3-5dc203584ea0",
+            "label": "Step",
+            "description": "Buy a workshop room"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d1e71129-3435-4e72-8613-97d5d2578f6c",
+            "label": "Step",
+            "description": "Buy a kitchen"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4e0f819a-c417-4930-bc74-0516f15fad5c",
+            "label": "Step",
+            "description": "Deposit all, withdraw hammer, saw, and oak planks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-76a5fa31-e4db-4d1b-8110-4c75136ac1d5",
+            "label": "Step",
+            "description": "Enter POH and create 13 Repair Benches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a36bb761-99be-4f97-ac90-d9435c71ca03",
+            "label": "Step",
+            "description": "Withdraw 24 more Oak Planks go and create 12 more benches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-10acfc03-0413-4572-9db5-c9439faad923",
+            "label": "Step",
+            "description": "Withdraw 10 more Oak Planks and Gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4e32e30b-0750-432f-81db-6088ffd7c254",
+            "label": "Step",
+            "description": "Create a Oak Larder in your POH"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-81b3ea20-0b99-4a6e-a32b-3ff60de2408b",
+            "label": "Step",
+            "description": "Purchase a Games Room"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-34a36fa1-628c-40d9-a60c-0b3fc0f8cfac",
+            "label": "Step",
+            "description": "Create a Hoop and stick game"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a62aeef5-ffeb-40c4-b19c-9fd879da5231",
+            "label": "Step",
+            "description": "Score in the game at least once"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a46c8627-1d29-4223-823d-07ec18759cc6",
+            "label": "Note",
+            "description": "Can do this in a bit when you get ranged XP"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca5d755f-4fed-4b15-b93a-a2e3fdc3d7fb",
+            "label": "Step",
+            "description": "Withdraw and deposit 101 Pots of Flour from your Larder"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f1f56bd3-d78e-41ef-8f2f-fffd9776c621",
+            "label": "Note",
+            "description": "DEPOSIT THEM IN THE DEPOSIT BOX ON THE DOCKS. This Pie/Wine section is long and will take a while. If you have Asgarnia/Kandarin/Kourend you can do Pies later easier. But the points matter less."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b090b3b4-d1a2-4327-9dd0-067bc69431cf",
+            "label": "Step",
+            "description": "Withdraw Gold and purchase 75 redberries and 150 Grapes from the Fruits and Veg store in the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0186c020-622d-40f1-8e77-f976025b7302",
+            "label": "Step",
+            "description": "Deposit all, withdraw Jugs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-58621046-eba2-48fd-98ce-2f050ef6ce8f",
+            "label": "Step",
+            "description": "Fill 100-200 Jugs with Water"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df63343d-cdc7-4a66-9a00-83013559b0c7",
+            "label": "Step",
+            "description": "Make 1 Pizza Base, bank this for later"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7b992dbd-25bb-4c32-ab0d-90cc78690c79",
+            "label": "Step",
+            "description": "Create 100 Pastry Dough, then 75 Pie Shells, then 100 Uncooked Berry Pies"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ad799c59-94a0-4800-9c29-a2970b556a27",
+            "label": "Step",
+            "description": "Cook the Pies"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b6e8e16c-6ae8-4a6a-a1ff-646d1615a9a7",
+            "label": "Step",
+            "description": "Add Grapes to Jugs of water until you make 100 Jugs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-section-1202da4c-4239-4056-be80-e237fca3c836",
+      "name": "Tel Teklan/Kastori Part 2",
+      "items": [
+        {
+          "customItem": {
+            "id": "route-note-97c6b3f1-bf8b-4e7a-961a-4c751f4e2241",
+            "label": "Step",
+            "description": "Take a Quetzal to Tel Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e3353a27-5499-483f-9a3d-db70927adffd",
+            "label": "Step",
+            "description": "Withdraw fishing rod, fishing bait, fly fishing rod, feathers, axe, tinderbox."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5ec93c2a-2410-45db-a75a-26d8125deb06",
+            "label": "Note",
+            "description": "Cut logs and cook the fish when inventory fills"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e0089fed-ff6f-4bc9-8561-29ddeeca565e",
+            "label": "Step",
+            "description": "Run northwest to the fishing spot"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1da24bc8-8e0e-42d8-bd1c-c3fb65e0e8a2",
+            "label": "Step",
+            "description": "Catch trout until 25 fishing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-879c678c-41a6-44d4-86d7-1253f45dcaec",
+            "label": "Step",
+            "description": "Catch 50 Salmon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4457da2d-2f92-4cb7-8d3d-2f3e459cc0f5",
+            "label": "Note",
+            "description": "If you are Endless you can do about 400 or so more and then you could do Karambwans later. BG should wait until Swordfish. Abundance doesn't need extra"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ab3dce15-b0bc-46ac-9b3f-bc9646ddc39c",
+            "label": "Step",
+            "description": "Deposit all, withdraw bird snares, scimitars, Willow Shield, best axe, all shortbows, all arrows, food, and rune pickaxe"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-588babfd-d8f6-4d82-b783-82a5dafae7f4",
+            "label": "Note",
+            "description": "Need Iron-Addy Scimitar and Shortbow-Maple Shortbow"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-53e5fa24-ff3b-48b5-947a-38628a0f2916",
+            "label": "Step",
+            "description": "Run east to the Crimson Swift hunting spot. Catch them to 17"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e65c5717-276b-4e61-a632-d14c82c8658c",
+            "label": "Note",
+            "description": "If lots of competition stop at 9, catch longtails in Auburnvale to 17. You only need 12 though"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a794e0e4-bfbe-4223-a501-73bb4ef819e6",
+            "label": "Step",
+            "description": "Cut at least 4 teak logs at the nearby trees"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f238be40-f7eb-4d59-ade9-bf2bad9ccadc",
+            "label": "Note",
+            "description": "If you have Woodsman don't let it burn these"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-48e776ac-e9c3-427d-b37f-9504d60742c3",
+            "label": "Step",
+            "description": "Go find the Gemstone Crab, train on it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-624904b7-49ca-4767-ab06-5bf32d06e0c9",
+            "label": "Step",
+            "description": "Train attack to 45ish, equip Mith to Rune weapons"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8628620f-1938-4126-9789-1bfafaf1e19f",
+            "label": "Step",
+            "description": "Train Strength to 45ish"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-79d0f661-a7b6-4be5-b333-afe2fe487368",
+            "label": "Step",
+            "description": "Train Defense to 30, equip the willow shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dd2cc335-e88d-409b-b8fd-5bc70fa6e705",
+            "label": "Step",
+            "description": "Train Ranged to 30, equip each of the shortbows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6d6b99b9-a965-44f6-90a0-c475da649649",
+            "label": "Step",
+            "description": "Run back to Tel Teklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7f3860c7-6230-4444-90f7-21ba6252fe8e",
+            "label": "Step",
+            "description": "Kill 3 Chickens in under 6 seconds in the pen in the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3d42f1fa-99b0-4770-96ce-fdbe66ea09d2",
+            "label": "Step",
+            "description": "Deposit all, withdraw Gold, Staff of Water, Mind/Chaos/Air Runes, saw, hammer, nails, and food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4695ef47-1e41-4fda-b3c2-84f7b21f0115",
+            "label": "Step",
+            "description": "Purchase some death+Earth runes from the Rune Shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-edab1611-351f-48c5-8149-d6815a55757b",
+            "label": "Step",
+            "description": "Start and do Scrambled until you get to the Dragon Cave"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-349d651d-fab7-4f72-bfc6-d9ccfa716f8e",
+            "label": "Note",
+            "description": "Skills can't be boosted, so Abundance you have to get the legit requirements"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e4595472-3a57-4612-a53d-9b1ae25dd5f7",
+            "label": "Step",
+            "description": "Safespot Red Dragons until you bury 16 Dragon Bones"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b9cf81e3-c2d8-4337-8cb8-5126ca5a3c78",
+            "label": "Note",
+            "description": "Use Water Spells over anything else"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6eb5d00f-4096-4392-b062-fd06c8dd1719",
+            "label": "Step",
+            "description": "Make sure you get at least 55 magic and cast Earth blast once"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9ea4615c-67de-4b54-a696-e56735004124",
+            "label": "Note",
+            "description": "Can train magic at Gemstone Crab instead"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-201acda0-81dd-479d-8907-a6ccc8f5f652",
+            "label": "Step",
+            "description": "Finish Scrambled!"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-373a0e0f-b857-45d4-a724-567d136cbdd3",
+            "label": "Step",
+            "description": "Withdraw Full Mithril and Adamant Sets, Hammer, 5 Steel Bars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7dabd37f-9712-4380-8700-64f4904503bb",
+            "label": "Step",
+            "description": "Equip each set"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c6caaece-676a-498b-a63b-85dfcba9d712",
+            "label": "Step",
+            "description": "Withdraw Bone Shards, and some jugs of wine"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-03ba066b-d1ae-4535-8d85-2bea3d17774a",
+            "label": "Step",
+            "description": "Quetzal to Ralos Rise"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-53f40f9f-2469-4977-9af3-75de334df2b4",
+            "label": "Step",
+            "description": "Bless the jugs of wine, then use the bone shards to train Prayer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c4e1d214-119b-42cb-aa19-aeaf07bb1dc0",
+            "label": "Step",
+            "description": "Activate Protect from Melee and Smite near the altar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-afff2980-2348-49c5-9aca-8c900ee1700b",
+            "label": "Step",
+            "description": "Go north and kill an icefiend"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0b51d6bd-ef4a-4aa3-a0ee-44467ca8a177",
+            "label": "Step",
+            "description": "Home Teleport"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7d546a9f-d7fd-4867-99c8-764bf4fd5a66",
+            "label": "Step",
+            "description": "Do the Yama Agility Course until 32"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-74b08c7c-35eb-4bed-b45e-6869c2aa0be5",
+            "label": "Step",
+            "description": "Exit to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-85b73704-5ae4-4d9b-8e7d-14dea718f9b2",
+            "label": "Step",
+            "description": "Withdraw Law+Air+Earth+Nature Runes, Gold, Emerald, Ruby, Ball of Wool, Staff of Fire"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7e7b4b21-3fd5-41cc-9282-3303d9780815",
+            "label": "Step",
+            "description": "Run to the house in NE Civitas, go to the 2nd Floor"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ea094d02-78d0-4b3c-82dc-ca312d5c590b",
+            "label": "Step",
+            "description": "Telegrab two Gold Bars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ea73e084-d399-4447-9bed-c4750d3da800",
+            "label": "Step",
+            "description": "Cast Teleport to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a68eea35-6ed3-4f4e-80ce-11bd9700b598",
+            "label": "Step",
+            "description": "Go to the crafitng shop and buy every jewelry mold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9d9bfdc0-7158-421e-bb65-1f85d978b36e",
+            "label": "Step",
+            "description": "Go to the Furnace"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f5f13c95-9643-4581-875b-6de8cc941f9e",
+            "label": "Step",
+            "description": "Make a Emerald Ring"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-675a8f33-6bed-468e-b34d-3446b7569ab6",
+            "label": "Step",
+            "description": "High Alch the Ring"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7f095b0-74c5-49c2-9614-6979966078e7",
+            "label": "Step",
+            "description": "Make a Ruby Amulet (u) and Sapphire Amulet (u)"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-59956d54-d54d-448b-be08-db02df3c9735",
+            "label": "Step",
+            "description": "String the Amulets"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-62ce7d30-c392-4f0b-b5a7-8dcb292eb3e4",
+            "label": "Step",
+            "description": "Steal from the Cake stall until 34 Thieving"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8766a8ca-9882-40e3-aa6d-fd2e25a64c05",
+            "label": "Step",
+            "description": "Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4adb8b25-db10-4c22-a297-34af4d515457",
+            "label": "Step",
+            "description": "Withdraw 4 Teak Logs, a full helm, Steel Platelegs, Maple Longbow, Ruby Amulet, Gold, best axe and nails"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b6c2853f-3ed5-4c94-bad7-2ea45eaf1573",
+            "label": "Step",
+            "description": "Chop 2 Oak logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7c18973f-ce98-4c8c-b5d5-ff4a0dc62cb8",
+            "label": "Step",
+            "description": "Turn all logs into planks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ebbda296-cd90-43ac-b5fa-60fe2b95c485",
+            "label": "Step",
+            "description": "Run east to Salvager Outlook Mine."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0f36aa20-d0cb-467e-9b32-154e2747ed71",
+            "label": "Step",
+            "description": "Create and fill the medium STASH unit here"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e4575f1d-87c8-4a34-a0cd-3973cc8227c1",
+            "label": "Step",
+            "description": "Quetzal to Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-04dfedda-3e6a-4ea6-9493-4c184b8b8712",
+            "label": "Step",
+            "description": "Complete Death on the Isle"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7ecd4f99-9927-46d3-b182-10921b7dc404",
+            "label": "Step",
+            "description": "Go to the backstage after the quest and get a costume needle"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9bd1264c-cd59-483f-8355-b8a18d31219c",
+            "label": "Step",
+            "description": "Get an Icon to activate the Statue of Ates"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c4017406-fcca-4956-84a7-b6f0d14fbaf4",
+            "label": "Step",
+            "description": "Activate the Statue of Ates in Northern Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3fc238f8-ad25-40d2-ac94-67d88a96b645",
+            "label": "Note",
+            "description": "North of the Gem Store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-421be019-6876-49e6-bacf-0618203507ab",
+            "label": "Step",
+            "description": "Withdraw 4 Teak Planks, Saw, Hammer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1d2d35c6-133c-42e2-8f23-d24e032a08a2",
+            "label": "Step",
+            "description": "Enter POH and create a Jacky Jester"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d8a7e654-06c4-46a0-94b5-b4dd09a57ea6",
+            "label": "Step",
+            "description": "Beat Jacky Jester in a game"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-db79c8ef-298a-40ac-95bd-e816e57fea48",
+            "label": "Step",
+            "description": "Deposit all, withdraw Dramen Staff head to the Fairy Ring"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0b3bc378-a13a-424a-b843-c86675562dbb",
+            "label": "Step",
+            "description": "Go to Zanaris then enter Puro Puro"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-58e1087e-f60a-441b-9481-517ffc8fc4fe",
+            "label": "Step",
+            "description": "Collect your free supplies from Elnock"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0d93e2d3-44df-46d5-a567-8e1621a76322",
+            "label": "Step",
+            "description": "Catch Baby Implings until you get a lockpick"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6d0452bd-63ec-4549-8c41-e9cc5deddefe",
+            "label": "Note",
+            "description": "Turn in Imps for Jars"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b420b416-f2a3-4a9e-8e80-dc93443bac95",
+            "label": "Step",
+            "description": "Catch any implings until 36 hunter and 200 Imps caught"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0592754b-8b7c-4a04-9df9-490cc3cbb5ea",
+            "label": "Step",
+            "description": "Leagues teleport to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b1197ab9-f305-447f-8958-60bea8bdfa37",
+            "label": "Step",
+            "description": "Withdraw Staff of Fire, Chaos Runes, Air Runes, Gold, Food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-30a3a4b5-9974-4aab-b626-6af0e92f38a6",
+            "label": "Step",
+            "description": "Run to NW Civitias and enter the underground"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2870f55a-861d-4e7f-b274-8784ff34c287",
+            "label": "Step",
+            "description": "Defeat a Guard"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d3983334-2436-451b-9078-e7c4dfac5f16",
+            "label": "Step",
+            "description": "Exit and head to the bazaar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-946a8599-4f14-46c9-94aa-6219d1f3e25d",
+            "label": "Step",
+            "description": "Pickpocket a guard"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-31182c28-b0c9-43f5-af4c-9cc5335ab507",
+            "label": "Note",
+            "description": "Might not be a task"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca62eb5d-a80d-4c00-b3dd-c83ea9cd1dcf",
+            "label": "Step",
+            "description": "Steal from Wealthy Citizens until you have at least 10 Pouches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4c2ef9e5-fee2-476b-8bca-e8906c0088f3",
+            "label": "Step",
+            "description": "Open the Pouches"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-81da56d3-4f1e-4a63-b959-7d5c899d97bf",
+            "label": "Step",
+            "description": "Steal at least 15 House keys"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2bbe4f40-8660-48f2-9198-58f71536ffe9",
+            "label": "Step",
+            "description": "Steal Valuables until you have 100+"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f9ed0dfe-65ca-493b-8ed1-af9519437428",
+            "label": "Step",
+            "description": "Steal from Wealthy Citizens/Houses until 65 Thieving"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-927795be-78c1-4249-993a-f39032a5cded",
+            "label": "Step",
+            "description": "Steal from a a Spice Stall"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-77a75964-3862-4ab3-a7dc-5c131dd3a4b4",
+            "label": "Note",
+            "description": "If Abundance also steal from Gem Stall"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a7c1a53d-073c-4480-891a-0945888da3f4",
+            "label": "Step",
+            "description": "Pay an Urchin for Information with 15 Valuables"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e91ff23a-67d4-45e1-87d8-e93bb3394cd3",
+            "label": "Step",
+            "description": "Withdraw Gold and Pizza Base"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f40b5548-4d7b-46d4-a4ed-24784a76a617",
+            "label": "Step",
+            "description": "Buy 1 cheese, raw beef, and 1 tomato the Grocery Store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-43190f49-1dc3-4712-a76b-6b9db1f6a3f5",
+            "label": "Step",
+            "description": "Assemble the pizza by putting the tomato on the base then cheese on it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dd819397-1183-436c-bde1-4b3e1e465c43",
+            "label": "Step",
+            "description": "Cook the pizza on a range"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7c0377f7-5e54-4efb-865d-f83cafda4ddf",
+            "label": "Step",
+            "description": "Cook the meat and add it to the pizza"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9a67f7b0-54d9-4ee9-90fc-d35ec7a4cd49",
+            "label": "Step",
+            "description": "Buy 25 more Raw Beef from the Store"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88148688-d019-4c3a-805c-3d09f83b724f",
+            "label": "Step",
+            "description": "Cook them, then deposit half. Withdraw Pie Shells"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f5d5d5e8-9647-4704-83e5-d3f0c1c9c59a",
+            "label": "Step",
+            "description": "Add the meat to the shells until you cook 25."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-74cc07a7-ec5f-442b-abc9-5662f212ad88",
+            "label": "Step",
+            "description": "Deposit these and withdraw Gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1e7486e6-8c02-4f31-9ad2-6a5b21c50e65",
+            "label": "Step",
+            "description": "Buy 15 Pineapples from the Charter Shop and a Tyras Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cf934fd1-3fbb-4a17-8767-bad095a957c5",
+            "label": "Step",
+            "description": "Equip the Helm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f86f1c83-83d5-47da-b47c-045321ece1a2",
+            "label": "Step",
+            "description": "Start Meat and Greet and continue until you go to Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5c30136e-741d-46a9-9d58-f3fc3b2ef158",
+            "label": "Step",
+            "description": "Go to Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dd36fc28-8a7f-49c3-accf-e812832cffbe",
+            "label": "Step",
+            "description": "Deposit the pineapples into the Compost Bin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d558d186-e1e6-467a-8664-499b65d25e7b",
+            "label": "Step",
+            "description": "Pickpocket the master farmer for 1 Guam and 3 Potato Seeds"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2d415740-195a-44f0-bc19-631198e060b8",
+            "label": "Step",
+            "description": "Buy 3 Compost, Seed Dibbler, 15 buckets, and a Spade from the farm shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d52bae14-8544-4dad-9a20-251a0fe0abf1",
+            "label": "Note",
+            "description": "Store these with the farmer after you finish using them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-16cb2b05-deee-4a7f-b6ed-98fcd811e540",
+            "label": "Step",
+            "description": "Rake and Plant the Potato and Guam Seeds"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a5531804-ea7f-418a-935a-48ec331360ee",
+            "label": "Step",
+            "description": "Pay the farmer to protect the potatos with Compost"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-22726f92-8475-4ae7-8b96-96c12507077e",
+            "label": "Step",
+            "description": "Compost the Guam"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f20ffc1b-c574-477a-9ed5-5ab1f8528939",
+            "label": "Step",
+            "description": "Kill a buffalo to the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0b60c589-d35c-43fe-a2cd-a8ea90598471",
+            "label": "Step",
+            "description": "Continue Meat and Greet until you kill the Dire Wolf Alpha"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dbcca8da-69e7-4863-ad54-9bc0a95b57d3",
+            "label": "Note",
+            "description": "If this doesnt count for the task reenter the cave and kill one"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-60831ea7-0f75-4cc8-8a39-e0027af372ff",
+            "label": "Step",
+            "description": "Continue Meat and Greet until you need go to the Colisseum"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4134485f-fd76-478a-8d7b-1d66672403ba",
+            "label": "Step",
+            "description": "Finish the first wave of the Colisseum"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2c98995a-3b2a-4e1b-a75b-bdda73d9b19e",
+            "label": "Step",
+            "description": "Finish Meat and Greet"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-551a1119-3108-4836-a444-bed7173b53df",
+            "label": "Step",
+            "description": "Withdraw 7 Vials of Water and Eyes of Newt"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3659b81a-7484-4f64-abde-4572b1467411",
+            "label": "Step",
+            "description": "Run back to Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1da35762-401d-4e07-ba08-0d58c65b8fbd",
+            "label": "Step",
+            "description": "Harvest the Potatos and Guams"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d0d9f3f2-9691-4e33-8453-ea29ad24ba9a",
+            "label": "Step",
+            "description": "Clean the Guams then turn them into unfinished potions"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5684dee3-70d1-4fc1-8838-151a83390347",
+            "label": "Step",
+            "description": "Then into Attack potions"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-177c0b99-d9e9-43b7-9f32-5b2741f9448f",
+            "label": "Step",
+            "description": "Grab 15 buckets and get the supercompost from the bin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-330e59bc-46d5-4f25-af62-3c378eaf39fd",
+            "label": "Step",
+            "description": "You will need to farm 25 more Guams and turn them into attack potions at some point before we can do the Hunter quest. Every 16 minutes you can do a farm run."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e2754fb8-d527-44ef-89c0-8c25bbc9120b",
+            "label": "Note",
+            "description": "Use the super compost to protect them, should take 4 or 5 runs hopefully."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2d7e1ef1-3e8c-430d-8b30-1a751b45d055",
+            "label": "Step",
+            "description": "Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-521ee9cc-84e8-4d25-bc0c-92fc51bb5bed",
+            "label": "Step",
+            "description": "Deposit all, withdraw best axe and knife"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1de86f0b-5e85-46f8-b739-07b0fad1e4a1",
+            "label": "Step",
+            "description": "Chop 5 Willow Logs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-74cda58a-01ae-46eb-9542-0c1970fe26f8",
+            "label": "Step",
+            "description": "Complete the Vale Totems Miniquest"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-171d9fe9-3322-4743-a1c8-e44bfad24046",
+            "label": "Step",
+            "description": "DO X AMOUNT OF VALE TOTEMS HERE"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-060c9bfd-ad1f-4ae5-8e00-8924db0dec82",
+            "label": "Step",
+            "description": "Deposit all, withdraw best axe, harpoon, lobster pot, and tinderbox"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dcf211f5-7bbe-4a32-bd44-64e3dd1a0d69",
+            "label": "Note",
+            "description": "I have to assume Karamja is unlocked by now. It isn't particulary useful for any training prior to this so it doesn't matter that we delayed it."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-43edfc3b-78bc-4b5f-99a9-cfe44e388691",
+            "label": "Step",
+            "description": "Teleport to Fight Pits"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-71a86f0b-694c-4e47-93d9-6cf3a435469a",
+            "label": "Step",
+            "description": "Enter and Exit the fight caves"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4081f710-90d1-4ad7-a8cc-52c15dee9403",
+            "label": "Step",
+            "description": "Exit the TzHaar area and then exit the volcano"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-495dbb9e-725c-407e-83a2-cad902a48b7c",
+            "label": "Step",
+            "description": "Head north of the volcano to find 1 seaweed on the ground, pick it up and drop it 5 times"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ab88fb6c-ef23-483a-a44b-76d465d7905c",
+            "label": "Step",
+            "description": "Run east to the banana plantation"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2a7d8d0e-6608-46c8-b0bf-7cafaea4e013",
+            "label": "Step",
+            "description": "Pick 5 bananas and fill a crate with them after talking to Luthas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7703b0ac-24a6-4e23-9cdb-be644a618868",
+            "label": "Note",
+            "description": "Drop the gold he gives you"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-198c94ff-9c34-4273-b448-e9bfeb01302f",
+            "label": "Step",
+            "description": "Fish 75 Lobsters from the pier nearby"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-197533d6-1284-4e12-baaf-d0e2880a5b18",
+            "label": "Note",
+            "description": "Chop trees and light them for a fire"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af67b2c0-a1e5-4d57-a062-a7eabf9144c8",
+            "label": "Step",
+            "description": "Cook your Lobsters"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cf6b825a-409f-4c7c-ba41-2377cf123ff7",
+            "label": "Step",
+            "description": "Catch 100 Swordfish"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-de2c0ba8-85cd-4dfd-8d3e-f217560a0e2a",
+            "label": "Step",
+            "description": "Cook the Swordfish"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-849b150e-9feb-4666-b20a-a4e40cf3bdff",
+            "label": "Step",
+            "description": "Tele back to the TzHaar Area"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c5655442-ee69-42c6-b610-a238cf21b185",
+            "label": "Step",
+            "description": "Deposit all, withdraw Staff of Water, Chaos/Death/Air Runes, Gold, Dramen Staff, Axe, Knife, Small Fishing Net, Pickaxe, Chisel, Fly Fishing Rod, Feathers, Anti Dragon Fire Shield, and 5 or so food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-88e807a0-f5d9-4e84-b5e4-02604b32d4e8",
+            "label": "Note",
+            "description": "Equip the staff and shield"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a4a9da92-67c1-4e0a-ab01-9af5101cb122",
+            "label": "Step",
+            "description": "Safespot a TzHaar"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eafaa0c3-0088-4a15-ba5d-b9539154ea20",
+            "label": "Step",
+            "description": "Exit the Mor El Uk"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7bd704b2-fa6a-4977-9fee-d1eab08837f1",
+            "label": "Step",
+            "description": "Run north through the crack in the wall"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3a195322-aa40-41fd-a70b-4f8b09b92a88",
+            "label": "Step",
+            "description": "Take the rope up to crandor"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9cb00643-6f73-4e40-9b0a-54c807dd8431",
+            "label": "Step",
+            "description": "Exit crandor and go back through the wall, leave the volcano"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e693a939-99d5-4b77-88d2-8eb9b5d343df",
+            "label": "Step",
+            "description": "Head through the gate to Brimhaven"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7efe40e-060a-4a38-b748-d5e1671f235d",
+            "label": "Step",
+            "description": "Enter the Brimhaven Agility Arena, do it until you have 10 Brimhaven Vouchers and 50 Agility"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-23344fb8-5e3a-4e3b-a491-490891b8bcbd",
+            "label": "Note",
+            "description": "Can turn in the tickets for XP. Not sure how many this would take, but it should be quick"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-50c669c1-d87e-4881-aa4b-d095eddaec94",
+            "label": "Step",
+            "description": "Exit the arena and purchase a snapdragon with the vouchers"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9059f57b-f2de-4fef-bb2b-45a5b6108120",
+            "label": "Step",
+            "description": "Head east to Moss Giant Island, take the rope over"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-07e0a437-8a13-4c62-911c-a566ffa7670a",
+            "label": "Step",
+            "description": "Kill a Moss Giant"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-09ac295c-e69d-4fd4-a373-99775dd19651",
+            "label": "Step",
+            "description": "Swing back and head northeast to the Gold Rocks"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bb0603f7-e436-464d-bc7e-162cbe19acac",
+            "label": "Step",
+            "description": "Mine one gold rock"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-76439646-3cc7-4ec4-a334-56bfaabd168c",
+            "label": "Step",
+            "description": "Head south near the Brimhaven dungeon entrance"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eb7b1960-b6c8-42b3-8477-0bd26a684f9f",
+            "label": "Step",
+            "description": "Kill a snake"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca1b1d05-3469-4add-ad5a-acda78a3a0af",
+            "label": "Step",
+            "description": "Pick a Pineapple near the entrance"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1fa8253e-50b8-40fd-9e2d-0e26c3c6e321",
+            "label": "Step",
+            "description": "Pay to enter the dungeon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c389c24c-feb0-47cd-85b7-9a8be75b7081",
+            "label": "Step",
+            "description": "Deleve deeper into the dungeon by cutting vines and stepping over the stones until you get to the Stairs to the Greater Demons. Take them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-abc0a889-8e37-4a17-8afb-ec9abbf59767",
+            "label": "Step",
+            "description": "Go down the stairs, continue in the dungeon until you get to the black demons. Go right towards the metal dragons"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9bff4596-4eb3-4046-bec5-07e0b97e82b7",
+            "label": "Step",
+            "description": "Kill a steel dragon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4f995155-0ab1-4155-ad59-96438debcf23",
+            "label": "Step",
+            "description": "League teleport to Brimhaven"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c33e3a28-5a8d-4f98-b754-5c3312b28e37",
+            "label": "Note",
+            "description": "Or Minigame tele to TzHaar if that isn't a thing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6245918c-9e23-400e-9a62-b576428d09c5",
+            "label": "Step",
+            "description": "Take the Cart from Hajedy to Shilo Village"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7ecb47fe-3550-426a-8006-4d906bf02bc6",
+            "label": "Step",
+            "description": "Fish a Salmon in Shilo Village"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9d61ca77-7f99-48c2-b30b-a730e9748365",
+            "label": "Step",
+            "description": "Take the shortcut over the river"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-73abd42e-6e11-4690-a24e-7e8fa50467d6",
+            "label": "Step",
+            "description": "Go to the Inn, buy a ticket. Then go to the top floor to sleep"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e5812d2d-81d5-4897-858e-b314a73be994",
+            "label": "Step",
+            "description": "Go to the gem rocks and mine them until you get and chisel a Red topaz"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-9392c88f-55a2-4304-b2b1-203ec23e282d",
+            "label": "Step",
+            "description": "Exit Shilo Village through it's gate"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0a86e513-0cd0-484f-a5f7-d6c984f25451",
+            "label": "Step",
+            "description": "Wrap around Shilo Village to Cairn Island on the Western Side"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1535d2c4-35a1-458a-983b-2fd0439fc725",
+            "label": "Step",
+            "description": "Climb the rocks, then walk over the bridge for the diary"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c648195d-72f3-4c03-9d2b-8f2788d763a7",
+            "label": "Step",
+            "description": "Pass by the bridge again and go to the nearby lake"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d646de30-21fd-444f-a1d6-bae333ffa4b9",
+            "label": "Step",
+            "description": "Fish up Karambwanji"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b30ae708-b92e-4f80-b505-f3fdd850be06",
+            "label": "Note",
+            "description": "I would get a lot, as we can't buy it. 400-500+"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6e36b2d7-8668-4eb3-91a6-5cef3e840ac3",
+            "label": "Step",
+            "description": "Go to the general store to the north"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bd7b561e-2408-43ec-ab19-7aec3af0b1ab",
+            "label": "Step",
+            "description": "Buy a machete"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d1b9b406-65fb-488e-b442-5f8e7afb1483",
+            "label": "Step",
+            "description": "Start and do any part of the Tai Bwo Wanna Cleanup"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4bf9a181-55ff-40c0-9d89-5c7ebbe1bf60",
+            "label": "Note",
+            "description": "You need 1% or more favor"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-dc5f6d14-3c71-4ce8-a453-410520d436ec",
+            "label": "Step",
+            "description": "Trade in the Red Topaz to Gabooty"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-852432d8-b86a-41ae-b055-24d976a63c75",
+            "label": "Step",
+            "description": "Start and continue Tai Bwo Wanna Trio until you need to talk to Lubufu"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ee750dd3-81dd-4cc4-ade5-290808ad933e",
+            "label": "Step",
+            "description": "Use 100 Trading sticks to get into the hardwood grove"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f749cb70-f074-4b23-a90d-6ba1ed96d762",
+            "label": "Step",
+            "description": "Chop 1 Teak Log and 1 Mahogany Log"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c9cd62f3-199d-4e93-954e-b0e9acd31c04",
+            "label": "Step",
+            "description": "Exit the grove, and go northeast and then  west into the Pothole Dungeon"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-19ba957a-6f71-441b-8c59-7c89371ccf88",
+            "label": "Step",
+            "description": "Kill a Jogre"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6de4783d-36a5-46e9-b2d6-d89fc7b92180",
+            "label": "Step",
+            "description": "League teleport to Brimhaven"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-55ab6d33-c64f-475e-9626-c47972af1513",
+            "label": "Note",
+            "description": "Or Minigame tele to TzHaar if that isn't a thing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-39e8beb8-9960-445e-9847-86f858725cd9",
+            "label": "Step",
+            "description": "Get the Easy Karamja Diary rewards"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6988be9b-6fe0-4df5-a95e-6218d9d2ac4a",
+            "label": "Step",
+            "description": "Use the lamp on herblore"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2c96ebbf-2c9d-4570-acef-a4684c5aa46a",
+            "label": "Step",
+            "description": "Talk to Lubufu to continue the quest until you can fish Karambwans. You won't be able to finish the quest."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-76f668f8-5e30-493b-92d1-faea51db63a6",
+            "label": "Step",
+            "description": "League or Home Teleport to Civitas, withdraw Gold"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f0361a29-b0d2-4b36-8676-03d9099b45b9",
+            "label": "Step",
+            "description": "Go to Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f98bc37e-a463-40cf-97ce-b163fa74681b",
+            "label": "Step",
+            "description": "Steal from master Farmer for Limpwurt, Tarromin, and Marrentil Seeds"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d0958a2d-7281-45dd-852a-773efe4a9ecd",
+            "label": "Step",
+            "description": "Plant the Limpwurt and Tarromin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-cb8d6696-9a2d-4c23-8f3c-c04f0bbb3254",
+            "label": "Note",
+            "description": "Buy Compost and use it on them"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4d939737-b82d-4afc-b6c2-70c8c0eac48f",
+            "label": "Step",
+            "description": "Quetzal to Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4489d444-97d7-442a-bf95-5742078d7d5e",
+            "label": "Step",
+            "description": "Go to North Aldarin and kill at least 1 Unicorn for a horn"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-12a7269e-e2ff-4f04-a62b-d67de9b18189",
+            "label": "Step",
+            "description": "Quetzal back to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1c4e44d3-3051-4daa-972e-cf0a2df747f9",
+            "label": "Step",
+            "description": "Go back to Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-bcd35454-ce61-49e5-91ae-3d333cf45e4f",
+            "label": "Step",
+            "description": "Harvest Limpwurt and Tarromin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-198fe181-cbca-4e99-ace7-6da51e6808dc",
+            "label": "Note",
+            "description": "If not ready yet pickpocket master farmer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-6d5780f7-cd9d-41e1-80ce-fff6b7186a90",
+            "label": "Step",
+            "description": "Plant the Marrentil"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-db2c3950-ed02-4bcd-b8c8-6cf501add26f",
+            "label": "Note",
+            "description": "Buy Compost and use it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1c1e6382-9542-41cc-b1c2-78a3ebcfebbc",
+            "label": "Step",
+            "description": "Deposit all, withdraw Pickaxe"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ae2b8a51-86c7-462b-ba67-4fa34f2ad7d5",
+            "label": "Step",
+            "description": "Quetzal to Sunset Coast"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c9d3ce1b-1250-4009-a8ce-627dabbe6856",
+            "label": "Step",
+            "description": "Run southeast to the agility course"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-3a46f1b0-1656-4cfe-81eb-14002735cea9",
+            "label": "Step",
+            "description": "Do 10 laps"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7a7c797f-4740-458d-84fa-11cfee9735a4",
+            "label": "Step",
+            "description": "Run East to Stonecutter Outpost"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-380c0873-4e40-4bb2-a68a-c6b5af832888",
+            "label": "Step",
+            "description": "Mine 50 Mithril and one coal"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ff0e5753-a405-4cd2-9400-19f6c3276238",
+            "label": "Note",
+            "description": "You can bank if you want, but isn't required"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a2b036a5-b3a1-4bd7-b790-4466f10bce69",
+            "label": "Step",
+            "description": "Run back to sunset coast Quetzal"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7d700b4b-b249-41a9-9a30-7a7bdb11710a",
+            "label": "Step",
+            "description": "Quetzal to Hunter Guild, run north ro Ortus Farm"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-317a1391-3524-422c-8c3c-385ca3b50633",
+            "label": "Step",
+            "description": "Harvest your marrentil"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-92dc6344-b06b-4acd-bf97-f7fab9b058a6",
+            "label": "Step",
+            "description": "Run east into the bank"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-f424b448-2c32-47d3-bfbe-41d1923cc156",
+            "label": "Step",
+            "description": "Withdraw Pestle and Mortar, Vials of Water, Limpwurt, Marrentil, Tarromin, and unicorn Horn"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c373a09b-1fc0-4b54-a3aa-2f1833427a8c",
+            "label": "Step",
+            "description": "Crush the Unicorn Horn then make an Antipoison"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-c12ee3be-adb4-4e12-beaf-8f2da46e6bd6",
+            "label": "Step",
+            "description": "Make a Strength Potion and drink it"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fa539391-905d-42b7-b1dc-6799b2013eee",
+            "label": "Step",
+            "description": "Quetzal to Ralos Rise"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8c2af3ab-57bd-49b7-be3a-4cc3e91f1fec",
+            "label": "Step",
+            "description": "Run North to the Mountain North of here"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-2af1317f-b5c3-479a-8af4-eda3040e05f9",
+            "label": "Step",
+            "description": "Catch Snowy Knights until 46 Hunter"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a82b8911-15d2-4637-946f-94ec8b3409a9",
+            "label": "Step",
+            "description": "Quetzal to the Hunter's Guild"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5fda1df0-fd4f-4749-86ca-5cc6f817e879",
+            "label": "Step",
+            "description": "Withdraw Gold, Costume Needle, Hammer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-af42d996-e8a6-43fe-9bfc-2d1a154a6eb0",
+            "label": "Step",
+            "description": "Buy Box Traps at the nearby shop"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5d313663-6d02-437a-846b-719492d15f6d",
+            "label": "Step",
+            "description": "Complete At First Light"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-8369bb08-bfa1-4584-9732-9b81ff1f122a",
+            "label": "Step",
+            "description": "Complete Hunter Rumors until 57"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ea6645fb-196d-4318-9343-7540b1f3407f",
+            "label": "Note",
+            "description": "From here it is a your pickn of longer grinds that aren't as focused as the previous guide. You can continue and it will give you guidance what to do, or you can start branching out and even going to your new regions."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-0bcbbfaa-1db4-4684-9cd7-18ead80b2e14",
+            "label": "Step",
+            "description": "Complete Adept Rumors until you get 72 Hunter"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-ca8a621e-ab1b-4b71-9a10-734d4dfbf380",
+            "label": "Note",
+            "description": "When you finish 10 Rumors get your whistle blueprint from the Soar Leader on top of the guild. Make the Whistle"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d235ec1a-1834-4a18-8001-4b52f92103b6",
+            "label": "Step",
+            "description": "Do Expert rumors until you get 25 Rumors done"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d0cf6720-13f3-4d32-9687-0d47ef12fc27",
+            "label": "Note",
+            "description": "You can get a block list for Aco to just be Red Chins, but there are very few on Varlamore and it isn't super viable. Antelope would be more realistic, even with Woodsman."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-29af242d-fa27-4e1a-9743-2e1fa71487e2",
+            "label": "Step",
+            "description": "You should get enough feed to make a Quetzal landing site"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-7baed2cf-0eb9-4850-8d58-840dfe9d51f6",
+            "label": "Step",
+            "description": "Buy the resources to do so and build one near the agility course"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5b046c05-b079-448a-b362-0d63595d77b5",
+            "label": "Note",
+            "description": "If you dont have enough feed do more rumors"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-59180ff1-a1f4-4fc6-ac98-5245a0f26781",
+            "label": "Step",
+            "description": "You should have an easy clue or two from Wealthy Citizens. Do them until you get a unique"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-57a8f19a-5b71-4398-8b90-3881b23b79db",
+            "label": "Step",
+            "description": "Complete your slayer task if you haven't."
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-789a0e1a-d086-48e3-bf6f-741a59813f6e",
+            "label": "Step",
+            "description": "Get new tasks until you kill at least 250 slayer monsters, and hit 48 slayer"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e28eaeae-39fc-420a-82da-56f8171dad54",
+            "label": "Step",
+            "description": "Craft and sell rubies for 20k or more XP in Aldarin"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-eb344c29-ebf2-47b7-a971-22f87e6f600c",
+            "label": "Step",
+            "description": "Purchase a rune mace from the shop in Outer Fortis"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-b052c637-4af5-4cb3-b2a6-0f6625c9460c",
+            "label": "Step",
+            "description": "Complete The Heart of Darkness"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-62f7d678-097a-404b-9942-47df18eea542",
+            "label": "Note",
+            "description": "Bring Rune Mace+Full Addy+Food"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-964afa32-4310-479d-8bd4-989c8901bf5d",
+            "label": "Step",
+            "description": "1 Amoxliatl Kill"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-942f060c-7a53-4650-9ced-1688f21ec9d1",
+            "label": "Step",
+            "description": "Kill 10 Frost Crabs"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-a19aa751-d57c-4ba1-bfa4-e4bb2b46ea95",
+            "label": "Step",
+            "description": "League Teleport to Civitas"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-df367e20-f30a-4891-a941-c223cdc673c3",
+            "label": "Step",
+            "description": "Quetzal to Tel Taklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-5711b008-44b7-43b6-9c8f-96d41b6abeb7",
+            "label": "Step",
+            "description": "Purchase 4 Willow Longbows"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-354ef3a4-bdde-4989-8d09-e2f1fe3406d0",
+            "label": "Step",
+            "description": "Quetzal to Auburnvale"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-335bd944-aa05-4e9b-8aa0-e08babebc16d",
+            "label": "Step",
+            "description": "Complete Shadows of Custodia"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-216ce833-5ce5-41f5-9641-0c97ca4f064d",
+            "label": "Step",
+            "description": "Withdraw food and combat weapons+equipment, then go to a mass world and kill Huey once"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-e7425eee-3ddc-4ad2-aa02-ec6d10491f6e",
+            "label": "Step",
+            "description": "Quetzal to Tel Taklan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1d7ad499-8108-4623-b5fd-7270530d1ca4",
+            "label": "Step",
+            "description": "Withdraw Fly Fishing Rod, Tinderbox, Axe, and Feathers"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-aa7b8204-be04-4ef3-938e-3ff813e9080d",
+            "label": "Step",
+            "description": "Fish and cook fish until 65 Fishing"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-fece5e3b-8088-4d37-8c0d-c0c8a3eec01f",
+            "label": "Step",
+            "description": "Withdraw Dramen Staff, Karambwan Vessel, Karabwanji"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-d9c06bce-58c7-47fb-a6cc-89783ee8bd6d",
+            "label": "Step",
+            "description": "Go to the Karambwan fishing spot via fiary ring DKP"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-1705b755-3a1d-49c8-96f5-6ae24ed1f658",
+            "label": "Step",
+            "description": "Catch 50 Karambwan"
+          }
+        },
+        {
+          "customItem": {
+            "id": "route-note-4366ce4e-0356-4046-ab31-6a609eb9ddca",
+            "label": "Step",
+            "description": "Cook your Karambwans"
+          }
+        }
+      ]
+    }
+  ]
+}

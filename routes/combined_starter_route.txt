@@ -1,0 +1,227 @@
+## Notes
+[note] [BUILD] Air/Smoke Mage - Evil Eye makes air spells +10% accuracy and cheaper. Devil's Element (Kandarin) makes everything air-weak. Endgame: Shadow Flame Quadrant + Devil's Element from Echo Thermy.
+[note] [RELICS] T1: Endless Harvest - disable auto-banking during early thieving/farming. Re-enable when bulk mining ore. T2: Hotfoot (unlock at 600 pts) - auto-smelts ore; bar tasks may auto-complete. T3: Evil Eye - unlock via general task accumulation (~2000 pts), NOT a hunter rush.
+[note] [HOTFOOT] When Hotfoot active and mining, ores auto-smelt at furnace. Iron/Steel/Mithril bar tasks may complete automatically. Keep track of bar counts. Save 5 steel bars for smithing tasks.
+[note] [GP STRATEGY] Aldarin gem shop FIRST VISIT: target ~50k gp. Buy sapphires (to 21 craft), then emeralds (to 34 craft), then rubies. Buy 3 of each cut gem to keep. RETURN VISIT (after 70 crafting): cut diamonds at 8x rate for ~400k+ gp. Funds rune stockpile.
+[note] [KANDARIN UNLOCK] First region costs 500 league points. You will hit this partway through Civitas illa Fortis. Unlock Kandarin for Devil's Element and smoke spells.
+[note] [LOW ALCH] Low alch everything worthless for magic XP throughout the run. Platebodies, bows, junk items. Critical for Air/Smoke mage to hit magic thresholds early.
+[note] DO ALL RANDOM and FORESTRY EVENTS FOR POINTS
+[note] When you hit 600 points, unlock T2 relic. Hotfoot for passive bar smelting while mining.
+[note] Use bank. Inventory: GP stack, wooden shield (equipped), bronze sword (equipped)
+[note] Run over to Cam Torum (west) and use all the shops
+[note] Bank and bring only pickaxes. Leave Cam Torum and run east to mining spot
+
+## Starting Area
+[exploration] Complete the Leagues Tutorial (Automatic)
+[exploration] Open the Leagues Menu (Automatic)
+[exploration] Turn off your run (and back on)
+[note] Claim Spade, Impling jar, and Strange device from Leagues Tutor. Equip Dramen Staff and arrows. Complete one lap of Yama Agility Course.
+[skilling] Pickpocket a Citizen until lvl 5 Thieving for gp
+[skilling] Achieve Your First Level Up
+[skilling] Achieve Your First Level 5
+[note] Run south-west and bank everything except dramen staff and wooden shield
+[skilling] Steal some bread. Drop bread, fill inv of cakes. Thieve until 10 (get more cakes if food needed)
+[exploration] Cry near a child
+[skilling] Go south and steal from farmers for 28 coin pouches. Open stack of 28 for task (307 gp)
+[skilling] Achieve Your First Level 10
+[note] General store: Sell cakes 1 at a time for max GP (need 260+ gp). Buy 1 knife, 1 chisel, 1 spade, 2 bird snares. Clothing shop: buy Pink Skirt, Brown Apron, Red Cape (equip apron).
+[quest] Run south and do The Ribbiting Tale of a Lily Pad Labour Dispute (very short quest, 10k wc xp)
+[skilling] Achieve Your First Level 20
+
+## Woodcutting (Auburnvale)
+[exploration] Cast Home Teleport
+[exploration] Travel to Auburnvale
+[note] Bank. Inventory: Tinderbox, all your gp. Equipped: Dramen staff
+[note] Staff shop: Buy both Air Staff AND Fire Staff. Equip Air Staff. Fire staff needed later for icefiend in Tlati Rainforest.
+[gear] Buy and equip an Air Staff
+[note] Axe shop: Buy Steel, Mithril, and Adamant axe.
+[note] General store: Buy knife and unlit torch.
+[skilling] Light a Torch
+[note] [LATER] When you have cowhide from Zanaris cow: tan it at Auburnvale tanner, buy needle+thread at gen store, craft Leather Chaps.
+[exploration] Admire some beautiful scenery
+[exploration] Step onto an Ent trail
+[note] EH players: toggle off auto-banking logs. Chop dead tree near river until 45 logs banked, then re-enable.
+[note] Claim Forestry kit from Forestry shop (SW of Nemus Retreat near water). Equip it to enable Forestry events.
+[skilling] Pick 6 flax and bank them
+[skilling] Spin 1 ball of wool AND 1 bowstring at spinning wheel
+[skilling] Bring 100gp and 1 log to the sawmill and turn Logs Into a Plank (can drop)
+[skilling] Chop Some Logs
+[skilling] Chop Some Logs With a Steel Axe
+[skilling] Burn Some Normal Logs
+[note] Keep chopping and burning regular logs until 15 FM (12 logs)
+[skilling] Fletch Some Arrow Shafts
+[note] Fletch arrow shafts until lvl 10 (~47 logs)
+[skilling] Achieve your first level 30 (WC)
+[note] Fletch longbows 10-15 Fletching (25 logs)
+[note] Sell longbows to general store and buy mith axe when you have the gp
+[note] Chop oak logs and fletch into shafts until level 20 Fletching. Low alch bows/junk for magic XP.
+[skilling] Fletch 1000 arrow shafts
+[skilling] At 20 Fletching, fletch 4 oak shortbows (u) (save these)
+[skilling] Burn Some Oak Logs
+[note] Bring knife, axe, 1 oak log, 4 oak shortbows to Ranulph for Vale Totems miniquest (2 min)
+[quest] Complete the Vale Totems miniquest (Runelite quest helper)
+[skilling] Fully decorate an Oak totem in the Auburn Valley
+[note] Fletch oak shortbows to 24 Fletching (sell to general store)
+[skilling] Fletch 25 Oak Stocks (sell to general store)
+[note] Make Oak longbows 25-35 Fletching and sell to store. Low alch any leftovers.
+[note] Buy addy axe when you can afford
+[note] Turn back on auto-banking of logs. Keep track of when you've chopped 150 willows or more.
+[note] Run north of Auburnvale to chop Willows, by the water
+[skilling] Fletch a Willow Shortbow (u)
+[note] Fletch willow shortbows 35-40 (sell to general store, ~90 shortbows). Low alch excess.
+[skilling] Chop 100 Willow Logs
+[skilling] Fletch 50 Willow longbow (u) (sell to general store)
+[skilling] Obtain a Bird Nest
+[skilling] Reach Total Level 100
+[skilling] Achieve Your First Level 40 (WC)
+
+## Civitas illa Fortis
+[exploration] Home tele back to Civitas
+[combat] Attack a dummy until 8 Attack
+[note] Buy a bronze platebody, platelegs, steel platebody, mithril spear, adamant scimitar
+[exploration] Go east to Fortis Cothon
+[gear] Buy a Tyras Helm
+[note] Buy 15 pineapples from charter ship trader. Bank them. Used later for compost bin task.
+[combat] Kill a seagull (train Defence until level 5, keep bones)
+[exploration] Talk to the Port master north-east in the Fortis Cothon
+[note] Run south and buy shears and a chisel from the crafting shop
+[note] Bank. Inventory: Coin stack, a few cakes, bones, small fishing net, tyras helm, steel platebody
+[exploration] Talk to a Gladiator inside Colosseum
+[note] Leave Colo and run south to mace shop. Buy a steel mace.
+[exploration] Sit emote near a stolen cabbage (dogs)
+[combat] Defeat a Chicken (bury bones, keep raw chicken)
+[note] Run north inside the city to the park to kill some rabbits (by tree icon)
+[combat] Defeat 5 Rabbits (train Defence until lvl 5, pickup raw, bury bones)
+[combat] Defeat 5 creatures with a mace
+[skilling] Fish a House Key at the pond south of Civitas
+[skilling] Also fish for Casket and Old Boot at the same pond while here
+[combat] Bury 6 bones
+[gear] At 5 Defence, equip Tyras helm and steel platebody for 2 tasks
+[skilling] Cook the 5 rabbits (Burn Some Food is a task)
+[skilling] Eat a Rabbit
+[exploration] Drink some moon-lite. Buy a cup of tea (keep) and a stew (keep)
+[exploration] Purchase a Player Owned House at the estate agent
+[exploration] Run south to just east of the altar. Feed a dog some bones
+[exploration] Pet Xolo (should be around the bird bath)
+[exploration] Drink from a bird bath (you can get poisoned - eat cakes if so)
+[exploration] Salute next to a statue of Quoatlos (beside altar)
+[combat] Activate a prayer near the altar
+[note] Buy a bucket from general store north-west bazaar
+[skilling] Fill bucket from the water pump inside store. Empty the bucket.
+[note] Buy a white apron and red cape from clothing shop (equip both)
+[exploration] Give Oli some Stew (just west of clothing shop)
+[skilling] Cook something with an apron (raw chicken)
+[skilling] Successfully Cook 5 Pieces of Food
+[note] Run south outside the walls to the wheat field. Pick up 6 wheat and drop 5 of them.
+[combat] Defeat a Rat near the wheat field house
+[skilling] Make some Flour in the windmill (there's a pot on the top floor)
+[skilling] Pick some Sweetcorn from the field to the west (drop after)
+[skilling] Pick an onion and eat it (field west of sweetcorn)
+[skilling] Pick 6 cabbages and 6 potatoes (drop all)
+[combat] Defeat a Buffalo (cakes for food, or safespot with range)
+[note] Buy a rake from Harminia (farming shop)
+[skilling] Rake a Flower Patch
+[skilling] Plant potatoes in the allotment patch. Buy 2 compost from Harminia. Protect your potato patch.
+[combat] Safespot the dire wolf near the plants (west of allotments) with ranged/magic
+[skilling] Run north to the Dairy Cow icon and Milk a Buffalo
+[skilling] Shear an Alpaca (keep wool)
+[skilling] House east of allotments: churn butter, bake a potato, add butter
+[skilling] Put 15 pineapples (banked earlier) in the compost bin near farming patch, close the lid
+[combat] Run northwest to dungeon icon (western Civitas wall). Go downstairs - Kill a Guard. Go upstairs, run to western wall, north to 2nd dungeon, down ladder, northwest, up ladder - Kill a Thief.
+[combat] Kill a Scorpion near the Civitas walls with mithril spear
+[skilling] Stealing Valuables minigame (Civitas): Thieve from a citizen 10 times without failing
+[skilling] Pickpocket Guards near Civitas until 28 coin pouches. Open all 28 at once. (Getting 800+ gp from pouches is a separate task - may need 40 Thieving)
+[skilling] Pickpocket Master Farmer south of Varlamore until 3 potato seeds (need 38 Thieving)
+[note] Mine 14 copper and 14 tin (drop all but 1 each). Trader Crewmember: buy 10 buckets of sand, 10 soda ash, glassblowing pipe, shears, 1 seaweed. Crafting shop: buy amulet mould and ring mould. Make molten glass at furnace.
+
+## Cam Torum
+[exploration] Get a haircut (Samurai, Maroon color)
+[exploration] Trim your beard (clean shaven)
+[skilling] Buy and eat a slice of Fish Pie
+[note] Mining shop: buy Steel, Mith, Addy, Rune pickaxe.
+[gear] Buy an iron dagger and equip it
+[note] Rune shop: buy 5 of each elemental rune pack, 5 mind packs, 5 cosmics, 75 natures, 1 chaos pack, 1 death rune. Low alch anything for mage XP.
+[note] After big gem grind: return to buy 50 law runes, 500 natures, 100 death runes, more elemental runes.
+[note] [LOW ALCH] Low alch steel platebodies, bows, any junk in your inv here and throughout for magic XP.
+
+## Mining
+[skilling] Mine 5 Tin Ore
+[skilling] Smelt a Bronze Bar (Hotfoot may auto-complete)
+[skilling] Smelt an Iron Bar (Hotfoot may auto-complete)
+[skilling] Mine some Ore with a Steel Pickaxe
+[skilling] Mine 50 Iron Ore
+[skilling] Smelt a Steel Bar (Hotfoot may auto-complete)
+[note] If bar auto-smelt doesn't complete tasks, remove Hotfoot boots temporarily and manually use furnace.
+[note] Home tele to Civitas. Bank. Inventory: Cup of tea, best pickaxes, dramen staff. Run southeast to Stonecutter Outpost.
+[skilling] Mine some Clay
+[skilling] Mine some Coal from Stonecutter Outpost
+[skilling] Mine 20 Mithril Ore in the Stonecutter Outpost
+[skilling] Mine 50 Mithril Ore (mine extra iron to 55 Mining first for mithril access)
+[skilling] Mine 20 Silver (10 for task, extra 10 for silver tiaras later)
+[skilling] Mine 3 gold ore
+[combat] Run southeast of Stonecutter Outpost and kill a Hill Giant
+
+## Zanaris (Before Aldarin)
+[note] Run southwest to fairy ring (near Civitas). Fairy ring to Zanaris. This happens BEFORE Aldarin gem shop - need cowhide for leather chaps.
+[combat] Kill a cow in Zanaris. Pick up cowhide. Bury bones.
+[exploration] Claim Slayer task from Chaeldar. Buy Enchanted gem (1 coin) and Anti-dragon shield.
+[skilling] Shear a sheep in Zanaris. Pick some wheat. Make flour at Zanaris windmill.
+[note] Fairy ring AIS back to Auburnvale. Tan cowhide at Auburnvale tanner. Buy needle+thread at gen store. Craft Leather Chaps. Then fairy ring or quetzal on to Aldarin.
+
+## Aldarin + Gem Shop
+[exploration] Fairy ring to Aldarin CKQ
+[exploration] Talk to Vineyard foreman. Get barrel, collect 4 glistening grapes and give back.
+[note] [GEM SHOP - FIRST VISIT] Target ~50k gp. Make empty oil lamps to reach 20 Crafting, then drop them. Buy sapphires (cut + sell, to 21 craft), emeralds (to 34 craft), rubies. Buy 3 of each cut gem to keep. RETURN at 70 Crafting for big money run (~400k gp via diamonds).
+[exploration] Enter your Player Owned House
+[exploration] Build a Room in your Player Owned House
+[note] *** CHECK LEAGUE POINTS *** Should have 500+ by now. UNLOCK KANDARIN as your first region. Access to Devil's Element + smoke spells.
+[note] Buy 5 raw rabbits from Trader Stan. Kill a seagull nearby. Cook rabbits and eat one.
+[exploration] Travel to Sunset Coast using boat (Antonia)
+
+## Sunset Coast
+[skilling] Fill a bucket with sand at Sunset Coast
+[gear] Helmet shop: buy bronze full helm and addy full helm. Equip full bronze.
+[gear] Fishing shop: buy 50 raw tuna + 100 raw swordfish for later cooking tasks. Bank them. Also buy 1000 feathers and big net if not already obtained.
+[combat] Run east of Sunset Coast to find Jaguars. Defeat a Jaguar without taking damage (safespot or protect prayer)
+[exploration] Charter a Ship From Sunset Coast to Civitas
+
+## Clay
+[skilling] Turn clay into soft clay, use wheel to make into pot, use pottery oven
+
+## Tal Teklan
+[exploration] Take Quetzal to Tal Teklan
+[note] Rune shop (north): buy 5 of each elemental rune pack, 5 mind packs, 5 cosmics, 75 natures, 1 chaos pack, 1 death rune. (Top up if already bought at Cam Torum.)
+[skilling] Buy purple dye. Dye cape purple.
+[exploration] Go onto the western docks and Dance near a bard
+[gear] Ranged shop: buy oak, willow, maple shortbow + 10 iron arrows. Shoot 6+ arrows, bank bows.
+[combat] Defeat 3 chickens in 6 seconds // get all to low HP first, run away, re-engage all 3
+[skilling] Smith 150 Iron Arrowtips
+[skilling] Smith 10 Steel bolts (unf)
+[skilling] Smelt 20 silver bars at furnace. Smith 20 silver tiaras at anvil.
+[combat] Kill Oryx (northwest of Hunter Guild icon) // melee recommended, can mage until last hit
+[note] Grab gp, axe, food, 150 arrow shafts, 150 iron arrow tips from bank
+
+## Tlati Rainforest
+[exploration] Witness the Gemstone Crab burrow away
+[combat] Defeat a Frog (by entrance of Tonali Cavern)
+[skilling] Chop a tree in the Tlati Rainforest
+[exploration] Pet the Caique (bird on a rock, just south of Statue of Ates, north Kastori)
+[combat] Run east to Mons Gratia. Kill Icefiend with fire spells (equip fire staff)
+[gear] Fishing shop: buy small net, fishing rod, fly fishing rod, harpoon, lobster pot, 50 bait. Fill inv with raw sardines.
+[skilling] Fletch 150 Iron Arrows
+[exploration] Travel in Achilka's boat to Tal Teklan
+
+## Early Hunter (Points Only, No Rush)
+[note] Early hunter for points only - NOT a full rush. No Woodsman relic so catch 16 Crimson Swifts (not 8). Can do during/after Tlati area visit.
+[skilling] Run north across bridge then east: Catch 16 Crimson Swifts with bird snare. BURY ALL BONES.
+[skilling] Run west across bridge, then SW to Tropical Wagtails (near Kastori). Catch 15 Tropical Wagtails.
+[note] That's it for early hunter. Do NOT pursue further unless you want Hunter Guild rumours later. Puro Puro (50 implings) requires 17+ hunter - skip for now.
+
+## Quetzacalli Gorge
+[exploration] Quetzal to Quetzacalli Gorge
+[skilling] Grab wool from bank and spin it into ball of wool
+
+## Late Varlamore Cleanup
+[exploration] Run west to Death's office in Varlamore. Sacrifice Slayer Staff to Death's coffer. Buy buckets at gen store, fill supercompost at farming patch to the west.
+[note] [ALDARIN RETURN] Once you reach 70 Crafting (from mining grind), return to Aldarin gem shop. Cut diamonds at 8x rate for ~400k+ gp. Use to fully stock runes for Air/Smoke Mage endgame.
+[note] Unlock Karamja when ready (after Kandarin). Karamja content: Brimhaven agility arena, Tzhaar safespotting, Musa Point bananas, Shilo Village, Brimhaven dungeon (black demon safespot), Tai Bwo Wannai cleanup, karambwanji.

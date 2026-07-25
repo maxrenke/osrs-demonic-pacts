@@ -2568,7 +2568,7 @@
       <thead><tr><th>Tier</th><th>Points Needed</th><th>Key Unlock</th><th>Priority?</th></tr></thead>
       <tbody>
         <tr><td>T2</td><td>750</td><td>8x XP + Hotfoot/Woodsman/Friendly Forager</td><td style="color:var(--green);">ASAP &mdash; Day 1</td></tr>
-        <tr><td>T3</td><td>1,500</td><td>Evil Eye teleports + 1.5x combat XP</td><td style="color:var(--green);">ASAP &mdash; Day 1</td></tr>
+        <tr><td>T3</td><td>1,500</td><td><strong style="color:var(--gold);">Map of Alacrity</strong> &mdash; teleport to agility shortcuts + 1.5x combat XP <span style="color:var(--text-dim);font-size:0.75rem;">(clue step shortcuts &gt; boss teleports for clue-focused play)</span></td><td style="color:var(--green);">ASAP &mdash; Day 1</td></tr>
         <tr><td>T4</td><td>2,500</td><td>5x drops + <strong>8x minigame points</strong> + Conniving Clues</td><td style="color:var(--cyan);">High &mdash; unlocks clue relic + minigame multiplier</td></tr>
         <tr><td>T5</td><td>5,000</td><td>12x XP + Nature's Accord or Larcenist</td><td style="color:var(--cyan);">High &mdash; 12x means skill grinds are viable</td></tr>
         <tr><td>T6</td><td>8,000</td><td>Culling Spree</td><td style="color:var(--text-dim);">Medium &mdash; slayer efficiency</td></tr>
@@ -2579,6 +2579,318 @@
   </div>
 
   <!-- Route Timeline -->
+  <!-- Route selector tabs -->
+  <div style="display:flex;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
+    <button class="btn" id="route-tab-eh" onclick="showRouteTab('eh')" style="background:var(--accent);color:#fff;font-size:0.8rem;padding:0.35rem 0.9rem;">Endless Harvest + Hotfoot (My Build)</button>
+    <button class="btn" id="route-tab-ab" onclick="showRouteTab('ab')" style="font-size:0.8rem;padding:0.35rem 0.9rem;">Abundance Tier-Rush</button>
+  </div>
+
+  <!-- Endless Harvest route -->
+  <div id="route-eh">
+  <h3 class="section-subheader">Endless Harvest + Hotfoot Route <span style="color:var(--gold);font-size:0.8rem;">(My Build)</span></h3>
+  <p class="section-desc">T1 Endless Harvest + T2 Hotfoot. Goal: bank enough GP/resources in the first hours to AFK woodcut indefinitely, then push tasks to T4 (Butler's Bell) and T5 (Larcenist). Melee blind bag for Varlamore bossing, CG rush for BOFA, respec to air mage endgame.</p>
+
+  <div class="tc-timeline">
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 1 &mdash; Spawn to T2 (0 &rarr; 750 pts)</div>
+      <h4>Varlamore Task Sweep + Woodcutting Arc</h4>
+      <ul>
+        <li>Bank your starting items in Civitas illa Fortis. Pickpocket citizens for early GP + Thieving XP.</li>
+        <li>Complete <strong>Twilight's Promise</strong> (auto-complete on spawn) to unlock the Quetzal transport network.</li>
+        <li>Do the short Varlamore quest for <strong>10k Woodcutting XP</strong> (2-3 min, kill a 1-HP frog) &mdash; critical for early WC levels.</li>
+        <li>Head to Auburnale: buy a Steel Axe + knife + torch. Light torch, step on ant trail, get forestry backpack from Nezu's Retreat shop.</li>
+        <li>Chop logs, fletch, burn &mdash; target 15 Fletching. Turn <em>off</em> auto-bank while getting exact log counts (100 willows for task, 50 to fletch).</li>
+        <li>Do all forestry events (RuneLite plugin shows what to click &mdash; you don't need to be good at it, points are awarded at end).</li>
+        <li>Sweep easy Civitas tasks: sit by dog, drink from bird bath, pick sweetcorn/cabbage/onions, shear alpaca, milk buffalo, rabbit spawns in park, three altar tasks.</li>
+        <li>Run to Cam Torum: buy shop items, do mining phase (copper/tin/iron at Stone Cutters Outpost), pottery (clay + potter's wheel), fishing tasks at Stone Cutters Outpost (shrimp, herring, anchovy, mackerel, cod, shark/lobster at Sunset Coast).</li>
+        <li>Target: <strong>~2,000 points from Varlamore tasks alone</strong> (the AFK guide hits 1,950 before forestry/random events). You'll be well past T2 (750 pts) and T3 (1,500 pts) simultaneously.</li>
+        <li>At any point you can AFK willow/teak woodcutting. Endless Harvest auto-banks everything. Return when you want to continue.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;">Pick T2 Hotfoot: auto-smelts ores you mine while wearing the boots. Check if Hotfoot auto-completes smelt tasks (bronze/iron/steel bar tasks) &mdash; if not, remove boots and use a furnace once.</p>
+      <p style="margin-top:0.4rem;color:var(--cyan);font-size:0.8rem;"><strong>Pick T3 Map of Alacrity</strong> (not Evil Eye): teleports to agility shortcut entrances. The payoff is clue scrolls &mdash; many clue steps require crossing an agility shortcut; Map skips the walk entirely. Evil Eye boss teleports only help if you're APM-bossing, which isn't the plan for a clue-focused build.</p>
+      <span class="tc-tag tc-tag-skilling">AFK WC</span><span class="tc-tag tc-tag-skilling">Task Sweep</span><span class="tc-tag tc-tag-relic">Target: T3 (1,500 pts)</span>
+    </div>
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 2 &mdash; Early Combat (Melee Blind Bag)</div>
+      <h4>Amoxatl + Moons with Blind Bag Setup</h4>
+      <ul>
+        <li><strong>Do NOT use water magic on Amoxatl</strong> early &mdash; expect a 10+ minute kill. Use melee with blind bag setup instead.</li>
+        <li>Pick up 5 cheap heavy weapons for blind bag unique bonus: Adamant 2H, Rune 2H, Dragon Halberd, etc. Any combination of 5 distinct object IDs counts.</li>
+        <li>Blind bag + 5 uniques = +10% max hit on every swing. Chain-trigger node makes it significantly stronger.</li>
+        <li>Amoxatl (37 Prayer req) &mdash; use protection prayers. Kill count tasks + equip tasks + first boss kill all at once.</li>
+        <li>Moons of Peril: Moon's armour (all 3 styles) is effectively mid-game gear for Varlamore. Multiple CAs per kill.</li>
+        <li>Train to 37 Prayer via blessed bone shards at Ralos' Rise. Buy jugs of wine (1 GP from bartender) for food.</li>
+        <li>Get 38 Herblore for Moonlight Potions (Moons access). Herb patches are 1-min ticks in leagues.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;">At this stage: Endless Harvest is auto-banking all resources. Hotfoot is smelting bars. Butler's Bell unlocks at T4 &mdash; it will assign offline gathering tasks.</p>
+      <span class="tc-tag tc-tag-combat">Blind Bag Melee</span><span class="tc-tag tc-tag-boss">Amoxatl / Moons</span>
+    </div>
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 3 &mdash; T4 + T5 (2,500 &rarr; 5,000 pts)</div>
+      <h4>Butler's Bell + Larcenist Activation</h4>
+      <ul>
+        <li><strong>Pick Butler's Bell (T4)</strong> &mdash; NOT Conniving Clues (that's the Abundance pick). Butler's Bell assigns offline gathering tasks every 20 min.</li>
+        <li>Assign Butler's Bell to <strong>Crafting (flax &rarr; bowstrings)</strong> for ~240,000 Crafting XP/hr passively at 16x. Alternatively: Construction planks or herb harvesting (10 herbs/min).</li>
+        <li>Continue sweeping region tasks. No clue burst strategy needed &mdash; just complete clues naturally as you get them.</li>
+        <li>Reach T5 (5,000 pts): <strong>Pick Larcenist</strong>. Now pickpocket Tirannwn elves (after unlocking Tirannwn region).</li>
+        <li>Each <strong>enhanced crystal teleport seed proc</strong> from elf pickpocketing = 1,500 shards &rarr; ~900,000 Crafting + Smithing XP at 16x multiplier. Stack enhanced seeds for burst XP.</li>
+        <li>Without Abundance, money comes from: Hotfoot auto-smelted bars (alch), Larcenist pickpocketing loot (10x), boss drops, shop manipulation (buy low / alch high).</li>
+        <li>AFK fishing/woodcutting fills downtime. Endless Harvest makes both fully AFK with zero clicks.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;">T4 Butler's Bell + T5 Larcenist handle Crafting, Smithing, and Thieving passively. These three skills are essentially "solved" by your relic path.</p>
+      <span class="tc-tag tc-tag-relic">T4: Butler's Bell</span><span class="tc-tag tc-tag-relic">T5: Larcenist</span><span class="tc-tag tc-tag-skilling">Elf Thieving</span>
+    </div>
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 4 &mdash; T6 + CG Rush (5,000 &rarr; 8,000 pts)</div>
+      <h4>Culling Spree + Crystal Gauntlet</h4>
+      <ul>
+        <li><strong>Pick Culling Spree (T6)</strong>: 3-task choice (selectable kill count 5-200), 50% chance to chain-spawn superiors, 1-3 elite clues per superior kill.</li>
+        <li>Culling Spree makes slayer highly efficient for points: each superior + clue = a stack of tasks all at once.</li>
+        <li>Unlock <strong>Tirannwn region</strong> for Crystal Gauntlet (CG). CG requires 70 Agility, 70 Cooking, 70 Crafting, 50 Herblore, 70 Mining, 70 Smithing, 70 Woodcutting.</li>
+        <li>With Butler's Bell (Crafting) + Larcenist (Smithing XP from seeds) + Endless Harvest (WC/Mining) + Hotfoot (smelting), most CG requirements are handled passively or near-passively.</li>
+        <li><strong>CG loot:</strong> Crystal Bow (BiS ranged early), enhanced crystal weapon (Blade of Saeldor or Bow of Faerdhinen). BOFA is the target for Phase 5.</li>
+        <li>Echo Hunllef (Tirannwn Echo Boss) drops <strong>Crystal Blessing</strong>: applies crystal armour magic bonus to powered staves. +2% magic damage and +20 magic attack per crystal piece. This is the cornerstone of your endgame mage build.</li>
+        <li>Target ~70 Ranged/Mage before CG for viable kill speed. Moon's ranged gear bridges the gap early.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;">Use your <strong>1st pact reset</strong> here (after 1st unique Echo Boss kill). Respec from early melee blind bag into CG-focused ranged nodes: bow speed, regen stacks, echo pact.</p>
+      <span class="tc-tag tc-tag-boss">Crystal Gauntlet</span><span class="tc-tag tc-tag-relic">T6: Culling Spree</span><span class="tc-tag tc-tag-gear">BOFA Target</span>
+    </div>
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 5 &mdash; T7 + Pact Endgame (8,000 &rarr; 16,000 pts)</div>
+      <h4>BOFA + Echo Smoke Devil + Soul Harvest</h4>
+      <ul>
+        <li><strong>Pick Soul Harvest (T7 Reloaded)</strong>: soul shards from every kill passively convert to Prayer XP or pure essence for Runecrafting XP. Both Prayer (50m) and Runecrafting (50m) solved passively.</li>
+        <li>Run <strong>Echo Smoke Devil</strong> (93 Slayer, Kandarin region): drops <strong>Shadow Flame Quadrant (SFQ)</strong> + <strong>Devil's Element</strong> offhand. SFQ auto-picks weakest element, fires secondary projectile on standard spells. Devil's Element applies +30% elemental weakness to any target.</li>
+        <li>Use <strong>2nd pact reset</strong> after 2nd unique Echo Boss. Respec from ranged/CG into air mage tree: air rune regen, +7% damage per active prayer, 1% max-hit chance per prayer bonus point, powered staff speed (-3 ticks on trident = 1-tick), bow speed (BOFA 3-tick).</li>
+        <li>Echo Hunllef: kill for Crystal Blessing. Full crystal armour (helm/body/legs) + Crystal Blessing = +6% magic damage and +60 magic attack bonus stacked onto your powered staff.</li>
+        <li>Air rune regen at 100% = prayers never drain while casting air spells. Crystal armour prayer bonus feeds the +7%/prayer node indefinitely.</li>
+        <li>At T7 (16x XP): grind any remaining skills now. 99 in most skills takes a few focused hours. Butler's Bell at 16x = 240k Craft XP/hr from flax.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;"><strong>93 Slayer is the major gate</strong> for Echo Smoke Devil. Get there via Culling Spree slayer tasks + superior chain spawns. Kandarin Slayer masters for assignment.</p>
+      <span class="tc-tag tc-tag-relic">T7: Soul Harvest</span><span class="tc-tag tc-tag-boss">Echo Smoke Devil</span><span class="tc-tag tc-tag-gear">SFQ + Crystal Blessing</span>
+    </div>
+
+    <div class="tc-step">
+      <div class="tc-phase">Phase 6 &mdash; T8 + Build Complete</div>
+      <h4>Minion + Air Mage Endgame</h4>
+      <ul>
+        <li><strong>Pick Minion (T8)</strong>: absorb up to 5 Zamorak items (+2 max hit each = +10 max hit total), auto-loots, AoE in multi-combat. Zamorak items include: Zamorak robes, ancient staff, Zamorak hasta, Zamorak platelegs/platebody, Zamorak cape, Zamorak d'hide etc.</li>
+        <li>Use <strong>3rd pact reset</strong> (after 3rd unique Echo Boss) to finalize your air mage tree with full Minion absorption if needed.</li>
+        <li>Endgame rotation: SFQ + Devil's Element + Crystal Armour + Crystal Blessing + Occult Necklace. Air spells (Air Wave / Air Surge) with +7% per prayer node stacked from crystal prayer bonus.</li>
+        <li>Water heal backup: Ice Barrage counts as water spell = AoE lifesteal at 60% of damage dealt. Use for multi-combat / tanky content.</li>
+        <li>Target bosses: Nex, GWD, Raids (CoX/ToB/ToA), The Nightmare, Duke Sucellus, Vardorvis. Air + elemental weakness = strong on nearly every boss.</li>
+        <li>Kandarin region: Pact tasks are easy but Slayer-gated for Echo Smoke Devil. Occult Necklace from Smoke Devils (pre-echo). Dagannoth Kings for ring farming.</li>
+        <li>Fremennik region: DKS, Vorkath, QBD, Nex. All benefit from air mage + elemental weakness.</li>
+        <li>Tirannwn region: Zulrah (trident 1-tick from pact = monster DPS), CG, Zalcano (mining tasks), Prifddinas skills.</li>
+      </ul>
+      <p style="margin-top:0.5rem;color:var(--gold);font-size:0.8rem;">Relic path complete: T1 Endless Harvest &rarr; T2 Hotfoot &rarr; T3 Map of Alacrity &rarr; T4 Butler's Bell &rarr; T5 Larcenist &rarr; T6 Culling Spree &rarr; T7 Soul Harvest &rarr; T8 Minion.</p>
+      <span class="tc-tag tc-tag-relic">T8: Minion</span><span class="tc-tag tc-tag-boss">Endgame PvM</span><span class="tc-tag tc-tag-gear">Build Complete</span>
+    </div>
+
+  </div>
+
+  <!-- Boaty build notes -->
+  <div class="card" style="margin-top:1rem;border-left:3px solid var(--gold);">
+    <h3 style="color:var(--gold);margin-bottom:0.7rem;">Build Notes &mdash; Boaty's Rank 1 Plan (same build)</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0.8rem;font-size:0.81rem;">
+
+      <div>
+        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-dim);margin-bottom:0.4rem;">750 Collection Log Warning</div>
+        <div style="display:flex;flex-direction:column;gap:0.2rem;">
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">750 clog is one of the hardest tasks. Must be actively planned &mdash; don't assume it happens passively.</div>
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Clue scrolls are a massive chunk: ~131 easy, 115 medium, 134 hard, 59 elite, 49 master slots in the clog.</div>
+          <div style="padding:0.2rem 0;">Larcenist + Kandarin solves clue volume: gnomes (medium), paladins (hard+elite), wealthy citizens in Varlamore (easy). 10x pickpocket clues replaces need for Conniving Clues.</div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-dim);margin-bottom:0.4rem;">AFK Skill Solves</div>
+        <div style="display:flex;flex-direction:column;gap:0.2rem;">
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);">Cooking:</span> AFK karambwans with Endless Harvest for bulk 50m cooking. Each karambwan = 3-4x cooking XP. Switch to 3-tick barb fishing after to finish cooking + bonus agility.</div>
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);">Mining:</span> AFK gem rocks at Shilo Village (Karamja). Requires an Amulet of Glory to teleport there each session &mdash; Boaty plans to get one from a hard clue reward around T4. Iron ore until then. Endless Harvest makes 50m mining fully AFK &mdash; only loss vs tick-manip is the double-roll chance.</div>
+          <div style="padding:0.2rem 0;"><span style="color:var(--cyan);">Herblore:</span> Butler's Bell is the solve. Passive herb law from herb runs &rarr; push to 50m by day 15ish with zero-time investment.</div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-dim);margin-bottom:0.4rem;">Other Key Notes</div>
+        <div style="display:flex;flex-direction:column;gap:0.2rem;">
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--gold);">Crystal Crown (250m coins):</span> Soul Harvest &rarr; craft law runes at the Kandarin Law Altar &rarr; sell to shop (~380gp each). Simultaneously gets 50m/200m Runecrafting XP and generates the coin stack needed to buy the crown.</div>
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--gold);">Eternal Sustenance skip:</span> Explicitly not worth it. Builds are so tanky with pact bonuses (overheal, 0-damage heal, +20 def) that sustain is essentially solved. Culling Spree is mandatory.</div>
+          <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--gold);">Fletching:</span> Broad bolts, not arrows. Without ToB macro-fletching in raids, arrows are higher maintenance. Bolts cost more but easier to sustain.</div>
+          <div style="padding:0.2rem 0;"><span style="color:var(--gold);">Farming:</span> Not fully solved. Snape grass runs + tree runs + Tirannwn farm as backup. Birds nests from WC give extra tree seeds. Don't panic &mdash; just plan it in advance.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- AFK Guide -->
+  <h3 class="section-subheader" style="margin-top:1.5rem;">Endless Harvest &mdash; Extended AFK Guide</h3>
+  <p class="section-desc" style="margin-bottom:0.8rem;">How it works: Endless Harvest means resources <strong>never deplete</strong>. Click once, your character gathers indefinitely. The client keeps sending action packets so the server does not log you out &mdash; true extended AFK is possible on WC and Mining. Fishing spots still move every few minutes and require a re-click.</p>
+
+  <div class="card" style="margin-bottom:1rem;background:rgba(192,57,43,0.08);border-color:var(--accent-dim);">
+    <div style="font-size:0.82rem;color:var(--text-dim);">Priority order for your AFK sessions: <strong style="color:var(--text);">Woodcutting first</strong> (birds nests &rarr; tree seeds &rarr; farming solve), then <strong style="color:var(--text);">Mining</strong> (gem rocks for Crafting XP + 50m Mining), then <strong style="color:var(--text);">Fishing</strong> (semi-AFK, spots move). Do all three before T7 so you're not grinding them at lower multipliers.</div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:0.8rem;margin-bottom:1.5rem;">
+
+    <!-- Woodcutting -->
+    <div class="card" style="border-left:4px solid var(--green);">
+      <div style="display:flex;align-items:baseline;gap:0.8rem;margin-bottom:0.5rem;flex-wrap:wrap;">
+        <h3 style="color:var(--green);margin:0;">Woodcutting &mdash; True 6-Hour AFK</h3>
+        <span style="font-size:0.72rem;color:var(--text-dim);">click once, never re-click</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:0.8rem;">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border);">
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Spot</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Region</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Req</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Crystal Trees &mdash; Prifddinas</td>
+            <td style="padding:0.3rem 0.5rem;">Tirannwn</td>
+            <td style="padding:0.3rem 0.5rem;">74 WC</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Best WC XP in game. Multiple trees in one area. Bank right there. Click any crystal tree and leave.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Magic Trees &mdash; Seers Village</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin</td>
+            <td style="padding:0.3rem 0.5rem;">75 WC</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Available before Tirannwn unlock. 4 magic trees in a cluster north of Seers bank. Click one tree, never move.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Magic Trees &mdash; Lletya</td>
+            <td style="padding:0.3rem 0.5rem;">Tirannwn</td>
+            <td style="padding:0.3rem 0.5rem;">75 WC</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Quiet, no competition. Elf village bank nearby. Good alt to Prif before 74 WC.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;">Yew Trees &mdash; Catherby</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin</td>
+            <td style="padding:0.3rem 0.5rem;">60 WC</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Lower XP than magic but accessible earlier. Bank at Catherby.</td>
+          </tr>
+          <tr>
+            <td style="padding:0.3rem 0.5rem;">Teak Trees &mdash; Prifddinas</td>
+            <td style="padding:0.3rem 0.5rem;">Tirannwn</td>
+            <td style="padding:0.3rem 0.5rem;">35 WC</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Best low-level AFK XP. Teaks in Prif hardwood grove. Construction supply passive stacking.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="margin-top:0.6rem;font-size:0.78rem;color:var(--cyan);padding:0.3rem 0.5rem;background:rgba(26,188,156,0.08);border-radius:4px;"><strong>Birds nests:</strong> Endless Harvest WC generates birds nests passively. Each nest has a chance of containing tree seeds (ranarr, magic, yew, etc.) &mdash; this partially solves Farming without herb runs. Let sessions accumulate.</div>
+    </div>
+
+    <!-- Mining -->
+    <div class="card" style="border-left:4px solid var(--text-dim);">
+      <div style="display:flex;align-items:baseline;gap:0.8rem;margin-bottom:0.5rem;flex-wrap:wrap;">
+        <h3 style="color:var(--text);margin:0;">Mining &mdash; True 6-Hour AFK</h3>
+        <span style="font-size:0.72rem;color:var(--text-dim);">click once, never re-click</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:0.8rem;">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border);">
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Spot</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Region</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Req</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Gem Rocks &mdash; Shilo Village</td>
+            <td style="padding:0.3rem 0.5rem;">Free (Karamja)</td>
+            <td style="padding:0.3rem 0.5rem;">40 Mining + Glory</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Best overall AFK mine. Glory (4) teleports to Karamja &mdash; get one from hard clues around T4. Each gem mined = Mining XP + Crafting XP when cut. Get Shilo Village quest auto-completed. Mines opals, jade, topaz, sapphire, emerald, ruby, diamond, dragonstone.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Runite Rocks &mdash; Heroes' Guild</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin</td>
+            <td style="padding:0.3rem 0.5rem;">85 Mining</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">2 runite rocks in the guild mine. With EH they never deplete. KTZ guide cites ~4.7m XP/hr at 16x. Requires Heroes' Quest (auto-complete). Best late-game mining XP.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;">Amethyst &mdash; Mining Guild</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin (if accessible)</td>
+            <td style="padding:0.3rem 0.5rem;">92 Mining</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">High XP + amethyst arrows/bolt tips for Fletching. Check if Mining Guild is in Kandarin or Asgarnia.</td>
+          </tr>
+          <tr>
+            <td style="padding:0.3rem 0.5rem;">Iron Rocks &mdash; Various</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin / Free</td>
+            <td style="padding:0.3rem 0.5rem;">1 Mining</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Pre-glory fallback. Multiple iron rocks in Kandarin. Lower XP but immediately available. Use until you get the Glory for gem rocks.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Fishing -->
+    <div class="card" style="border-left:4px solid var(--blue);">
+      <div style="display:flex;align-items:baseline;gap:0.8rem;margin-bottom:0.5rem;flex-wrap:wrap;">
+        <h3 style="color:var(--blue);margin:0;">Fishing &mdash; Semi-AFK (spots move)</h3>
+        <span style="font-size:0.72rem;color:var(--accent-glow);">re-click required every ~4-5 min when spot moves</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:0.8rem;">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border);">
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Spot</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Region</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Req</th>
+            <th style="text-align:left;padding:0.3rem 0.5rem;color:var(--text-dim);font-weight:600;">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Karambwans &mdash; Tai Bwo Wannai</td>
+            <td style="padding:0.3rem 0.5rem;">Free (Karamja)</td>
+            <td style="padding:0.3rem 0.5rem;">65 Fishing + quest</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">The karambwan spot does not move &mdash; closest to true AFK fishing. EH auto-cooks them (Hotfoot? or just banks raw). 3-4x cooking XP per fish per Boaty. Bulk 50m cooking method. Requires Tai Bwo Wannai Trio quest.</td>
+          </tr>
+          <tr style="border-bottom:1px solid #1e1e1e;">
+            <td style="padding:0.3rem 0.5rem;color:var(--gold);font-weight:600;">Barbarian Fishing &mdash; Barbarian Village</td>
+            <td style="padding:0.3rem 0.5rem;">Kandarin</td>
+            <td style="padding:0.3rem 0.5rem;">48 Fishing</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Best Fishing XP. Also gives passive Agility + Strength XP on each catch. Spots move but slowly. Re-click every few minutes. Drop fish (EH auto-banks) or cut them for extra XP.</td>
+          </tr>
+          <tr>
+            <td style="padding:0.3rem 0.5rem;">Fly Fishing &mdash; Shilo Village river</td>
+            <td style="padding:0.3rem 0.5rem;">Free (Karamja)</td>
+            <td style="padding:0.3rem 0.5rem;">20 Fishing</td>
+            <td style="padding:0.3rem 0.5rem;color:var(--text-dim);">Early option near Shilo Village while at gem rocks. Spots move. Lower XP than barb fishing.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="margin-top:0.6rem;font-size:0.78rem;color:var(--text-dim);padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;">Fishing spots moving is a hard limit &mdash; you can't truly walk away for 6 hours on fishing. Best approach: set a timer for 4 minutes and re-click. Or just prioritise WC/Mining for the long overnight sessions and use fishing for supervised play.</div>
+    </div>
+
+  </div>
+
+  <!-- AFK schedule suggestion -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <h3 style="color:var(--gold);margin-bottom:0.6rem;">Suggested AFK Session Order</h3>
+    <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.3rem;">
+      <div style="padding:0.25rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);font-weight:600;">Pre-T7 (5-8x XP):</span> Don't waste EH sessions on low-multiplier XP. AFK WC at magic/yew trees for birds nests (farming seeds) and basic XP. Mine iron for early mining levels.</div>
+      <div style="padding:0.25rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);font-weight:600;">After T4 (get Glory from clues):</span> Switch mining to gem rocks at Shilo Village. This is your main AFK mining spot for 50m Mining + Crafting XP from gems.</div>
+      <div style="padding:0.25rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);font-weight:600;">After T5 (Larcenist unlocked, Tirannwn open):</span> Switch WC to Crystal trees in Prifddinas. Best XP, birds nests still flow.</div>
+      <div style="padding:0.25rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--cyan);font-weight:600;">After T7 (16x XP):</span> Now AFK seriously. Switch to Runite at Heroes' Guild for mining. Stay on Crystal trees for WC. Karambwans overnight for cooking. At 16x each session is ~16x more valuable &mdash; don't waste 6-hour slots pre-T7 if you can help it.</div>
+      <div style="padding:0.25rem 0;"><span style="color:var(--gold);font-weight:600;">Overnight slot recommendation:</span> Crystal trees in Prifddinas (Tirannwn). Truly AFK, high XP, birds nests accumulate, bank on the spot. Log in the morning to a full bank.</div>
+    </div>
+  </div>
+  </div><!-- end route-eh -->
+
+  <!-- Abundance route (existing) -->
+  <div id="route-ab" style="display:none;">
   <h3 class="section-subheader">Abundance Tier-Rush Route</h3>
   <p class="section-desc">Optimized for limited playtime with Abundance (T1). Goal: reach T7 (16x XP) before doing any serious skill grinds. ~54 tasks to T2, ~150 tasks to T4, ~500+ tasks to T7.</p>
 
@@ -2641,7 +2953,7 @@
         <li><strong>Start stacking clue scrolls</strong> &mdash; do NOT complete them yet, wait for Conniving Clues at T4</li>
         <li>Master Farmer (38 Thieving) &mdash; herb + allotment seeds + Thieving task chain</li>
         <li>Dragon Nest &mdash; bones for Prayer XP, magic XP from water spells</li>
-        <li>Evil Eye (T3): now teleport directly to any boss &mdash; use it to chain boss tasks efficiently</li>
+        <li>Map of Alacrity (T3): teleport to agility shortcut entrances &mdash; most useful for skipping clue scroll steps; Evil Eye is the alternative if boss-chaining is the priority</li>
       </ul>
       <p style="margin-top:0.5rem; color:var(--gold); font-size:0.8rem;">At T4 (2,500 pts): 5x drops unlock + <strong>minigame points go 4x &rarr; 8x</strong>. Conniving Clues relic available.</p>
       <span class="tc-tag tc-tag-boss">First Boss</span><span class="tc-tag tc-tag-relic">Target: T4 2,500pts</span>
@@ -2751,7 +3063,192 @@
       </ul>
     </div>
   </div>
-</div>
+  </div><!-- end route-ab -->
+
+  <!-- ══ H2O Regen Endgame Build ══ -->
+  <h2 class="section-header" style="margin-top:2rem;">H<sub>2</sub>O Regen &mdash; Build &amp; Pact Progression</h2>
+  <p class="section-desc">Source: <a href="https://www.reddit.com/r/2007scape/comments/1sl9xny/final_h%E2%82%82o_regen_build_to_stay_hydrated_this/" target="_blank" rel="noopener" style="color:var(--cyan);">Final H<sub>2</sub>O Regen Build to Stay Hydrated this League</a> &bull; <a href="https://tools.runescape.wiki/demonic-pacts/?n=1-10-100-101-107-108-109-11-112-113-114-122-133-135-136-139-166-44-45-46-53-55-56-57-58-59-6-60-67-68-7-8-87-9-92-93-94-96-97-99" target="_blank" rel="noopener" style="color:var(--gold);">Full endgame pact tree</a> &bull; Regions: <strong style="color:var(--gold);">Kandarin + Tirannwn + Asgarnia</strong></p>
+
+  <!-- Universal Pact Bonuses -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <h3 style="color:var(--cyan);margin-bottom:0.7rem;">Universal Pact Bonuses &mdash; Always Active</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.5rem;font-size:0.81rem;">
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">+50% free runes/charges</span> &mdash; never consume air or water runes</div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">+130% accuracy + 45% prayer pen</span> &mdash; near-zero miss chance on any boss</div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">5% + 5%/tile max accuracy</span> &mdash; base 5% chance to auto-max, +5% per tile of distance</div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">+20 permanent Defence levels</span></div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">0-damage hit: +2 HP + 2 prayer</span> &mdash; requires 2H shield or offhand equipped</div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">Recoil = 1% of total defence bonuses</span> &mdash; Echo Boots + Ring of Suffering (ri)</div>
+      <div style="padding:0.35rem 0.6rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--cyan);"><span style="color:var(--gold);font-weight:600;">All magic boosts +1 Magic (max +10) for 18s</span> per cast</div>
+    </div>
+  </div>
+
+  <!-- 3 Attack Modes -->
+  <h3 class="section-subheader">The 3 Attack Options</h3>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;margin-bottom:1.5rem;">
+
+    <div class="card" style="border-top:3px solid var(--blue);">
+      <h3 style="color:var(--blue);margin-bottom:0.5rem;">1. Water Surge &mdash; Overheal Tank</h3>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Casts every <strong>3rd tick</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Heals <strong>15% + 60% of damage dealt</strong> &mdash; overheals to <strong>188 HP</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Restores avg <strong>1.575 prayer/cast</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><strong style="color:var(--cyan);">+38% damage when fully overhealed</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">SFQ: always uses elemental weakness + fires <strong>40% extra damage attack</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Devil's Element: adds <strong>+30% elemental weakness</strong> to target</div>
+        <div style="padding:0.2rem 0;color:var(--text-dim);font-size:0.78rem;">Flask of Fervour is redundant &mdash; Water Surge already covers HP and prayer regen</div>
+      </div>
+      <div style="margin-top:0.6rem;font-size:0.78rem;">
+        <div style="color:var(--text-dim);margin-bottom:0.2rem;font-weight:600;text-transform:uppercase;font-size:0.67rem;letter-spacing:0.5px;">Gear (Kandarin + Tirannwn + Asgarnia)</div>
+        <div style="color:var(--text-dim);">Crystal Helm &bull; Imbued God Cape or Ardougne Cloak 4 &bull; Occult Necklace &bull; Crystal Blessing &bull; SFQ + Devil's Element &bull; Crystal Body &bull; Crystal Legs &bull; Confliction Gauntlets &bull; Avernic Treads &bull; Magus or Brimstone Ring</div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--purple);">
+      <h3 style="color:var(--purple);margin-bottom:0.5rem;">2. Powered Staff &mdash; Tick Heal</h3>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Casts every <strong>tick</strong> (Tumeken's Shadow every 2 ticks)</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Heals <strong>1-2 HP per cast</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><strong>15% chance</strong> to restore 1-2 prayer per cast</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><strong style="color:var(--accent-glow);">-8 max damage</strong> vs standard spells</div>
+        <div style="padding:0.2rem 0;color:var(--text-dim);font-size:0.78rem;"><strong style="color:var(--cyan);">Crystal Blessing</strong> (Echo Hunllef, Tirannwn): +2% magic damage + 20 magic attack per crystal armour piece. Full 3 pieces = +6% / +60 attack.</div>
+      </div>
+      <div style="margin-top:0.6rem;font-size:0.78rem;">
+        <div style="color:var(--text-dim);margin-bottom:0.2rem;font-weight:600;text-transform:uppercase;font-size:0.67rem;letter-spacing:0.5px;">Gear</div>
+        <div style="color:var(--text-dim);">Crystal Helm/Body/Legs + Crystal Blessing &bull; Trident of Swamp or Tumeken's Shadow &bull; Occult Necklace &bull; Avernic Treads &bull; Confliction Gauntlets</div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--accent-glow);">
+      <h3 style="color:var(--accent-glow);margin-bottom:0.5rem;">3. Wind Surge &mdash; Prayer Nuke</h3>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Casts every <strong>3rd tick</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><strong style="color:var(--cyan);">+7% damage per active prayer</strong> &mdash; up to +56% with 8 prayers</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><strong>+2% max-hit chance per prayer bonus point</strong> &mdash; always max hits at +50 prayer bonus</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Restores avg <strong>1.575 prayer/cast</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">SFQ: always uses elemental weakness + fires <strong>40% extra damage attack</strong></div>
+        <div style="padding:0.2rem 0;color:var(--text-dim);font-size:0.78rem;"><strong>Culling Spree critical:</strong> Slayer Helm (i) has zero prayer bonus. Culling removes the slayer requirement for magic bonus &rarr; wear prayer gear on-task freely.</div>
+      </div>
+      <div style="margin-top:0.6rem;font-size:0.78rem;">
+        <div style="color:var(--text-dim);margin-bottom:0.2rem;font-weight:600;text-transform:uppercase;font-size:0.67rem;letter-spacing:0.5px;">Gear (prayer bonus priority)</div>
+        <div style="color:var(--text-dim);">Vestment Mitre &bull; Ardougne Cloak 4 &bull; Dragonbone Necklace or Vestment Stole &bull; Crystal Blessing &bull; SFQ + Devil's Element &bull; Vestment Robe Top/Bottom &bull; Confliction Gauntlets &bull; Echo Boots &bull; Ring of Suffering (ri)</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Regions + Relics -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-bottom:1.5rem;">
+
+    <div class="card">
+      <h3 style="color:var(--cyan);margin-bottom:0.6rem;">Regions: Kandarin + Tirannwn + Asgarnia</h3>
+      <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.4rem;">
+        <div style="padding:0.35rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--accent-glow);font-weight:700;">Kandarin &mdash; Required</span><br>
+          <span style="color:var(--text-dim);">Echo Thermonuclear Smoke Devil (93 Slayer) &rarr; SFQ + Devil's Element. Occult Necklace from regular Smoke Devils. Slayer masters. Ardougne Cloak 4 (top tier prayer bonus).</span>
+        </div>
+        <div style="padding:0.35rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--gold);font-weight:700;">Tirannwn &mdash; Strongly Recommended</span><br>
+          <span style="color:var(--text-dim);">Crystal Blessing (BiS prayer bonus for Wind Surge). Crystal armour (max powered staff damage via Crystal Blessing). CG &rarr; Blade of Saeldor. Zulrah (1-tick powered staff = extreme DPS). Larcenist &rarr; vestment robes from elves.</span>
+        </div>
+        <div style="padding:0.35rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--green);font-weight:700;">Asgarnia</span><br>
+          <span style="color:var(--text-dim);">God Wars Dungeon &rarr; K'ril Tsutsaroth (Zamorak items for Minion relic in seconds). Bandos armour (Graardor). Commander Zilyana. Pest Control &rarr; Void knight mage set (decent mage bonus alternative to Ancestral). Motherlode Mine. Falador/Port Sarim tasks.</span>
+        </div>
+        <div style="padding:0.35rem 0.5rem;background:var(--bg-panel);border-radius:4px;font-size:0.78rem;color:var(--text-dim);">
+          <strong style="color:var(--text);">What you lose vs Zeah:</strong> No Augury, no Ancestral robes, no Bonecrusher Necklace, no CoX/Tumeken's Shadow, no Watson master clues. Void mage + Crystal armour cover the gear gap for this build.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="color:var(--gold);margin-bottom:0.6rem;">Relics for This Build</h3>
+      <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.35rem;">
+        <div style="padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--accent-glow);font-weight:700;">Culling Spree (T6) &mdash; Mandatory</span><br>
+          <span style="color:var(--text-dim);">Slayer Helm (i) + V's Helm grant zero prayer bonus. Without Culling, every on-task kill tanks your Wind Surge damage. Also the path to 93 Slayer for Echo Thermy.</span>
+        </div>
+        <div style="padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--gold);font-weight:700;">Larcenist or Conniving Clues (T5)</span><br>
+          <span style="color:var(--text-dim);">Consistent vestment robe access from clues. Larcenist also solves crafting + smithing via elf thieving in Tirannwn.</span>
+        </div>
+        <div style="padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--gold);font-weight:700;">Soul Harvest or Transmutation (T7)</span><br>
+          <span style="color:var(--text-dim);">Wrath rune access for Wind Surge. Soul Harvest also passively solves Runecrafting XP + generates crystal crown money via law rune crafting. Transmutation also works. <em>Note: Abundance does NOT reduce the 93 Slayer req for Thermy &mdash; you cannot boost slayer task assignment level.</em></span>
+        </div>
+        <div style="padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;">
+          <span style="color:var(--green);font-weight:700;">Minion (T8)</span><br>
+          <span style="color:var(--text-dim);">AoE + auto-loot. Flask of Fervour is redundant with Water Surge. K'ril (Asgarnia) makes getting 5 Zamorak items trivial for +10 max hit absorption.</span>
+        </div>
+        <div style="padding:0.3rem 0.5rem;background:var(--bg-panel);border-radius:4px;border-left:3px solid var(--accent);">
+          <span style="color:var(--accent-glow);font-weight:700;">Grimoire &mdash; Do NOT pick</span><br>
+          <span style="color:var(--text-dim);">SFQ does not work with Ancient Magicks. Augury/Mystic Vigour give less Wind Surge damage than simply praying Thick Skin + Burst of Strength + Clarity of Thought simultaneously. Eternal Sustenance also not recommended &mdash; food can't overheal and interrupts damage output.</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pact Progression -->
+  <h3 class="section-subheader" style="margin-top:0;">Pact Tree Progression</h3>
+  <p class="section-desc" style="margin-bottom:1rem;">4 trees across the league. Pact resets after each of the first 3 unique Echo Boss kills. No ranged investment needed &mdash; the 37pt Full Air/Water endgame is the confirmed meta (KTZ build). CG is done with magic: craft both a staff and bow inside, use bow only during Hunllef prayer switches. 45% prayer pen means you still deal damage even when Hunllef prays against you.</p>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-bottom:1.5rem;">
+
+    <div class="card" style="border-top:3px solid #555;">
+      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.5rem;">
+        <div style="min-width:26px;height:26px;background:#555;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;color:#fff;flex-shrink:0;">1</div>
+        <h3 style="color:var(--text);margin:0;">14pt Starter</h3>
+      </div>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--text-dim);">Use until:</span> 1st unique Echo Boss kill</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Core magic nodes to function. Varlamore content, early slayer, Amoxatl.</div>
+        <div style="padding:0.2rem 0;"><a href="https://www.osrsleaguescountdown.io/tree?share=1wxEAACMCACAwAAAEAAAAAAA" target="_blank" rel="noopener" style="color:var(--cyan);font-size:0.8rem;">Tree link &rarr;</a></div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--purple);">
+      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.5rem;">
+        <div style="min-width:26px;height:26px;background:var(--purple);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;color:#fff;flex-shrink:0;">2</div>
+        <h3 style="color:var(--purple);margin:0;">25pt CG + Demonics</h3>
+      </div>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--text-dim);">Use until:</span> Crystal Blessing obtained + Demonics farmed &rarr; <strong style="color:var(--accent-glow);">refund (reset 1)</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Mage CG: 45% prayer pen makes single-style viable. Craft staff + bow inside. Get Echo Hunllef kill for Crystal Blessing.</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">AFK Demonic Gorillas 10 min: Water Surge + Goading Potions + minion auto-loot.</div>
+        <div style="padding:0.2rem 0;"><a href="https://www.osrsleaguescountdown.io/tree?share=10xEAwGMCACAwACE-AAIAAAA" target="_blank" rel="noopener" style="color:var(--cyan);font-size:0.8rem;">Tree link &rarr;</a></div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--orange);">
+      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.5rem;">
+        <div style="min-width:26px;height:26px;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;color:#fff;flex-shrink:0;">3</div>
+        <h3 style="color:var(--orange);margin:0;">34pt Air/Water/Melee</h3>
+      </div>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--text-dim);">Use until:</span> 93 Slayer + Echo Thermy kill &rarr; <strong style="color:var(--accent-glow);">refund (reset 2)</strong></div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Adds melee branch for Sol Heredit and CoX farming. Thorns pact: shield + Blade of Saeldor (CG, Tirannwn) = AFK slayer grind. Crystal Shield from CG for prayer bonus on thorns.</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">No Abyssal Whip available (Morytania/Kourend only). Blade of Saeldor is better anyway.</div>
+        <div style="padding:0.2rem 0;"><a href="https://www.osrsleaguescountdown.io/tree?share=1i9kMCCMTOgMADGZAAICBAAA" target="_blank" rel="noopener" style="color:var(--cyan);font-size:0.8rem;">Tree link &rarr;</a></div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--gold);">
+      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.5rem;">
+        <div style="min-width:26px;height:26px;background:var(--gold-dim);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;color:#fff;flex-shrink:0;">4</div>
+        <h3 style="color:var(--gold);margin:0;">37pt Full Air/Water</h3>
+      </div>
+      <div style="font-size:0.81rem;display:flex;flex-direction:column;gap:0.25rem;">
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;"><span style="color:var(--text-dim);">Use from:</span> After Echo Thermy. Lock in permanently with reset 3.</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">Full Water + Wind Surge nodes. 188 HP overheal. +38% damage when full. +7%/prayer. Always max hits at 50+ prayer bonus. SFQ 40% secondary. 10-min AFK slayer with Goading Potions.</div>
+        <div style="padding:0.2rem 0;border-bottom:1px solid #1e1e1e;">+15% damage + accuracy on all Culling Spree slayer tasks.</div>
+        <div style="padding:0.2rem 0;display:flex;gap:0.8rem;flex-wrap:wrap;"><a href="https://www.osrsleaguescountdown.io/tree?share=10xkAzyMDAPAxDCY8AIABAAA" target="_blank" rel="noopener" style="color:var(--cyan);font-size:0.8rem;">KTZ tree &rarr;</a> <a href="https://tools.runescape.wiki/demonic-pacts/?n=1-10-100-101-107-108-109-11-112-113-114-122-133-135-136-139-166-44-45-46-53-55-56-57-58-59-6-60-67-68-7-8-87-9-92-93-94-96-97-99" target="_blank" rel="noopener" style="color:var(--gold);font-size:0.8rem;">H2O tree &rarr;</a></div>
+      </div>
+    </div>
+
+  </div>
+
+</div><!-- end tab-theorycraft -->
 
 <!-- ══════════════════════════════════════════════ -->
 <!-- TAB: SKILL TREE                                 -->
@@ -2947,6 +3444,24 @@
     savePactProgress();
   }
 
+  function showRouteTab(tab) {
+    const eh = document.getElementById('route-eh');
+    const ab = document.getElementById('route-ab');
+    const btnEh = document.getElementById('route-tab-eh');
+    const btnAb = document.getElementById('route-tab-ab');
+    if (tab === 'eh') {
+      if (eh) eh.style.display = '';
+      if (ab) ab.style.display = 'none';
+      if (btnEh) { btnEh.style.background = 'var(--accent)'; btnEh.style.color = '#fff'; }
+      if (btnAb) { btnAb.style.background = ''; btnAb.style.color = ''; }
+    } else {
+      if (eh) eh.style.display = 'none';
+      if (ab) ab.style.display = '';
+      if (btnAb) { btnAb.style.background = 'var(--accent)'; btnAb.style.color = '#fff'; }
+      if (btnEh) { btnEh.style.background = ''; btnEh.style.color = ''; }
+    }
+  }
+
   function applyPactBuild(key) {
     ALL_PACT_IDS.forEach(id => {
       const el = document.getElementById(id);
@@ -2986,7 +3501,7 @@
   </script>
 
   <h2 class="section-header">My Build - Notes &amp; Guide</h2>
-  <p class="section-desc">Notes from <strong>"Demonic Pacts Skill Tree Guide (Don't Mess This Up)"</strong> by Fo. <a href="https://youtu.be/jnD8QkMv0xI" target="_blank" rel="noopener" style="color:var(--cyan);">Watch on YouTube &rarr;</a></p>
+  <p class="section-desc">Crystal Blessing Air/Smoke Mage &mdash; Kandarin + Fremennik + Tirannwn. Early melee start, CG rush, transition to air mage endgame. Sources: Fox, Doubleshine, Ricecoat transcripts.</p>
 
   <!-- ── MY BUILD ── -->
   <div style="background:linear-gradient(135deg,#140a0a 0%,#1a1215 50%,#0d0d1a 100%);border:2px solid var(--accent-dim);border-radius:10px;padding:1.2rem 1.5rem;margin-bottom:1.5rem;position:relative;overflow:hidden;">
@@ -2994,75 +3509,110 @@
     <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
       <div>
         <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent-glow);margin-bottom:0.2rem;">My Build</div>
-        <div style="font-size:1.2rem;font-weight:800;color:var(--text-bright);">Bow / 1H Spec / Water Magic</div>
+        <div style="font-size:1.2rem;font-weight:800;color:var(--text-bright);">Crystal Blessing Air / Smoke Mage</div>
       </div>
       <div style="font-size:0.72rem;color:var(--text-dim);text-align:right;line-height:1.6;">
-        Cerberus - Zulrah - Crystal Gauntlet<br>Moons of Peril - Fortis Colosseum - Inferno<br><span style="color:var(--accent-glow);">No raids - No Frem - No GWD</span>
+        Kandarin + Fremennik + Tirannwn<br>
+        CG -&gt; 1-tick staff -&gt; SFQ + Devil's Element<br>
+        <span style="color:var(--accent-glow);">Early melee start, respec into air mage endgame</span>
       </div>
     </div>
     <div class="bonus-grid" style="margin-bottom:1rem;">
       <div class="bonus-stat active">
-        <div class="stat-value">Bow</div>
-        <div class="stat-label">Primary style</div>
+        <div class="stat-value">Air Mage</div>
+        <div class="stat-label">Endgame style</div>
       </div>
       <div class="bonus-stat active">
-        <div class="stat-value">1H Spec</div>
-        <div class="stat-label">Secondary style</div>
+        <div class="stat-value">SFQ</div>
+        <div class="stat-label">Shadow Flame Quadrant</div>
       </div>
       <div class="bonus-stat active">
-        <div class="stat-value">Water</div>
-        <div class="stat-label">Inferno magic</div>
+        <div class="stat-value">CBlessing</div>
+        <div class="stat-label">Crystal armor synergy</div>
       </div>
       <div class="bonus-stat active">
-        <div class="stat-value">110%</div>
-        <div class="stat-label">Regen target</div>
+        <div class="stat-value">Melee</div>
+        <div class="stat-label">Early start (respec out)</div>
       </div>
       <div class="bonus-stat active">
-        <div class="stat-value">~15</div>
-        <div class="stat-label">Est. picks used</div>
+        <div class="stat-value">3</div>
+        <div class="stat-label">Resets planned</div>
       </div>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0.6rem;">
       <div style="background:rgba(0,0,0,0.25);border-radius:6px;padding:0.6rem 0.9rem;">
-        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--green);margin-bottom:0.35rem;">Take</div>
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--green);margin-bottom:0.35rem;">Endgame Pact Targets (Air Mage)</div>
         <div style="font-size:0.8rem;color:var(--text);line-height:1.8;">
-          Regen stacker nodes (to 110%)<br>
-          Echo attacks<br>
-          +30% ranged prayers<br>
-          Bow +1 tick speed<br>
-          Bow +15% min hit + max hit<br>
-          Bow capstone<br>
-          1H melee &lt;1 kg speed node<br>
-          1H &lt;1 kg +40% bonus hit<br>
-          2% spec restore per hit<br>
-          1H capstone<br>
-          Water magic (ice barrage = lifesteal)
+          Air spell 3-tick speed node<br>
+          Air regen = prayer restore<br>
+          Air: +7% damage per active prayer<br>
+          Air: 1% max-hit chance per prayer bonus<br>
+          Regen stacker nodes (to 100%+)<br>
+          Echo attacks (from regen)<br>
+          +30% magic prayers effective<br>
+          Powered staff speed (for 1-tick trident/SFQ)<br>
+          Water regen = heal (sustain backup)<br>
+          Water lifesteal capstone (Ice barrage = water)
         </div>
       </div>
       <div style="background:rgba(0,0,0,0.25);border-radius:6px;padding:0.6rem 0.9rem;">
-        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent-glow);margin-bottom:0.35rem;">Skip</div>
-        <div style="font-size:0.8rem;color:var(--text-dim);line-height:1.8;">
-          Crossbow tree (no ZCB/DHCB access)<br>
-          Hally Focus (no nox hally / Frem)<br>
-          Blind Bag (2H inventory; awkward for your content)<br>
-          Thorns (tank setup not worth it here)<br>
-          Thrown (lowest ceiling, no strong thrown weapon)<br>
-          Fire/Earth magic (less impactful in your content)
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:0.35rem;">Relic Synergies for This Build</div>
+        <div style="font-size:0.8rem;color:var(--text);line-height:1.8;">
+          <strong style="color:var(--cyan);">Butler's Bell:</strong> Herbs offline, crafting 240k XP/hr passive, construction planks<br>
+          <strong style="color:var(--cyan);">Larcenist + Tirannwn:</strong> Elf pickpocket -&gt; crystal shards -&gt; ~900k Craft+Smith XP per proc at 12x<br>
+          <strong style="color:var(--cyan);">Culling Spree:</strong> On-task for Araxor + Grotesque Guardians (echo bosses needed)<br>
+          <strong style="color:var(--cyan);">Reloaded (Soul Harvest):</strong> 50m Prayer + Runecrafting solved passively<br>
+          <strong style="color:var(--cyan);">Minion:</strong> Best DPS of T8, absorb Zamorak items (+2 max hit each, up to +10), auto-loot
         </div>
       </div>
+      <div style="background:rgba(0,0,0,0.25);border-radius:6px;padding:0.6rem 0.9rem;">
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent-glow);margin-bottom:0.35rem;">Skip / Avoid</div>
+        <div style="font-size:0.8rem;color:var(--text-dim);line-height:1.8;">
+          Crossbow tree (no King's Barrage / ZCB access)<br>
+          Hally Focus / Blind Bag (not your endgame style)<br>
+          Thorns (don't need with air mage sustain)<br>
+          Thrown weapons (no strong thrown weapon)<br>
+          Earth magic (only useful with high defense stacking)<br>
+          Fire magic (no sustained fire spell method here)
+        </div>
+      </div>
+    </div>
+    <!-- Relic path summary -->
+    <div style="margin-top:0.8rem;padding:0.6rem 0.9rem;background:rgba(0,0,0,0.3);border-radius:6px;font-size:0.78rem;color:var(--text-dim);">
+      <strong style="color:var(--text);">Relic Path:</strong>
+      <span style="color:var(--gold);">T1</span> Endless Harvest &rarr;
+      <span style="color:var(--gold);">T2</span> Hotfoot &rarr;
+      <span style="color:var(--gold);">T3</span> Map of Alacrity &rarr;
+      <span style="color:var(--gold);">T4</span> Butler's Bell &rarr;
+      <span style="color:var(--gold);">T5</span> Larcenist &rarr;
+      <span style="color:var(--gold);">T6</span> Culling Spree &rarr;
+      <span style="color:var(--gold);">T7</span> Reloaded (Soul Harvest) &rarr;
+      <span style="color:var(--gold);">T8</span> Minion
     </div>
   </div>
 
   <!-- ── STEP-BY-STEP BUILD GUIDE ── -->
   <h2 class="section-header">Build Progression - Follow During League</h2>
-  <p class="section-desc">Check off each pact as you unlock it. Path order matters - you must connect nodes through the tree.</p>
+  <p class="section-desc">This build uses all 3 resets intentionally. Early game melee for Varlamore content, then respec into CG/BOFA ranger mid-game, then final respec into air mage endgame. Check off pacts as you unlock them.</p>
+
+  <!-- Relic progression note -->
+  <div class="card" style="margin-bottom:1rem;background:rgba(0,0,0,0.3);border-color:var(--gold);">
+    <h3 style="color:var(--gold);margin-bottom:0.5rem;">Relic Unlock Gates</h3>
+    <div style="font-size:0.8rem;color:var(--text);line-height:1.9;">
+      <strong style="color:var(--cyan);">T4 Butler's Bell</strong> (2,500 pts) &mdash; Assign to herbs + crafting immediately. Solves Herblore passively even while offline. 240k Crafting XP/hr just from flax/bowstrings.<br>
+      <strong style="color:var(--cyan);">T5 Larcenist</strong> (5,000 pts) &mdash; Unlock Tirannwn first (or have it). Pickpocket elves at 85 Thieving: each enhanced crystal teleport seed proc = 1,500 crystal shards = ~900k Crafting + Smithing XP at 12x. Solve 50m Craft + Smith by thieving.<br>
+      <strong style="color:var(--cyan);">T6 Culling Spree</strong> (8,000 pts) &mdash; Needed to get on-task for Araxor (Noxious Halberd) and Grotesque Guardians (Lithic Scepter). 3-task choice with selectable kill count. Superiors chain-spawn and drop 1-3 elite clues each.<br>
+      <strong style="color:var(--cyan);">T7 Reloaded -&gt; Soul Harvest</strong> (16,000 pts) &mdash; Pick Soul Harvest. Solves 50m Prayer and 50m Runecrafting passively from kills while doing any content.<br>
+      <strong style="color:var(--cyan);">T8 Minion</strong> (25,000 pts) &mdash; Highest sustained DPS of T8. Absorb up to 5 Zamorak items for +2 max hit each (up to +10 total). AoE attacks in multi. Auto-loots drops.
+    </div>
+  </div>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1rem;margin-bottom:1.5rem;">
 
-    <!-- Phase 1 -->
+    <!-- Phase 1: Early Melee -->
     <div class="card">
-      <h3 style="color:var(--gold);">Phase 1 - Foundation (First picks)</h3>
-      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">These unlock the entire build. Take as soon as you have picks.</p>
+      <h3 style="color:var(--gold);">Phase 1 - Early Melee Start (0-8 pts)</h3>
+      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">Varlamore + Karamja only. Melee is best for early Varlamore content (Amoxatl, Moons). Plan to respec out of this later. Goal: kill Echo Amoxatl, do Moons of Peril.</p>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
           <input type="checkbox" id="pact_central" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
@@ -3074,10 +3624,52 @@
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_blindbag_early" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name">Blind Bag (early melee start)</div>
+            <div class="method-desc">Put 5 heavy weapons in inventory (Addy mace, scimitar, spear, warhammer + rune mace). Each hit has a chance to proc an extra swing from one of them. Very cheap to set up - all buyable in Varlamore shops.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_melee_acc" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name">Melee Accuracy Nodes</div>
+            <div class="method-desc">Path through melee accuracy to reach blind bag capstone. Do NOT go into Hally Focus branch.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_minhit_melee" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name">Melee Minimum Hit + Distance Bonus</div>
+            <div class="method-desc">Min hit +3, +3 per extra tile of distance. At max 7-tile (halberd): +21 minimum hit. Makes blind bag procs hit hard even at low stats.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_blindbag_cap" style="margin-top:3px;accent-color:var(--cyan);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name" style="color:var(--cyan);">Blind Bag Capstone (5 weapons = +10% max hit)</div>
+            <div class="method-desc">With 5 unique heavy weapons: +10% max hit on all blind bag hits, +2% trigger chance per weapon. Solid early DPS for Amoxatl and Moons of Peril at low stats. Respec this after 1st echo kill.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Phase 2: CG + BOFA transition -->
+    <div class="card">
+      <h3 style="color:var(--gold);">Phase 2 - CG Rush + BOFA (After 1st Respec, ~8-16 pts)</h3>
+      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">After killing Echo Amoxatl, use 1st respec. Tirannwn unlocked. Path: Ranged -&gt; bow tree to buff Crystal Bow before CG. Then get 1-tick staff from CG. Target: 3-tick BOFA + 1-tick staff at ~14 pts.</p>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
           <input type="checkbox" id="pact_regen1" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Regen Stacker #1</div>
-            <div class="method-desc">Increases ammo/rune regen chance. First step toward 110% threshold.</div>
+            <div class="method-name">Regen Stacker Nodes (to ~80-100%)</div>
+            <div class="method-desc">Stack rune + ammo regen for echoes and healing. Start in ranged branch. Extra regen chance = more echo attacks = more damage passively.</div>
           </div>
         </div>
       </div>
@@ -3085,59 +3677,26 @@
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
           <input type="checkbox" id="pact_regen2" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Regen Stacker #2</div>
-            <div class="method-desc">Continue stacking. Target is 110% total - every single hit regenerates ammo.</div>
+            <div class="method-name">Bow +1 Tick Speed</div>
+            <div class="method-desc">Makes Crystal Bow 3-tick before CG. Directly improves CG accuracy + DPS with crystal bow before you have BOFA.</div>
           </div>
         </div>
       </div>
-      <div class="method">
+      <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
           <input type="checkbox" id="pact_echo" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Echo Attacks</div>
-            <div class="method-desc">25% base chance on ammo regen to fire a ranged echo. At 110% regen this fires on every single hit. Can chain up to 4 times at half chance each.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Phase 2 -->
-    <div class="card">
-      <h3 style="color:var(--gold);">Phase 2 - Ranged Core</h3>
-      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">Completes the ranged half of the build. Online and doing work after this phase.</p>
-      <div class="method" style="margin-bottom:0.4rem;">
-        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_prayers" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
-          <div>
-            <div class="method-name">+30% Effective Ranged Prayers</div>
-            <div class="method-desc">Massive amplifier for Eagle Eye / Rigour. Boosts every ranged fight you do. Take this regardless of bow/crossbow/thrown path.</div>
+            <div class="method-name">Echo Attacks (ranged)</div>
+            <div class="method-desc">At 100% regen: echo fires on every hit. Go here before bow capstone. Helps at CG and every boss after.</div>
           </div>
         </div>
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_bowspeed" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_staffspeed" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Bow +1 Tick Speed</div>
-            <div class="method-desc">Bowfa/crystal bow attacks one tick faster. Direct DPS increase. Path node toward capstone.</div>
-          </div>
-        </div>
-      </div>
-      <div class="method" style="margin-bottom:0.4rem;">
-        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_bowminhit" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
-          <div>
-            <div class="method-name">Bow +15% Min Hit</div>
-            <div class="method-desc">Raises your minimum hit floor by 15%. Equivalent DPS value to +15% max hit - both nodes together roughly equal +30% effective DPS.</div>
-          </div>
-        </div>
-      </div>
-      <div class="method" style="margin-bottom:0.4rem;">
-        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_bowmaxhit" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
-          <div>
-            <div class="method-name">Bow +15% Max Hit</div>
-            <div class="method-desc">Raises max hit by 15% on every bow hit. Pair with min hit node.</div>
+            <div class="method-name">Powered Staff Speed Node (1-tick)</div>
+            <div class="method-desc">Speeds up powered staves by 3 ticks. Trident of the Swamp from CG: goes 1-tick. Critical node. Get this ASAP after CG kill. Water rune regen = +1 HP/tick at 100%.</div>
           </div>
         </div>
       </div>
@@ -3145,92 +3704,119 @@
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
           <input type="checkbox" id="pact_bowcap" style="margin-top:3px;accent-color:var(--cyan);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name" style="color:var(--cyan);">Bow Capstone</div>
-            <div class="method-desc">Full bow build online. Every bow hit is now faster, hits harder on both ends, fires a guaranteed echo. Best at Gauntlet, Zulrah range phase, Colosseum, Inferno Jad.</div>
+            <div class="method-name" style="color:var(--cyan);">Bow Capstone + Prayers</div>
+            <div class="method-desc">+15% min hit, +15% max hit on all bow hits. +30% effective ranged prayers. 3-tick BOFA with full crystal + crystal blessing = your mid-game carry weapon for Zulrah, Moxatl echo, Jad, most content. Keep this through into air mage respec.</div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Phase 3 -->
+    <!-- Phase 3: Air Mage endgame -->
     <div class="card">
-      <h3 style="color:var(--gold);">Phase 3 - 1H Melee Branch</h3>
-      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">Cerberus dagger (echo weapon) makes this a top-tier Slayer/boss setup. Do this after bow is complete.</p>
+      <h3 style="color:var(--gold);">Phase 3 - Air Mage Endgame (2nd or 3rd Respec, ~20-36 pts)</h3>
+      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">After Kandarin + Tirannwn + Fremennik unlocked. Need Echo Smoke Devil (93 Slayer) for SFQ + Devil's Element. Full crystal armor + crystal blessing. Air spells scale with prayer bonus + active prayers.</p>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_1hpath" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_airspeed" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Enter Melee Branch / Path to 1H Node</div>
-            <div class="method-desc">Path through melee tree to reach the under-1-kg nodes. Pick whichever connecting nodes suit you on the way - avoid Hally Focus and Blind Bag branches.</div>
+            <div class="method-name">Air Spell 3-Tick Speed</div>
+            <div class="method-desc">Reduces standard spell attack from 5-tick to 3-tick. Core node for air mage. With Shadow Flame Quadrant this gets you to very fast cast speed.</div>
           </div>
         </div>
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_1hspeed" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_air_pray_dmg" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">1H (&lt;1 kg) Speed Node</div>
-            <div class="method-desc">Weapons under 1 kg attack 1 tick faster. Cerberus dagger: 3t &rarr; 2t. Abyssal whip benefits too. 2t melee at Cerberus with the echo weapon is the core loop.</div>
+            <div class="method-name">Air: +7% Damage per Active Prayer</div>
+            <div class="method-desc">With ~7-8 prayers active: +49-56% bonus damage. Crystal armor gives prayer bonus -&gt; regen prayers fast. Air rune regen also restores 15% of 1 prayer point. Prayers stay up effectively for free.</div>
           </div>
         </div>
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_1hbonus" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_air_praybonus" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">1H (&lt;1 kg) Always +40% Bonus Hit</div>
-            <div class="method-desc">Every swing fires an additional hit worth 40% of base max hit. At max hit 50: you always deal +20 extra. Stacks with the 2t speed - extremely high sustained DPS.</div>
+            <div class="method-name">Air: 1% Max-Hit Chance per Prayer Bonus</div>
+            <div class="method-desc">Crystal armor + crystal blessing + prayer bonus gear = very high prayer bonus. Converts that directly into max hit chance on every air spell cast. At high prayer bonus this fires near-constantly.</div>
           </div>
         </div>
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_specrestore" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_air_regen_pray" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">2% Spec Restore Per Melee Hit</div>
-            <div class="method-desc">At 2t with dagger: spec fills rapidly mid-fight. Use spec weapons freely at Colosseum waves. Dragon dagger at 2t with free spec is strong burst.</div>
+            <div class="method-name">Air Regen = 15% Prayer Restore</div>
+            <div class="method-desc">Every air rune regen restores prayer. At 100% regen casting air surge (7 air runes): restores prayer frequently. Keeps all 7+ prayers active with minimal drains.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_watercap" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name">Water Capstone (backup heal) + Ice = Water</div>
+            <div class="method-desc">Switch to water spells to heal 60% of damage dealt whenever needed. Ice barrage counts as water: AoE freeze + 60% lifesteal. Keeps HP topped up between air spell rotations.</div>
           </div>
         </div>
       </div>
       <div class="method">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_1hcap" style="margin-top:3px;accent-color:var(--cyan);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_air_echo" style="margin-top:3px;accent-color:var(--cyan);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name" style="color:var(--cyan);">1H Capstone</div>
-            <div class="method-desc">Full 1H melee build online. 2t Cerberus dagger + 40% bonus hit + free spec = your go-to for Cerberus, Slayer, and Colosseum melee waves.</div>
+            <div class="method-name" style="color:var(--cyan);">Full Air Mage + Echo Attacks Active</div>
+            <div class="method-desc">SFQ auto-selects weakest element on each cast. At 100% regen: echo fires every hit. +7% damage per prayer x 7+ prayers = massive damage. +30% magic prayers effective. Full crystal + crystal blessing = prayer bonus into max hit rolls. Endgame build complete.</div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Phase 4 -->
+    <!-- Phase 4: Relic activation timeline -->
     <div class="card">
-      <h3 style="color:var(--gold);">Phase 4 - Water Magic (Inferno)</h3>
-      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">Only invest in this once phases 1-3 are complete. Critical for Inferno survival.</p>
+      <h3 style="color:var(--gold);">Phase 4 - Mid-Game Relic Activation</h3>
+      <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.8rem;">What to do once each relic unlocks. These happen in parallel with pact building.</p>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_magicregen" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_butlers_bell_active" style="margin-top:3px;accent-color:var(--green);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Magic Regen Stacker</div>
-            <div class="method-desc">Stack rune regen into magic branch. Water rune regen = +1 HP. At 110% regen with water spells: heal 1 HP every single cast on top of lifesteal.</div>
+            <div class="method-name" style="color:var(--green);">Butler's Bell (T4) &mdash; Assign Immediately</div>
+            <div class="method-desc">Set butler to gather herbs + make unfinished potions. Also assign flax -&gt; bowstrings for 240k Crafting XP/hr offline. Switch to planks once construction needs arise. Herblore and Crafting solve from here.</div>
           </div>
         </div>
       </div>
       <div class="method" style="margin-bottom:0.4rem;">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_iceaswater" style="margin-top:3px;accent-color:var(--accent-glow);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_larcenist_active" style="margin-top:3px;accent-color:var(--green);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name">Ice Barrage Counts as Water</div>
-            <div class="method-desc">Key node. Ice barrage now triggers all water capstone effects. AoE freeze + 60% lifesteal per target hit. Inferno wave 60+ with multiple magers and rangers on you = near-infinite HP.</div>
+            <div class="method-name" style="color:var(--green);">Larcenist (T5) + Tirannwn &mdash; Start Elf Thieving</div>
+            <div class="method-desc">Need 85 Thieving. Pickpocket elves in Prifddinas. Each enhanced crystal teleport seed = 10 seeds = 1,500 crystal shards. Use shards at Singing Bowl (70 Craft + Smith req). ~900k Crafting + Smithing XP per proc at 12x. Repeat to 50m both.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_culling_active" style="margin-top:3px;accent-color:var(--green);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name" style="color:var(--green);">Culling Spree (T6) &mdash; Echo Boss Slayer</div>
+            <div class="method-desc">Get on Araxor task (92 Slayer req) for Noxious Halberd. Get on Grotesque Guardians task for Lithic Scepter. 3-task choice &mdash; always have a useful task available. Superior spawns drop elite clues = more points.</div>
+          </div>
+        </div>
+      </div>
+      <div class="method" style="margin-bottom:0.4rem;">
+        <div style="display:flex;align-items:flex-start;gap:0.6rem;">
+          <input type="checkbox" id="pact_soul_harvest_active" style="margin-top:3px;accent-color:var(--green);flex-shrink:0;" onchange="savePactProgress()">
+          <div>
+            <div class="method-name" style="color:var(--green);">Reloaded -&gt; Soul Harvest (T7) &mdash; Just Play Normally</div>
+            <div class="method-desc">Pick Soul Harvest via Reloaded. Kills drop soul shards. Use shards for Prayer XP or as pure essence for Runecrafting XP. No dedicated grind needed &mdash; both 50m Prayer and 50m Runecrafting come passively from doing content.</div>
           </div>
         </div>
       </div>
       <div class="method">
         <div style="display:flex;align-items:flex-start;gap:0.6rem;">
-          <input type="checkbox" id="pact_watercap" style="margin-top:3px;accent-color:var(--cyan);flex-shrink:0;" onchange="savePactProgress()">
+          <input type="checkbox" id="pact_minion_active" style="margin-top:3px;accent-color:var(--green);flex-shrink:0;" onchange="savePactProgress()">
           <div>
-            <div class="method-name" style="color:var(--cyan);">Water Capstone - 60% Lifesteal</div>
-            <div class="method-desc">Heal 60% of all water-spell damage dealt. Hit a 30 with ice barrage on 3 targets: heal 54 HP in one cast. +20% damage at full HP scales the healing further. Full Inferno kit now active.</div>
+            <div class="method-name" style="color:var(--green);">Minion (T8) &mdash; Absorb Zamorak Items</div>
+            <div class="method-desc">Absorb up to 5 Zamorak-type items (+2 max hit each, up to +10 total boost). Activate for 30-min sessions. Auto-loots drops &mdash; combine with AFK air mage for near-unattended bossing. Best DPS of T8 options.</div>
           </div>
         </div>
       </div>
@@ -3240,66 +3826,67 @@
 
   <!-- Priority summary -->
   <div class="card" style="margin-bottom:1.5rem;">
-    <h3 style="color:var(--purple);">Priority Order at a Glance</h3>
+    <h3 style="color:var(--purple);">Reset Strategy Summary</h3>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0.5rem;margin-top:0.5rem;">
       <div>
-        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent-glow);margin-bottom:0.3rem;">Ranged (do first)</div>
-        <ol style="font-size:0.82rem;color:var(--text);padding-left:1.1rem;line-height:1.9;">
-          <li>Central node</li>
-          <li>Regen stacker x2 (110% target)</li>
-          <li>Echo attacks</li>
-          <li>+30% ranged prayers</li>
-          <li>Bow speed (+1 tick)</li>
-          <li>Bow +15% min hit</li>
-          <li>Bow +15% max hit</li>
-          <li><strong style="color:var(--cyan);">Bow capstone</strong></li>
-        </ol>
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent-glow);margin-bottom:0.3rem;">Reset 1 &mdash; After Echo Amoxatl Kill</div>
+        <div style="font-size:0.82rem;color:var(--text);line-height:1.7;">
+          Wipe the early blind bag melee build.<br>
+          Go ranged: regen stacks -&gt; bow speed -&gt; echo -&gt; powered staff 1-tick -&gt; bow capstone.<br>
+          Goal: 3-tick BOFA + 1-tick staff for CG and content after.
+        </div>
       </div>
       <div>
-        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:0.3rem;">Melee (after bow done)</div>
-        <ol style="font-size:0.82rem;color:var(--text);padding-left:1.1rem;line-height:1.9;">
-          <li>Path to 1H branch (avoid Hally/Blind Bag)</li>
-          <li>1H &lt;1 kg speed node (3t &rarr; 2t dagger)</li>
-          <li>1H +40% bonus hit</li>
-          <li>2% spec restore per hit</li>
-          <li><strong style="color:var(--cyan);">1H capstone</strong></li>
-        </ol>
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:0.3rem;">Reset 2 &mdash; When SFQ + Devil's Element Available</div>
+        <div style="font-size:0.82rem;color:var(--text);line-height:1.7;">
+          Need 93 Slayer for Echo Smoke Devil (Kandarin).<br>
+          Respec into air mage: 3-tick air -&gt; prayer damage -&gt; prayer bonus max-hit -&gt; air regen restore -&gt; water heal backup.<br>
+          Keep echo attacks and regen nodes from previous build.
+        </div>
       </div>
       <div>
-        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:0.3rem;">Magic (if doing Inferno)</div>
-        <ol style="font-size:0.82rem;color:var(--text);padding-left:1.1rem;line-height:1.9;">
-          <li>Magic regen stacker</li>
-          <li>Ice barrage = water spell</li>
-          <li><strong style="color:var(--cyan);">Water capstone (60% lifesteal)</strong></li>
-        </ol>
-        <div style="font-size:0.72rem;color:var(--text-dim);margin-top:0.4rem;">Only invest once phases 1-2 are done. Skip entirely if not doing Inferno.</div>
+        <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:0.3rem;">Reset 3 &mdash; Optional Tune-Up</div>
+        <div style="font-size:0.82rem;color:var(--text);line-height:1.7;">
+          Fine-tune the air mage build once you know exactly what content you are doing.<br>
+          Options: add prayer pen for specific bosses, add extra accuracy nodes, or add thorns for tank content.
+        </div>
       </div>
     </div>
   </div>
 
   <!-- Key weapons -->
   <div class="card" style="margin-bottom:1.5rem;">
-    <h3 style="color:var(--gold);">Key Weapons for This Build</h3>
+    <h3 style="color:var(--gold);">Key Weapons by Phase</h3>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.5rem;margin-top:0.5rem;">
       <div class="method">
-        <div class="method-name">Bow of Faerdhinen / Crystal Bow</div>
-        <div class="method-req">Tirannwn - Crystal Gauntlet</div>
-        <div class="method-desc">Primary ranged weapon. Fastest bow available, hits hard on both ends with pacts. Best at Gauntlet, Zulrah, Colosseum.</div>
+        <div class="method-name">Rune Mace + 4 Addy Weapons</div>
+        <div class="method-req">Phase 1 &mdash; Varlamore shops</div>
+        <div class="method-desc">Cheap blind bag setup. Addy mace, scimitar, spear, warhammer + rune mace. All buyable in Varlamore. Good enough for Amoxatl and Moons at low stats.</div>
       </div>
       <div class="method">
-        <div class="method-name">Cerberus Dagger (Echo Weapon)</div>
-        <div class="method-req">Asgarnia - Cerberus drop</div>
-        <div class="method-desc">The 1H build's core weapon. Under 1 kg - goes to 2t with pact. Farm Cerberus early to unlock this.</div>
+        <div class="method-name">Crystal Bow -&gt; Bow of Faerdhinen</div>
+        <div class="method-req">Phase 2 &mdash; Tirannwn / Crystal Gauntlet</div>
+        <div class="method-desc">Crystal bow bridges the gap to BOFA. At 3-tick with bow speed node this is already strong for CG prep. BOFA is endgame ranged weapon. Pairs with crystal armor + crystal blessing.</div>
       </div>
       <div class="method">
-        <div class="method-name">Abyssal Whip</div>
-        <div class="method-req">Slayer - Abyssal Demons</div>
-        <div class="method-desc">Under 1 kg backup 1H weapon before Cerberus dagger. Gets all 1H pact benefits.</div>
+        <div class="method-name">Trident of the Swamps (1-tick)</div>
+        <div class="method-req">Phase 2 &mdash; Zulrah or CG drop</div>
+        <div class="method-desc">1-tick powered staff. Water rune regen = HP per tick. With crystal armor: strong mid-game mage weapon. Bridges gap to SFQ.</div>
       </div>
       <div class="method">
-        <div class="method-name">Ice Barrage</div>
-        <div class="method-req">94 Magic + Ancient Magicks</div>
-        <div class="method-desc">With water capstone: AoE freeze + 60% lifesteal per target. Only relevant for Inferno. Use water spells for single target too.</div>
+        <div class="method-name">Shadow Flame Quadrant + Devil's Element</div>
+        <div class="method-req">Phase 3 &mdash; Echo Smoke Devil (Kandarin, 93 Slayer)</div>
+        <div class="method-desc">SFQ auto-picks weakest element on every cast. Secondary projectile on standard spells (like twin-flame but stronger). Devil's Element offhand: +30% elemental weakness applied to any target. Endgame mage BiS combo.</div>
+      </div>
+      <div class="method">
+        <div class="method-name">Crystal Armor + Crystal Blessing</div>
+        <div class="method-req">Phase 3 &mdash; Tirannwn (CG seeds + Echo Hunllef)</div>
+        <div class="method-desc">Crystal Blessing from Echo Hunllef: applies crystal armor bonus to all powered staves. +2% magic damage per crystal piece worn, +20 magic attack per piece. Full crystal = ~+8% magic damage + significant accuracy on top of normal melee buffs.</div>
+      </div>
+      <div class="method">
+        <div class="method-name">Occult Necklace</div>
+        <div class="method-req">Phase 3 &mdash; Kandarin (93 Slayer: Smoke Devil)</div>
+        <div class="method-desc">+10% magic damage. BiS magic neck. Drops from Thermonuclear Smoke Devil or standard Smoke Devil. Same region as Echo Smoke Devil &mdash; farm both at once.</div>
       </div>
     </div>
   </div>
@@ -3552,6 +4139,8 @@
         <li><a href="https://oldschool.runescape.wiki/w/Demonic_Pacts_League/Areas" target="_blank" rel="noopener">League Areas Guide</a><span class="link-desc">Region details, bosses, and notable content per area</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Guide:Demonic_Pacts_League/Announcement_Theorycrafting" target="_blank" rel="noopener">Wiki Theorycrafting Guide</a><span class="link-desc">Community theorycrafting &mdash; routes, relic analysis, region planning</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Demonic_Pacts_League/Relics" target="_blank" rel="noopener">League Relics Guide</a><span class="link-desc">All relic tiers and passive bonuses</span></li>
+        <li><a href="https://oldschool.runescape.wiki/w/Guide:Leagues:_Demonic_pacts_starting_guide_by_Laef#Runelite_Plugin" target="_blank" rel="noopener">Laef's Wiki Guide (RuneLite Plugin)</a><span class="link-desc">Laef's starting guide on the wiki including RuneLite plugin setup section</span></li>
+        <li><a href="https://oldschool.runescape.wiki/w/User:Ignus_Teras/HunterRumorsLeagueCalc" target="_blank" rel="noopener">Hunter Rumors League Calc</a><span class="link-desc">Wiki calculator for Hunter Rumor task optimization in leagues</span></li>
         <li><a href="https://secure.runescape.com/m=hiscore_oldschool_seasonal/overall" target="_blank" rel="noopener">Official League Hiscores</a><span class="link-desc">Seasonal hiscores for Leagues 6</span></li>
         <li><a href="https://secure.runescape.com/m=hiscore_oldschool/overall" target="_blank" rel="noopener">Main Game Hiscores</a><span class="link-desc">Standard OSRS hiscores</span></li>
         <li><a href="https://oldschool.runescape.wiki/" target="_blank" rel="noopener">OSRS Wiki</a><span class="link-desc">The official Old School RuneScape wiki</span></li>
@@ -3563,22 +4152,47 @@
     <div class="card">
       <h3 style="color:var(--accent-glow);">League 6 Planners</h3>
       <ul class="link-list">
-        <li><a href="https://www.osrsleaguescountdown.io/tree" target="_blank" rel="noopener">Demonic Pacts Skill Tree Builder</a><span class="link-desc">Interactive pact tree planner - vibe coded in ~1 hour, surprisingly powerful. Also embedded in the Skill Tree tab.</span></li>
-        <li><a href="https://leaguesplanner.com/" target="_blank" rel="noopener">Gecko's League Planner</a><span class="link-desc">Zone + relic planner with color-coded skill coverage ratings. Shows which zones are "solved" for each training style.</span></li>
-        <li><a href="https://www.nerotox.dev/tools/osrs" target="_blank" rel="noopener">Nerotox League Planner</a><span class="link-desc">Combat achievement planner, collection log planner, route planner, relic planner, and time-to-complete estimates. Filter by your zones to see CA counts and clog accessibility.</span></li>
-        <li><a href="https://images2.imgbox.com/c6/af/tfE9..." target="_blank" rel="noopener">Yogy Bear's Regional Unlocks</a><span class="link-desc">Visual gear-by-region matrix showing which items are available in each zone, zone combos needed for BIS, and confirmed league tasks.</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree" target="_blank" rel="noopener">Demonic Pacts Skill Tree Builder</a><span class="link-desc">Interactive pact tree planner. Also embedded in the Skill Tree tab.</span></li>
+        <li><a href="https://leaguesplanner.com/" target="_blank" rel="noopener">Gecko's League Planner</a><span class="link-desc">Zone + relic planner with color-coded skill coverage ratings.</span></li>
+        <li><a href="https://www.nerotox.dev/tools/osrs" target="_blank" rel="noopener">Nerotox League Planner</a><span class="link-desc">CA planner, clog planner, route planner, relic planner, time-to-complete estimates.</span></li>
+        <li><a href="https://suity.pages.dev/" target="_blank" rel="noopener">Suity's League Tools</a><span class="link-desc">Community league planning tools</span></li>
+        <li><a href="https://leagues-tasks.fly.dev/" target="_blank" rel="noopener">Leagues Task Tracker</a><span class="link-desc">Track completed league tasks and plan remaining ones</span></li>
+        <li><a href="https://tasktracker.sjkd.dev/" target="_blank" rel="noopener">Task Tracker (SJKD)</a><span class="link-desc">Alternative leagues task tracker</span></li>
+        <li><a href="https://syrifgit.github.io/OSRSRouteHub/" target="_blank" rel="noopener">OSRS Route Hub</a><span class="link-desc">Community route aggregator &mdash; browse and share league routes</span></li>
+        <li><a href="https://images2.imgbox.com/c6/af/tfE9..." target="_blank" rel="noopener">Yogy Bear's Regional Unlocks</a><span class="link-desc">Visual gear-by-region matrix showing BiS per zone combo.</span></li>
+      </ul>
+    </div>
+
+    <!-- My Pact Builds -->
+    <div class="card">
+      <h3 style="color:var(--gold);">My Pact Tree Builds</h3>
+      <ul class="link-list">
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=1BxEgAUECAFBAAAAAQAAAAAA&name=3tick%20bofa%20%2B%20charged%20(midgame)" target="_blank" rel="noopener">3-tick BOFA + Powered Staff (Midgame)</a><span class="link-desc">Phase 1-2 midgame tree: 3-tick ranged + 1-tick powered staff pact nodes</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=1D1EkAUkSGVNAQGDYwACAAQA&name=3tick%20bofa%20%2B%20charged%20(midgame)%20%2B%20throns" target="_blank" rel="noopener">3-tick BOFA + Staff + Thorns (Midgame)</a><span class="link-desc">Phase 1-3 midgame tree: adds thorns/whip branch for all-around pre-endgame</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=1D5kgCSMCAFAACAQAAAABAAA&name=Mid%20Game%20Mage%2FRange%2FMelee" target="_blank" rel="noopener">Mid Game Mage / Range / Melee</a><span class="link-desc">General midgame multi-style pact tree</span></li>
+        <li><a href="https://tools.runescape.wiki/demonic-pacts/?n=1-10-100-101-107-108-109-11-112-113-114-122-133-135-136-139-166-44-45-46-53-55-56-57-58-59-6-60-67-68-7-8-87-9-92-93-94-96-97-99" target="_blank" rel="noopener">H<sub>2</sub>O Regen Endgame Tree</a><span class="link-desc">Full endgame pact tree: Water Surge overheal + Wind Surge prayer scaling + Shadowflame</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=10xkAzyMDAPAxDCY8AIABAAA&name=37%20pts%20Full%20Air%2FWater" target="_blank" rel="noopener">37pt Full Air/Water (KTZ)</a><span class="link-desc">KTZ meta build &mdash; same combat endgame as H2O Regen, 37 points</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=1i9kMCCMTOgMADGZAAICBAAA&name=34%20pts%20Air%2FWater%2FMelee" target="_blank" rel="noopener">34pt Air/Water/Melee (KTZ alt)</a><span class="link-desc">KTZ alt build adding melee branch for CoX and Sol Heredit farming</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=10xEAwGMCACAwACE-AAIAAAA&name=25%20pts%20Echo%20CG%2FDemonics%20Refund" target="_blank" rel="noopener">25pt Echo CG/Demonics Grind</a><span class="link-desc">KTZ early-game tree for CG + Demonics grind &mdash; refund after</span></li>
+        <li><a href="https://www.osrsleaguescountdown.io/tree?share=1wxEAACMCACAwAAAEAAAAAAA&name=25%20pts%20Echo%20CG%2FDemonics%20Refund" target="_blank" rel="noopener">14pt Starting Tree (KTZ)</a><span class="link-desc">KTZ starting pact tree</span></li>
+        <li><a href="https://dps.osrs.wiki?id=KruksGrandFossilised" target="_blank" rel="noopener">DPS Calculator (Kruk's Grand Fossilised)</a><span class="link-desc">DPS calc pre-loaded for the KTZ build &mdash; fiddle with items to compare setups</span></li>
       </ul>
     </div>
 
     <!-- Tools & Calculators -->
     <div class="card">
-      <h3 style="color:var(--gold);">Tools & Calculators</h3>
+      <h3 style="color:var(--gold);">Tools, Sheets & Docs</h3>
       <ul class="link-list">
+        <li><a href="https://docs.google.com/spreadsheets/d/1ZTeBIYcc9PuptGTmrG95kw4DG4v1XwKMUPMfXHReU-A/edit?gid=691631391#gid=691631391" target="_blank" rel="noopener">League Spreadsheet (Tab 1)</a><span class="link-desc">Community league planning spreadsheet</span></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/1ZTeBIYcc9PuptGTmrG95kw4DG4v1XwKMUPMfXHReU-A/edit?gid=1283223685#gid=1283223685" target="_blank" rel="noopener">League Spreadsheet (Tab 2)</a><span class="link-desc">Second tab of the same spreadsheet</span></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/16axVm_VEHLDqNpitq_U6o3KDtxAdwPkrY6DL2qLw02o/edit?gid=1490531128#gid=1490531128" target="_blank" rel="noopener">League Spreadsheet (Alt)</a><span class="link-desc">Separate community planning spreadsheet</span></li>
+        <li><a href="https://docs.google.com/document/d/1T7CGag8n4-hJRsYhG-hqvWx0FvS3IkJnNCPobbfhpfk/edit?tab=t.0#heading=h.43v91t64q2s" target="_blank" rel="noopener">League Build Guide (Google Doc)</a><span class="link-desc">Community build guide document</span></li>
+        <li><a href="https://drive.google.com/drive/u/0/folders/1bKoRC-hHoTB1EBLVAW7W0pFnAEIFcnYl" target="_blank" rel="noopener">Resources Drive Folder</a><span class="link-desc">Google Drive folder with league resources</span></li>
+        <li><a href="https://pastebin.com/Y38FUYRe" target="_blank" rel="noopener">Pastebin Resource</a><span class="link-desc">Saved league data / config paste</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/RuneScape:WikiSync" target="_blank" rel="noopener">WikiSync Plugin Info</a><span class="link-desc">How to set up WikiSync in RuneLite to sync your stats</span></li>
-        <li><a href="https://runelite.net/" target="_blank" rel="noopener">RuneLite Client</a><span class="link-desc">The most popular OSRS client - required for WikiSync</span></li>
+        <li><a href="https://runelite.net/" target="_blank" rel="noopener">RuneLite Client</a><span class="link-desc">The most popular OSRS client</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Calculator" target="_blank" rel="noopener">OSRS Wiki Calculators</a><span class="link-desc">XP calculators, profit calculators, drop rate tools</span></li>
         <li><a href="https://oldschool.tools/" target="_blank" rel="noopener">OSRS Tools</a><span class="link-desc">Gear setups, DPS calculator, and other planning tools</span></li>
-        <li><a href="https://oldschool.runescape.wiki/w/Optimal_quest_guide" target="_blank" rel="noopener">Optimal Quest Guide</a><span class="link-desc">Efficient quest order for the main game</span></li>
         <li><a href="https://mejrs.github.io/osrs" target="_blank" rel="noopener">OSRS Interactive Map</a><span class="link-desc">Zoomable world map with search</span></li>
       </ul>
     </div>
@@ -3589,9 +4203,11 @@
       <ul class="link-list">
         <li><a href="https://www.reddit.com/r/2007scape/" target="_blank" rel="noopener">r/2007scape</a><span class="link-desc">Main OSRS subreddit &mdash; news, guides, memes, discussion</span></li>
         <li><a href="https://www.reddit.com/r/2007scape/search?q=leagues+6&restrict_sr=on&sort=new" target="_blank" rel="noopener">r/2007scape Leagues Posts</a><span class="link-desc">Latest Leagues 6 posts on the subreddit</span></li>
+        <li><a href="https://www.reddit.com/r/2007scape/comments/1sgrzal/tasks_tracker_plugin_ready_for_leagues_6_demonic/" target="_blank" rel="noopener">Tasks Tracker Plugin Announcement</a><span class="link-desc">Reddit thread announcing the leagues task tracker RuneLite plugin</span></li>
+        <li><a href="https://discord.com/channels/636001942279159830/1486326345523921006" target="_blank" rel="noopener">OSRS Discord &mdash; Leagues Channel 1</a><span class="link-desc">Direct link to leagues channel in OSRS official Discord</span></li>
+        <li><a href="https://discord.com/channels/636001942279159830/1479607279568421025" target="_blank" rel="noopener">OSRS Discord &mdash; Leagues Channel 2</a><span class="link-desc">Direct link to leagues channel in OSRS official Discord</span></li>
+        <li><a href="https://discord.com/channels/636001942279159830/1485644203450175548" target="_blank" rel="noopener">OSRS Discord &mdash; Leagues Channel 3</a><span class="link-desc">Direct link to leagues channel in OSRS official Discord</span></li>
         <li><a href="https://discord.gg/osrs" target="_blank" rel="noopener">OSRS Official Discord</a><span class="link-desc">Official Old School RuneScape Discord server</span></li>
-        <li><a href="https://discord.gg/leagues" target="_blank" rel="noopener">OSRS Leagues Discord</a><span class="link-desc">Community Discord dedicated to Leagues content</span></li>
-        <li><a href="https://discord.gg/runelite" target="_blank" rel="noopener">RuneLite Discord</a><span class="link-desc">RuneLite client support and plugin discussion</span></li>
         <li><a href="https://twitter.com/OldSchoolRS" target="_blank" rel="noopener">@OldSchoolRS on X/Twitter</a><span class="link-desc">Official OSRS announcements and updates</span></li>
       </ul>
     </div>
@@ -3600,7 +4216,12 @@
     <div class="card">
       <h3 style="color:var(--accent-glow);">Guides & Content Creators</h3>
       <ul class="link-list">
-        <li><a href="https://youtu.be/ektmW3WKwFA" target="_blank" rel="noopener">Varlamore Skills Breakdown (Video)</a><span class="link-desc">The source video for this guide &mdash; every skill in the starting region</span></li>
+        <li><a href="https://www.youtube.com/watch?v=ektmW3WKwFA" target="_blank" rel="noopener">Varlamore Skills Breakdown (Video)</a><span class="link-desc">Every skill in the starting region &mdash; source for early route planning</span></li>
+        <li><a href="https://www.youtube.com/watch?v=tFD_CObGH2E" target="_blank" rel="noopener">Leagues 6 Guide Video</a><span class="link-desc">YouTube guide for Demonic Pacts League</span></li>
+        <li><a href="https://www.reddit.com/r/2007scape/comments/1sg1wpw/demonic_pacts_starting_guide_by_laef/" target="_blank" rel="noopener">Laef's Starter Guide (Reddit)</a><span class="link-desc">Laef's comprehensive starting guide post on r/2007scape</span></li>
+        <li><a href="https://www.reddit.com/r/2007scape/comments/1sk7fym/leagues_6_laefs_starter_route_infographic/" target="_blank" rel="noopener">Laef's Starter Route Infographic</a><span class="link-desc">Visual infographic of Laef's early route for Leagues 6</span></li>
+        <li><a href="https://www.reddit.com/r/2007scape/comments/1sl9xny/final_h%E2%82%82o_regen_build_to_stay_hydrated_this/" target="_blank" rel="noopener">H<sub>2</sub>O Regen Build (Reddit)</a><span class="link-desc">Source post for the full endgame H2O Regen build &mdash; Water/Wind Surge + Shadowflame</span></li>
+        <li><a href="https://oldschool.runescape.wiki/w/Guide:Interplanetary_KTZ_Dragon_%2B_Max_Cape_Push_3-4_Weeks_Build" target="_blank" rel="noopener">Interplanetary KTZ Dragon + Max Cape Build (Wiki)</a><span class="link-desc">37pt Full Air/Water meta build guide &mdash; same combat endgame as H2O Regen. Different skilling relics (Barbarian/Woodsman vs EH/Hotfoot). AFK-focused, 3-4 week Dragon push.</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Varlamore" target="_blank" rel="noopener">Varlamore Wiki Page</a><span class="link-desc">Full wiki coverage of the Varlamore region</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Cam_Torum" target="_blank" rel="noopener">Cam Torum Wiki</a><span class="link-desc">Underground area &mdash; mining, bone shards, Moons of Peril</span></li>
         <li><a href="https://oldschool.runescape.wiki/w/Fortis_Colosseum" target="_blank" rel="noopener">Fortis Colosseum Wiki</a><span class="link-desc">Colosseum guide for Sunfire Splinters and Dizana's Quiver</span></li>
@@ -4064,7 +4685,7 @@ const TASKS_DATASET = 'raging_echoes'; // update to 'demonic_pacts' when DPL tas
 const RELIC_TIERS = [
   { tier: 1, points: 0,      label: 'Tier 1 — 5x XP' },
   { tier: 2, points: 750,    label: 'Tier 2 — 8x XP' },
-  { tier: 3, points: 1500,   label: 'Tier 3 — Evil Eye' },
+  { tier: 3, points: 1500,   label: 'Tier 3 — Map of Alacrity' },
   { tier: 4, points: 2500,   label: 'Tier 4 — 5x Drops' },
   { tier: 5, points: 5000,   label: 'Tier 5 — 12x XP' },
   { tier: 6, points: 8000,   label: 'Tier 6 — Culling Spree' },
@@ -6659,722 +7280,6 @@ renderAll();
 // ──────────────────────────────────────────────
 const CR_STORAGE_KEY = 'cr_routes_v1';
 
-// Figment's route - seeded entry, always shown first
-const FIGMENT_ROUTE_STEPS = [
-  { step: "Open the Leagues Menu", isTask: true, pts: 10, notes: "" },
-  { step: "Complete the Leagues Tutorial", isTask: true, pts: 10, notes: "" },
-  { step: "TELE: Civitas (Yama Portal)", isTask: false, pts: 0, notes: "" },
-  { step: "EQUIP: Dramen, Shield, Arrows", isTask: false, pts: 0, notes: "" },
-  { step: "Pickpocket Citizens until 5 Thieving", isTask: false, pts: 0, notes: "DO NOT OPEN POUCHES! Eat Bread/Shrimp" },
-  { step: "Pickpocket a Citizen", isTask: true, pts: 10, notes: "10 pickpockets" },
-  { step: "First Level Up", isTask: true, pts: 10, notes: "" },
-  { step: "First Level 5", isTask: true, pts: 10, notes: "" },
-  { step: "Steal from Cake Stalls (5-20 Thieving)", isTask: false, pts: 0, notes: "51 steals, keep 4 Cake" },
-  { step: "First Level 10", isTask: true, pts: 10, notes: "" },
-  { step: "Steal a Chocolate Slice", isTask: true, pts: 10, notes: "" },
-  { step: "First Level 20", isTask: true, pts: 10, notes: "" },
-  { step: "Steal from Silk Stalls (20-33 Thieving)", isTask: false, pts: 0, notes: "126 steals, keep 9 Silk" },
-  { step: "Steal some Silk", isTask: true, pts: 10, notes: "" },
-  { step: "First Level 30", isTask: true, pts: 30, notes: "" },
-  { step: "Pickpocket Citizens until 34 Thieving", isTask: false, pts: 0, notes: "18 pickpockets for 28 total pouches" },
-  { step: "Open 28 Coin Pouches at Once", isTask: true, pts: 30, notes: "+84gp" },
-  { step: "General Store: SELL bronze axe/dagger/sword/pot/bucket/all silk/cake. BUY knife", isTask: false, pts: 0, notes: "" },
-  { step: "Food Store: BUY banana (eat), raw beef, 14x pineapple. Bar: BUY stew. PICK iron axe (upstairs)", isTask: false, pts: 0, notes: "" },
-  { step: "Buy Banana / Pineapple from Food Store", isTask: true, pts: 10, notes: "Assume 30gp total" },
-  { step: "Double cook beef to burn it, then drop", isTask: true, pts: 10, notes: "At the range north of food store" },
-  { step: "Charter: BUY pineapple", isTask: true, pts: 10, notes: "North-east of town" },
-  { step: "Bank: DEPO all pineapples/small net/all runes. EQUIP coins only. BUY shears/chisel/hammer/glassblowing pipe/jewelry moulds", isTask: false, pts: 0, notes: "No tiara/bolts" },
-  { step: "Drink from Bird Bath south-west of town", isTask: true, pts: 10, notes: "" },
-  { step: "Pet Xolo", isTask: true, pts: 10, notes: "" },
-  { step: "Kill 5 rabbits while chopping trees (15 WC/FM). TURN OFF BANK HARVEST!", isTask: true, pts: 30, notes: "Use iron axe as weapon. Bury bones, chop logs, burn logs all complete during this." },
-  { step: "Bury Bones", isTask: true, pts: 10, notes: "(completes during rabbit/tree step)" },
-  { step: "Chop some Logs", isTask: true, pts: 10, notes: "(completes during rabbit/tree step)" },
-  { step: "Burn some normal logs (stop at 15, then fletch shafts)", isTask: true, pts: 10, notes: "" },
-  { step: "Reach 100 Total Level", isTask: true, pts: 30, notes: "" },
-  { step: "Fletch some Arrowshafts (keep shafts)", isTask: true, pts: 10, notes: "" },
-  { step: "Pet Renu (north-west at Quetzal)", isTask: true, pts: 10, notes: "" },
-  { step: "Visit Death's Domain (west)", isTask: true, pts: 10, notes: "" },
-  { step: "Give Oli a Stew. BUY red cape & equip it (2gp vs 32gp)", isTask: true, pts: 10, notes: "" },
-  { step: "Bank: DEPO pipe/hammer/chisel/all moulds/shafts. WITH: all runes, all pineapples, shears", isTask: false, pts: 0, notes: "" },
-  { step: "Kill a buffalo west of Civitas (use all runes)", isTask: true, pts: 10, notes: ">5 casts left? Kill a guard too" },
-  { step: "Reach Combat level 10", isTask: true, pts: 10, notes: "" },
-  { step: "Cry in a Wheatfield (and pick one) north of buffalo area", isTask: true, pts: 10, notes: "" },
-  { step: "Farming Shop: BUY 1 compost, rake", isTask: false, pts: 0, notes: "" },
-  { step: "Fill Compost Bin with pineapples", isTask: false, pts: 0, notes: "" },
-  { step: "Rake 1 weed for task (drop it), store rake", isTask: true, pts: 10, notes: "" },
-  { step: "Compost a patch for farming level (need the bucket)", isTask: false, pts: 0, notes: "" },
-  { step: "Milk the Dairy Buffalo", isTask: true, pts: 10, notes: "" },
-  { step: "Shear an Alpaca", isTask: true, pts: 10, notes: "" },
-  { step: "Pick Sweetcorn on way to Windmill (drop it)", isTask: true, pts: 10, notes: "" },
-  { step: "Windmill: PICK pot (top floor). Make a Pot of Flour", isTask: true, pts: 30, notes: "Inv: Gp, Knife, Tinder, Iron Axe, Milk, Flour, Bow, Shears, Wool, Pick" },
-  { step: "Complete A Ribbiting Tale quest", isTask: true, pts: 80, notes: "Ribbit! Points may differ this league." },
-  { step: "Hunter Guild: PICK 5 Eclipse Reds (hop if contested, ~15s respawn)", isTask: false, pts: 0, notes: "" },
-  { step: "Mine 1 copper ore (bank all OFF, drop 1)", isTask: true, pts: 10, notes: "EH gives double - mining once = 2 ore" },
-  { step: "Mine 3 tin ore, drop 5 of them", isTask: true, pts: 10, notes: "" },
-  { step: "TELE: Mixology (Minigame). Investigate Metzlan on top floor", isTask: true, pts: 30, notes: "" },
-  { step: "West to Grape Foreman: fill the barrel (shiny spots in patches)", isTask: true, pts: 30, notes: "" },
-  { step: "SELL Eclipse Reds in the Winery (+3500gp)", isTask: false, pts: 0, notes: "" },
-  { step: "Mistrock: BUY steel pickaxe, SELL bronze pickaxe", isTask: false, pts: 0, notes: "" },
-  { step: "TELE: Tal Teklan (Quetzal bird)", isTask: true, pts: 10, notes: "" },
-  { step: "Smelt a Bronze Bar (north-west)", isTask: true, pts: 10, notes: "" },
-  { step: "BUY orange dye, dye cape & equip it", isTask: true, pts: 10, notes: "" },
-  { step: "TELE: Auburnvale (Quetzal bird)", isTask: false, pts: 0, notes: "" },
-  { step: "Bank: DEPO flour/grapes/pick/shears/milk/bow/bronze bar. WITH: nothing (axe/tinder/gp/knife/wool)", isTask: false, pts: 0, notes: "" },
-  { step: "BUY air staff & equip it", isTask: true, pts: 10, notes: "" },
-  { step: "BUY steel axe & addy axe. SELL iron axe", isTask: false, pts: 0, notes: "" },
-  { step: "Chop Dead Tree south of axe shop: 60 total logs, turn all into shafts", isTask: false, pts: 0, notes: "" },
-  { step: "Chop logs with steel axe", isTask: true, pts: 10, notes: "" },
-  { step: "Fletch 1000 Arrow Shafts", isTask: true, pts: 30, notes: "" },
-  { step: "SELL steel axe back to axe shop (+110gp)", isTask: false, pts: 0, notes: "" },
-  { step: "Sawmill: Make a plank (-100gp)", isTask: true, pts: 10, notes: "" },
-  { step: "General Store: BUY torch & light it, drop it", isTask: true, pts: 10, notes: "" },
-  { step: "Chop 5 oak logs", isTask: false, pts: 0, notes: "" },
-  { step: "Make a Shortbow (make 4 total)", isTask: true, pts: 10, notes: "" },
-  { step: "Do Vale Totems Miniquest (don't rummage yet). Chop 6 more oak logs while waiting.", isTask: false, pts: 0, notes: "" },
-  { step: "Do another oak Vale Totem (don't rummage yet)", isTask: false, pts: 0, notes: "" },
-  { step: "Chop and burn 42 oak logs to reach 40 WC and 30 FM", isTask: true, pts: 10, notes: "Inv: Gp, Knife, Tinder, Addy Axe, Wool, Offerings, Dramen staff, Plank" },
-  { step: "Achieve your first Level 40", isTask: true, pts: 30, notes: "~740 pts total. ROUTE WIP - more steps incoming." },
-];
-
-// ── CSV parser (handles quoted fields) ──
-function crParseCsv(text) {
-  const rows = [];
-  const lines = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim().split('\n');
-  for (const line of lines) {
-    const cols = [];
-    let cur = '', inQ = false;
-    for (let i = 0; i < line.length; i++) {
-      const c = line[i];
-      if (c === '"') { inQ = !inQ; continue; }
-      if (c === ',' && !inQ) { cols.push(cur); cur = ''; continue; }
-      cur += c;
-    }
-    cols.push(cur);
-    rows.push(cols.map(s => s.trim()));
-  }
-  return rows;
-}
-
-// ── localStorage helpers ──
-function crLoad() {
-  try { return JSON.parse(localStorage.getItem(CR_STORAGE_KEY) || '[]'); }
-  catch(e) { return []; }
-}
-function crSave(routes) {
-  localStorage.setItem(CR_STORAGE_KEY, JSON.stringify(routes));
-}
-
-// ── Render Figment's seeded card (structured) ──
-function crFigmentCard() {
-  let runPts = 0;
-  const rows = FIGMENT_ROUTE_STEPS.map((r, i) => {
-    runPts += r.pts;
-    const bg = r.isTask ? '' : 'background:rgba(0,0,0,0.2);';
-    const badge = r.isTask ? '<span style="color:var(--green);font-weight:600;">Task</span>' : '<span style="color:var(--text-dim);">-</span>';
-    const pts  = r.isTask ? `<span style="color:var(--gold);">+${r.pts}</span><br><span style="font-size:0.7rem;color:var(--text-dim);">${runPts}</span>` : '<span style="color:var(--text-dim);">-</span>';
-    const note = r.notes ? `<span style="color:var(--text-dim);">${r.notes}</span>` : '';
-    return `<tr style="${bg}border-bottom:1px solid #2a2a2a;">
-      <td style="padding:0.35rem 0.5rem;color:var(--text-dim);">${i+1}</td>
-      <td style="padding:0.35rem 0.5rem;">${r.step}</td>
-      <td style="padding:0.35rem 0.5rem;text-align:center;">${badge}</td>
-      <td style="padding:0.35rem 0.5rem;text-align:right;white-space:nowrap;">${pts}</td>
-      <td style="padding:0.35rem 0.5rem;">${note}</td>
-    </tr>`;
-  }).join('');
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Figment's Early Game Route</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">by <strong style="color:var(--text);">figmentosrs</strong> &mdash; <span style="color:var(--orange);">WIP, still being built</span></div>
-      </div>
-      <a href="https://docs.google.com/spreadsheets/d/1dwPZpQ5IpZltnRCzuQeHeUSZWDTnq274sVaLdEkDRPA/edit?usp=sharing" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Open Spreadsheet &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.8rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      Starts in Civitas (Yama Portal). Thieving early for pouches/GP, then WC/FM/Crafting/Combat. Draft ends at ~740 pts / Level 40 milestone.
-    </div>
-    <div style="overflow-x:auto;">
-      <table style="width:100%;border-collapse:collapse;font-size:0.78rem;">
-        <thead><tr style="background:var(--bg-dark);color:var(--text-dim);text-align:left;">
-          <th style="padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);width:2rem;">#</th>
-          <th style="padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);">Action</th>
-          <th style="padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);white-space:nowrap;">Task?</th>
-          <th style="padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);white-space:nowrap;">Pts</th>
-          <th style="padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);">Notes</th>
-        </tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-    </div>
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Snapshot: 2026-04-06 &mdash; route incomplete, more steps incoming</div>
-  </div>`;
-}
-
-// ── Render Echo Boss Overview builds card ──
-function crEchoBossBuildsCard() {
-  const builds = [
-    {
-      name: "King's Barrage Healing Ranger",
-      style: 'Ranged',
-      styleColor: 'var(--green)',
-      region: 'Desert + Wilderness + Asgarnia',
-      summary: "King's Barrage fires 2 bolts: one standard ranged hit, one enchanted ice bolt that always freezes for 14.4s (toggleable). The ice half counts as a water/ice spell so water-viability packs return 60% of that half's damage as HP, netting 30% of total damage healed. Drago Blowpipe or chins for non-KBD scenarios.",
-      mechanics: [
-        "King's Barrage: 2 bolts per shot — ranged + ice spell. Ice freeze applies regardless of accuracy (14.4s)",
-        'Water/ice viability = 60% of ice half healed back = ~30% of total damage as HP',
-        'Overheal to 188 HP via 3 overheal pacts',
-        'Double accuracy roll on crossbow hits + pact accuracy = near 100% accuracy',
-        '40% echo proc rate (20% base + 25% ammo-regen bonus)',
-        'Swap to Drago Blowpipe for single-target slayer (also double accuracy roll)',
-        'Swap to chins for multi-combat (each chin counts as 2 thrown weapons)',
-        '80% of melee strength added as range strength bonus via pact',
-      ],
-      notes: "Gear: Void Knight (technically higher max hit) or Masori Fortified (tankier — better for Inferno). Dead Eye relic (skip Rigour). Spec regen from melee hits means blowpipe/dagger offhand spec options. Very flexible build — single target, multi-combat, and freeze lockdown all from one setup.",
-      wip: false,
-    },
-    {
-      name: 'Spellblade Execute',
-      style: 'Melee / Hybrid',
-      styleColor: 'var(--accent-glow)',
-      region: 'Kandarin + Morytania + Asgarnia',
-      summary: "Fang of the Hound at 2-tick rate (under 1 kg = faster + 40% bonus hit). Spec is an instant fire spell hit scaling with devil's element and magic strength. Heavy Ballista is the execute weapon. 1-tick powered staff (Lithic Scepter or Sang Staff) provides healing when needed.",
-      mechanics: [
-        'Fang at 2-tick: under 1 kg, +40% bonus hit on every swing, spec energy restores 2% per melee hit',
-        "Fang spec: instant fire elemental hit — scales with devil's element (+30% weakness) and magic strength",
-        '20% chance to not consume spec energy — chain specs more often',
-        'Fire spells burn 6% max HP to add +12 to fang spec max hit (counts as a fire spell effect)',
-        'Execute: Heavy Ballista spec (~140-160 max hit, always rolls accuracy, 180%+ accuracy)',
-        '1-tick staff: water rune regen = +1 HP/tick for sustain; Sang Staff also works',
-        'Blood Fury passive heal compensates for fire spell HP drain',
-        "Devil's Element offhand for fire scaling and prayer bonus",
-      ],
-      notes: 'Gear: Void armor base. Simple switches: necklace + helmet for mage, ballista + quiver for execute. Optional 4-way: dagger + ballista + staff + anguish for max DPS. Spec-heavy loop: dagger until KO range, then ballista execute. Kills anything that survives fire spec drain.',
-      wip: false,
-    },
-    {
-      name: 'AFK Thorn Dinhs',
-      style: 'Melee / Tank',
-      styleColor: 'var(--text-dim)',
-      region: 'Kandarin + Tirannwn or Asgarnia',
-      summary: "Dinhs Bulwark as main hand (counts as both shield and 2H melee, enabling blind bag with godswords). Attack at 2-tile distance. Thorns + recoil + echo boots combined deal 60+ damage per hit taken. 11.4% full-damage reflect. Designed to fully AFK the Inferno and Colosseum — Mod Husky confirmed AFKing wave 11 hands-off.",
-      mechanics: [
-        'Dinhs Bulwark: shield + 2H melee — enables thorns AND blind bag godsword swaps',
-        '2-tile distance melee: +6 minimum hit from distance node; overhealed +5 min = 11 min hit',
-        'Thorns: 3 base + 19 (1% of ~1900 total defense) = 22 thorns on any hit taken',
-        'Recoil: 1 + 19 = 20 damage if hit for 1+',
-        'Echo boots: 20 damage on close-range hits',
-        'Total recoil potential per hit: up to 62 damage reflected',
-        '11.4% chance to fully reflect all damage (99+15 defense = 114 defense level)',
-        'Max HP ~159 (2 overheal nodes); overheal state maintained via pack healing',
-        '20% ranged echo chance on attacks; thorns hit counts as melee swing for 2% spec regen',
-      ],
-      notes: "Torva or Oath plate for gear. Fury > Torture here (pact gives str from prayer bonus). Ring of suffering + echo boots charged. Blind bag godswords (5 god swords = 5 unique weapons). Zero eating required at most content. Mod Husky tested: wave 11 Coliseum fully AFK, reached 5 Jads without eating. Heal-on-zero: when enemies hit 0, gain 2 HP + 2 prayer — designed to proc constantly.",
-      wip: false,
-    },
-  ];
-
-  const buildsHtml = builds.map(b => `
-    <div style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:0.7rem;">
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;padding:0.55rem 0.85rem;background:var(--bg-dark);">
-        <div style="display:flex;align-items:center;gap:0.6rem;">
-          <span style="background:${b.styleColor};color:#fff;padding:0.15rem 0.5rem;border-radius:8px;font-size:0.7rem;font-weight:700;">${b.style}</span>
-          <span style="font-weight:600;color:var(--text);font-size:0.9rem;">${b.name}</span>
-        </div>
-        <span style="font-size:0.75rem;color:var(--gold);">${b.region}</span>
-      </div>
-      <div style="padding:0.5rem 0.85rem 0.6rem;">
-        <div style="font-size:0.82rem;color:var(--text-dim);margin-bottom:0.5rem;font-style:italic;">${b.summary}</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;">
-          <div>
-            <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--cyan);margin-bottom:0.3rem;">Key Mechanics</div>
-            ${b.mechanics.map(m => `<div style="display:flex;gap:0.4rem;font-size:0.79rem;padding:0.18rem 0;border-bottom:1px solid #1a1a1a;"><span style="color:var(--green);flex-shrink:0;">+</span><span>${m}</span></div>`).join('')}
-          </div>
-          <div style="padding:0.5rem 0.7rem;background:var(--bg-dark);border-radius:4px;font-size:0.79rem;color:var(--text-dim);line-height:1.55;">
-            <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--gold);margin-bottom:0.3rem;">Notes</div>
-            ${b.notes}
-          </div>
-        </div>
-      </div>
-    </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Echo Boss Overview &mdash; 3 Builds</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">from <strong style="color:var(--text);">Echo Boss &amp; Build Theory Stream</strong> &mdash; <span style="color:var(--green);">pre-launch theorycrafting</span></div>
-      </div>
-      <a href="https://www.youtube.com/watch?v=pR_ZHJrcWU8" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Watch Video &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      Three builds distinct from existing guide entries. Water Tank Thorns and Air Prayer Mage covered separately above.
-    </div>
-    ${buildsHtml}
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Source: YouTube &mdash; Transcript extracted 2026-04-11</div>
-  </div>`;
-}
-
-// ── MY BUILD: Crystal Blessing Air/Smoke Mage ──
-function crMyBuildCard() {
-  const relics = [
-    { tier: 1, name: 'Endless Harvest',  color: 'var(--green)',       note: 'Double resource drops. Farming supplies, herbs, logs — never a bottleneck.' },
-    { tier: 2, name: 'Hotfoot',          color: 'var(--cyan)',         note: 'Movement QoL. Fast task chaining, region hopping, echo boss resets.' },
-    { tier: 3, name: 'Evil Eye',         color: 'var(--purple)',       note: 'Teleport to any boss entrance. Core for echo boss runs. Ignore TP restrictions.' },
-    { tier: 4, name: 'Transmutation',    color: 'var(--orange)',       note: 'Solves Prayer (bones -> superior dragon bones), GP (alch), Runecraft (essence). Kandarin herb patches cover supplies without a farming relic.' },
-    { tier: 5, name: 'Larcenist',        color: 'var(--gold)',         note: '10x thieving loot, 100% success. Elf pickpocket (85 Thief, Tirannwn) = crystal shards for armour seeds. Fast point engine.' },
-    { tier: 6, name: 'Grimoire',         color: 'var(--purple)',       note: 'KEY PICK. No Desert = no ancient spellbook without this. Gives ice barrage (multi slayer), smoke spells (DPS), blood spells (sustain). Shadow Flame Quadrant autocasts all spellbooks — Grimoire is the unlock that makes it work.' },
-    { tier: 7, name: 'Flow State',       color: 'var(--green)',        note: '2-tick all gathering + skilling. 16x XP. Endgame grinds become trivial.' },
-    { tier: 8, name: 'Flask of Fervour', color: 'var(--accent-glow)', note: 'Emergency HP/Prayer/spec restore + 60% Prayer level as typeless damage. 3-min CD. Safety net for Inferno/Colosseum pushes.' },
-  ];
-
-  const phases = [
-    {
-      label: 'Phase 1 — Early League',
-      pts: '0 - 2,000 pts',
-      color: 'var(--green)',
-      steps: [
-        'Start Varlamore. Dragon Nest (east of Talaclon) for magic training — dragons are water-weak, synergises with future water spell packs. Gemstone crabs for AFK melee XP.',
-        'Unlock Echo Amoxliatl early (Heart of Darkness quest, Tapoic dungeon, bring demonbane). Infernal Techatl = best early melee weapon, also triggers blind bag.',
-        'Hueycoatl at 65 Magic for Dragon Hunter Wand. This autocasts standard AND ancients — your mage weapon until Shadow Flame Quadrant.',
-        'Moons of Peril: Blue Moon armor is your early mage armor (no Ancestral in your regions). Target full Blue Moon set.',
-        'Unlock Tirannwn second. Do CG early at low combat — 1-tick powered staff makes it doable. Target crystal armor seeds and Echo Hunllef for Crystal Blessing.',
-      ]
-    },
-    {
-      label: 'Phase 2 — Mid League',
-      pts: '2,000 - 8,000 pts',
-      color: 'var(--orange)',
-      steps: [
-        'Evil Eye at T3. Boss teleports unlock — echo runs become efficient.',
-        'Unlock Kandarin. Immediate priority: Occult Necklace from Smoke Devil task (mandatory +10% magic damage). Piety prayer. Trident from ~50 Kraken KC.',
-        'Transmutation at T4. Bones -> superior dragon bones solves Prayer forever. Infinite nature runes from ledger.',
-        'Larcenist at T5. Pickpocket elves at 85 Thieving (Tirannwn) — 100% success, 10x enhanced teleport crystals -> crystal shards. Converts to 50m Smithing/Crafting XP fast.',
-        'Unlock Fremennik. Duke Sucellus = Magus Ring (BiS mage ring, priority target). Vorkath for Dragonbone Necklace (prayer bonus for air capstone).',
-        'Train Slayer aggressively. Target 93 Slayer for Echo Thermy (Shadow Flame Quadrant + Devil\'s Element) — this is the core build weapon.',
-        'Grimoire at T6. Now you have ancients. Ice barrage for multi slayer. Keep Dragon Hunter Wand on standard, swap to ancients for content that suits it.',
-      ]
-    },
-    {
-      label: 'Phase 3 — Late League',
-      pts: '8,000 - 16,000+ pts',
-      color: 'var(--purple)',
-      steps: [
-        'Flow State at T7 (16x XP). Remaining skill grinds trivialised. Elf pickpocket with Larcenist = crystal shard engine for endless crystal armor.',
-        'Echo Thermy (93 Slayer, Kandarin): Shadow Flame Quadrant + Devil\'s Element. Build is now online — 3-tick, secondary hit, everything has 30% elemental weakness.',
-        'Echo DKS (Fremennik): V\'s Helmet — BiS for this build. Imbued slayer helm + free spec proc. Priority echo target.',
-        'Echo Hunllef (Tirannwn, if not already done): Crystal Blessing. Equip crystal body + legs while using Shadow Flame Quadrant = crystal armor set bonus applies to the staff + bonus magic accuracy/damage per piece.',
-        'Stack prayer bonus gear (Dragonbone Necklace + ring + crystal armor prayer bonus). At 51+ prayer bonus with Devil\'s Element making everything air-weak: air spell capstone = 100%+ chance to max hit. 8 active prayers = +56% magic damage.',
-        'Flask of Fervour at T8. Full setup complete. Begin Colosseum, Inferno, and endgame boss farming.',
-      ]
-    },
-    {
-      label: 'Echo Priority',
-      pts: 'When echo orb drops',
-      color: 'var(--cyan)',
-      steps: [
-        '1st: Echo Amoxliatl (Varlamore, low level) — Infernal Techatl. Always do this first.',
-        '2nd: Echo Hunllef (Tirannwn, CG) — Crystal Blessing. The sooner you have crystal armor effect on your staff the better.',
-        '3rd: Echo Thermy (Kandarin, 93 Slayer) — Shadow Flame Quadrant + Devil\'s Element. This is your endgame mage weapon. Priority once you hit 93 Slayer.',
-        '4th: Echo DKS (Fremennik) — V\'s Helmet. Best in slot helmet, free spec procs.',
-        'Skip: Echo Cerberus (Asgarnia — not your region), Echo GG (Morytania), Echo KBD (Wilderness), Echo Hespori (Kourend).',
-      ]
-    },
-  ];
-
-  const offStyles = [
-    {
-      name: 'Kraken',
-      style: 'Magic',
-      region: 'Kandarin',
-      req: '50 Slayer',
-      color: 'var(--blue)',
-      weapon: 'Trident of the Seas (early) -> Shadow Flame Quadrant (endgame)',
-      notes: [
-        'Trident drops at ~50 KC. Decent mage weapon all the way through mid-game.',
-        'Culling Spree guarantees at least one boss task per roll — Kraken is fast, high-volume, and easy to stack boss slayer points on.',
-        'Endgame: Shadow Flame Quadrant trivialises Kraken completely. 3-tick, secondary hit, auto-element selection.',
-        'Kraken is weak to water. Dragon Hunter Wand autocasts standard spells including water spells — valid until SFQ.',
-      ]
-    },
-    {
-      name: 'Thermonuclear Smoke Devil',
-      style: 'Magic',
-      region: 'Kandarin',
-      req: '93 Slayer',
-      color: 'var(--orange)',
-      weapon: 'Shadow Flame Quadrant + Devil\'s Element (the drops ARE the weapon)',
-      notes: [
-        'Echo Thermy is the source of your two core items: Shadow Flame Quadrant (1H staff, 3-tick, secondary hit, auto element) + Devil\'s Element (offhand, +6% magic strength, +30% elemental weakness to all targets).',
-        'Regular Thermy tasks are also great Slayer XP and lead directly to the echo orb.',
-        'With Grimoire: smoke dungeon gives Ancients access for free. Combine smoke spells with Kandarin gear for extra DPS on standard targets.',
-        'Air capstone synergy: Devil\'s Element makes everything air-weak. With 51+ prayer bonus, air spells max hit 100%+ of the time. +7% magic damage per active prayer (8 prayers = +56%).',
-      ]
-    },
-    {
-      name: 'Ranged (BOFA)',
-      style: 'Ranged',
-      region: 'Tirannwn',
-      req: 'Enhanced Crystal Weapon Seed (CG)',
-      color: 'var(--green)',
-      weapon: 'Bow of Faerdhinen (CG enhanced seed)',
-      notes: [
-        'BOFA is the best ranged weapon available to you. High accuracy, fast, always-on autocasting.',
-        'Use for content where mage is weak or for style variety on slayer tasks.',
-        'Crystal armor synergy: Crystal Blessing applies crystal set bonus to melee weapons too — wearing crystal armor while ranging with BOFA gives the crystal ranged bonuses as normal.',
-        'Pick up Blowpipe (Zulrah, Tirannwn) as an early ranged option before BOFA.',
-      ]
-    },
-  ];
-
-  const relicHtml = relics.map(r => `
-    <div style="display:flex;align-items:center;gap:0.6rem;padding:0.4rem 0.6rem;border-bottom:1px solid #1a1a1a;">
-      <span style="background:${r.color};color:#000;font-size:0.65rem;font-weight:700;padding:0.1rem 0.4rem;border-radius:10px;min-width:2rem;text-align:center;">T${r.tier}</span>
-      <span style="font-weight:600;color:var(--text);font-size:0.85rem;min-width:10rem;">${r.name}</span>
-      <span style="font-size:0.79rem;color:var(--text-dim);">${r.note}</span>
-    </div>`).join('');
-
-  const phaseHtml = phases.map(p => `
-    <div style="margin-bottom:0.8rem;">
-      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.35rem;">
-        <span style="background:${p.color};color:#000;font-size:0.65rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:10px;">${p.pts}</span>
-        <span style="font-weight:700;color:var(--text);font-size:0.85rem;">${p.label}</span>
-      </div>
-      ${p.steps.map((s,i) => `<div style="display:flex;gap:0.5rem;font-size:0.8rem;padding:0.2rem 0;border-bottom:1px solid #1a1a1a;"><span style="color:var(--text-dim);min-width:1.2rem;">${i+1}.</span><span>${s}</span></div>`).join('')}
-    </div>`).join('');
-
-  const offHtml = offStyles.map(o => `
-    <div style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:0.6rem;">
-      <div style="display:flex;align-items:center;gap:0.6rem;padding:0.45rem 0.8rem;background:var(--bg-dark);">
-        <span style="background:${o.color};color:#000;font-size:0.65rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:10px;">${o.style}</span>
-        <span style="font-weight:600;color:var(--text);">${o.name}</span>
-        <span style="font-size:0.75rem;color:var(--text-dim);margin-left:auto;">${o.region} &mdash; ${o.req}</span>
-      </div>
-      <div style="padding:0.45rem 0.8rem 0.5rem;">
-        <div style="font-size:0.79rem;color:var(--gold);margin-bottom:0.4rem;">Weapon: ${o.weapon}</div>
-        ${o.notes.map(n => `<div style="display:flex;gap:0.4rem;font-size:0.79rem;padding:0.15rem 0;border-bottom:1px solid #1a1a1a;"><span style="color:var(--cyan);flex-shrink:0;">-</span><span style="color:var(--text-dim);">${n}</span></div>`).join('')}
-      </div>
-    </div>`).join('');
-
-  const gear = [
-    ['Head',    "V's Helmet",               'Echo DKS, Fremennik. BiS — imbued slayer helm + free 0-cost spec on proc.'],
-    ['Body',    'Crystal Body',              'CG armor seed, Tirannwn. Crystal Blessing applies set bonus to SFQ when worn.'],
-    ['Legs',    'Crystal Legs',              'CG armor seed, Tirannwn. Same as above — wear both for full crystal bonus.'],
-    ['Weapon',  'Shadow Flame Quadrant',     'Echo Thermy, Kandarin (93 Slayer). 3-tick, secondary hit, auto-selects best element.'],
-    ['Offhand', "Devil's Element",           'Echo Thermy, Kandarin. +6% magic str, +30% elemental weakness to everything.'],
-    ['Ring',    'Magus Ring',                'Duke Sucellus, Fremennik. BiS mage ring.'],
-    ['Neck',    'Dragonbone Necklace',       'Vorkath, Fremennik. Prayer bonus for air capstone. Occult Necklace early (+10% magic dmg).'],
-    ['Feet',    'Echo Boots (charged)',      'Varlamore. Recoil on close hits, solid stats.'],
-    ['Cape',    'Fire Cape / Infernal Cape', 'Karamja. Infernal is endgame goal.'],
-    ['Early',   'Blue Moon Armor',           'Moons of Peril, Varlamore. BiS mage body/legs until crystal armor + Crystal Blessing online.'],
-    ['Early',   'Dragon Hunter Wand',        'Hueycoatl, Varlamore (65 Magic). Autocasts standard + ancients. Use until Shadow Flame Quadrant.'],
-  ];
-
-  return `<div class="card" style="margin-bottom:1.5rem;border:2px solid var(--gold);box-shadow:0 0 18px rgba(200,170,80,0.18);">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div style="display:flex;align-items:center;gap:0.7rem;">
-        <span style="background:var(--gold);color:#000;font-size:0.68rem;font-weight:900;padding:0.2rem 0.6rem;border-radius:10px;letter-spacing:1px;">MY BUILD</span>
-        <div>
-          <h3 style="color:var(--gold);margin:0;">Crystal Blessing Air/Smoke Mage</h3>
-          <div style="font-size:0.78rem;color:var(--text-dim);margin-top:0.15rem;">Magic &mdash; Varlamore + Karamja + Kandarin + Fremennik + Tirannwn</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:1rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold);border-radius:0 4px 4px 0;">
-      Shadow Flame Quadrant (3-tick, secondary hit) + Devil's Element (everything has 30% elemental weakness) + Crystal Blessing (crystal armor set bonus applies to the staff). Grimoire unlocks ancients without Desert. Air capstone: with 51+ prayer bonus and Devil's Element making everything air-weak, air spells max hit 100%+ of the time at +56% magic damage from 8 active prayers.
-    </div>
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
-      <div>
-        <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:0.4rem;">Relic Path</div>
-        ${relicHtml}
-      </div>
-      <div>
-        <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:0.4rem;">Gear</div>
-        ${gear.map(([slot, item, note]) => `<div style="display:flex;gap:0.5rem;font-size:0.78rem;padding:0.2rem 0;border-bottom:1px solid #1a1a1a;"><span style="color:var(--text-dim);min-width:5rem;">${slot}</span><span style="color:var(--text);font-weight:600;min-width:9rem;">${item}</span><span style="color:var(--text-dim);font-size:0.73rem;">${note}</span></div>`).join('')}
-      </div>
-    </div>
-
-    <div style="margin-bottom:1rem;">
-      <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--orange);margin-bottom:0.5rem;">Progression</div>
-      ${phaseHtml}
-    </div>
-
-    <div>
-      <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:0.5rem;">Off-Styles</div>
-      ${offHtml}
-    </div>
-  </div>`;
-}
-
-// ── Render "Broken Combos" video builds card ──
-function crBrokenCombosCard() {
-  const builds = [
-    {
-      name: 'Blind Bag Halberd',
-      style: 'Melee',
-      styleColor: 'var(--accent-glow)',
-      region: 'Mortania + Kandarin',
-      summary: 'Halberd at max 7-tile range. Every attack triggers blind bag at the same bonuses. Stagnant enemies (Bloat, ToB) take massive minimum hits.',
-      mechanics: [
-        '+12% max hit when attacking at max distance with melee',
-        '+3 minimum hit per tile of distance = 21 minimum hit at 7 tiles',
-        'Every blind bag hit inherits the 21 min hit and +12% max hit',
-        'Blind bag triggers once per attack (not per splat) — halberd blind bags do NOT require running up',
-        'Optional: layer 20% ranged echo chance on top for 28.8% echo total (cyclical)',
-        'Optional: ranged echo max hit triggers +25% on next melee swing',
-      ],
-      notes: 'Best against stagnant or large targets. Bloat can be attacked from around a corner at max range. Multiple Scythe variants (charged/uncharged/ornamented) each count as unique weapons for blind bag stacking.',
-      wip: false,
-    },
-    {
-      name: 'Shadow Regen Mage',
-      style: 'Magic',
-      styleColor: 'var(--purple)',
-      region: 'Desert (ToA for Shadow)',
-      summary: '2-tick Tumeken\'s Shadow with 110%+ rune regeneration. Every cast leeches HP and prayer. Near-permanent sustain at 188 HP with massive accuracy.',
-      mechanics: [
-        '2-tick Shadow cast speed via pact node',
-        '110%+ rune regeneration = guaranteed leech + small profit of runes every cast',
-        '195% accuracy increase from pact nodes',
-        '+8% magic damage (up to +27% in BIS — cap removed in leagues)',
-        'Overheal to 188 HP (+90% base HP from 3 overheal pacts)',
-        '5% per-tile chance to max roll accuracy (bonus at range)',
-        '~33-38 pact points for full build',
-      ],
-      notes: 'Every 1% magic damage on Shadow = 3% effective damage (4% in ToA). Can start with a partial 33-point version before unlocking all relics. No need to hit an elemental capstone since Shadow is the main weapon.',
-      wip: false,
-    },
-    {
-      name: 'Water Tank Thorns',
-      style: 'Magic / Tank',
-      styleColor: 'var(--blue)',
-      region: 'Any — AFK end-of-league pet farm',
-      summary: 'Water spells heal you on every cast via rune regen. Thorns + recoil + echo boots reflect 40+ damage when hit. Designed to AFK bosses while self-sustaining.',
-      mechanics: [
-        'Harmonized staff = 2-tick water spells; any other staff = 3-tick',
-        'Water wave regenerates 10 water runes + 7 air runes per cast = ~10 HP + 7 rolls of 15% bonus heal',
-        'Shield required (Elidinis Ward, Maladiction Ward, Anti-dragon shield) to enable thorns',
-        'Thorns + ring of suffering recoil + echo boots = 3 procs of ~20 damage on any hit taken',
-        'Overheal to 188 HP — want to take damage to proc thorns, so lower tank gear is intentional',
-        '130%+ accuracy across all styles — can wear some tank gear without losing much',
-        'Ice barrage variant: 6 water runes = 6 HP per cast; also hits multiple targets for stacked healing',
-      ],
-      notes: 'Designed for AFK boss pet farming at end of league. You want enemies to hit you to proc thorns. Full tank gear is counter-productive — moderate tankiness maximises reflect procs while water spells keep you alive. 188 HP gives large buffer for this.',
-      wip: false,
-    },
-  ];
-
-  const buildsHtml = builds.map(b => `
-    <div style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:0.7rem;">
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;padding:0.55rem 0.85rem;background:var(--bg-dark);">
-        <div style="display:flex;align-items:center;gap:0.6rem;">
-          <span style="background:${b.styleColor};color:#fff;padding:0.15rem 0.5rem;border-radius:8px;font-size:0.7rem;font-weight:700;">${b.style}</span>
-          <span style="font-weight:600;color:var(--text);font-size:0.9rem;">${b.name}</span>
-        </div>
-        <span style="font-size:0.75rem;color:var(--gold);">${b.region}</span>
-      </div>
-      <div style="padding:0.5rem 0.85rem 0.6rem;">
-        <div style="font-size:0.82rem;color:var(--text-dim);margin-bottom:0.5rem;font-style:italic;">${b.summary}</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;">
-          <div>
-            <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--cyan);margin-bottom:0.3rem;">Key Mechanics</div>
-            ${b.mechanics.map(m => `<div style="display:flex;gap:0.4rem;font-size:0.79rem;padding:0.18rem 0;border-bottom:1px solid #1a1a1a;"><span style="color:var(--green);flex-shrink:0;">+</span><span>${m}</span></div>`).join('')}
-          </div>
-          <div style="padding:0.5rem 0.7rem;background:var(--bg-dark);border-radius:4px;font-size:0.79rem;color:var(--text-dim);line-height:1.55;">
-            <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--gold);margin-bottom:0.3rem;">Notes</div>
-            ${b.notes}
-          </div>
-        </div>
-      </div>
-    </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Broken Pact Combos — 3 Builds</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">from <strong style="color:var(--text);">"These Demonic Pact Combos Are Completely BROKEN"</strong> &mdash; <span style="color:var(--green);">pre-launch theorycrafting stream</span></div>
-      </div>
-      <a href="https://youtu.be/moiC89NqLg0" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Watch Video &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      Three distinct pact build archetypes discussed on stream. Pre-launch theory &mdash; exact node paths subject to change once tree is live.
-    </div>
-    ${buildsHtml}
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Source: YouTube &mdash; Transcript extracted 2026-04-09</div>
-  </div>`;
-}
-
-// ── Render Overhealed Prayer Punching Mage build card ──
-function crOverhealedCard() {
-  const keyPoints = [
-    { label: 'Max HP', value: '188', color: 'var(--accent-glow)' },
-    { label: 'Style', value: 'Magic (Air / Shadow)', color: 'var(--blue)' },
-    { label: 'Regions', value: 'Varlamore + Kandarin required', color: 'var(--gold)' },
-    { label: 'Author', value: 'Reddit post (r/2007scape)', color: 'var(--text-dim)' },
-  ];
-  const stats = keyPoints.map(p => `<div style="background:var(--bg-dark);border:1px solid var(--border);border-radius:6px;padding:0.5rem 0.8rem;text-align:center;">
-    <div style="font-size:0.68rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.5px;">${p.label}</div>
-    <div style="font-size:0.88rem;font-weight:700;color:${p.color};margin-top:0.2rem;">${p.value}</div>
-  </div>`).join('');
-
-  const features = [
-    { icon: '+', color: 'var(--green)', text: '188 max HP via overheal mechanics' },
-    { icon: '+', color: 'var(--green)', text: 'Life &amp; prayer leech on every attack &mdash; self-sustaining in combat' },
-    { icon: '+', color: 'var(--green)', text: 'Completely ignores all enemy overhead prayers &mdash; no style swapping required' },
-    { icon: '+', color: 'var(--green)', text: 'Shadow every 2 ticks for burst damage' },
-    { icon: '+', color: 'var(--green)', text: 'Near-guaranteed max hits with air spells: sunfire armor + max prayer bonus + Kandarin elemental staff &amp; shield' },
-    { icon: '+', color: 'var(--green)', text: 'Air Capstone pact: 1% max-hit chance per prayer bonus, +7% dmg per active prayer' },
-  ];
-  const featureHtml = features.map(f => `<div style="display:flex;align-items:flex-start;gap:0.5rem;padding:0.3rem 0;font-size:0.83rem;border-bottom:1px solid #1a1a1a;">
-    <span style="color:${f.color};font-weight:700;flex-shrink:0;">${f.icon}</span>
-    <span>${f.text}</span>
-  </div>`).join('');
-
-  const pacts = [
-    { id: 'pm_airpray', label: 'Air Pray Leech', desc: 'Life & prayer leech on air spell hits' },
-    { id: 'pm_airpraydmg', label: 'Air Pray Damage', desc: '+7% damage per active prayer' },
-    { id: 'pm_aircap', label: 'Air Capstone', desc: '1% max-hit chance per prayer bonus (doubled vs air-weak enemies)' },
-  ];
-  const pactsHtml = pacts.map(p => `<div style="display:flex;align-items:flex-start;gap:0.5rem;padding:0.28rem 0;font-size:0.8rem;border-bottom:1px solid #1a1a1a;">
-    <span style="color:var(--cyan);font-weight:700;">*</span>
-    <div><span style="color:var(--text);">${p.label}</span> <span style="color:var(--text-dim);">&mdash; ${p.desc}</span></div>
-  </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Overhealed Prayer Punching Mage</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">by <strong style="color:var(--text);">Reddit community (r/2007scape)</strong> &mdash; <span style="color:var(--green);">Full build &amp; pact tree linked</span></div>
-      </div>
-      <a href="https://www.osrsleaguescountdown.io/tree?share=1wzkAyH8PACAwTAY-gIIRAAA&name=Overhealed%20Prayer%20Punching%20Mage" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Open Relic Tree &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--purple);border-radius:0 4px 4px 0;">
-      A tanky prayer-scaling magic build. Sit at 188 HP, leech life &amp; prayer from every spell, and ignore overheads entirely. Rotate Shadow (2-tick) for burst or air spells for near-guaranteed max hits using sunfire armor and max prayer bonus. Requires Kandarin for elemental staff &amp; shield.
-    </div>
-
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.5rem;margin-bottom:1rem;">${stats}</div>
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;">
-      <div>
-        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--green);margin-bottom:0.4rem;">Key Features</div>
-        ${featureHtml}
-      </div>
-      <div>
-        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--cyan);margin-bottom:0.4rem;">Core Pacts</div>
-        ${pactsHtml}
-        <div style="margin-top:0.8rem;padding:0.5rem 0.7rem;background:var(--bg-dark);border:1px solid var(--border);border-radius:6px;">
-          <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--gold);margin-bottom:0.3rem;">Gear Setup</div>
-          <div style="font-size:0.8rem;display:flex;flex-direction:column;gap:0.2rem;">
-            <div style="color:var(--text-dim);">- Sunfire armor (Varlamore)</div>
-            <div style="color:var(--text-dim);">- Elemental staff (Kandarin)</div>
-            <div style="color:var(--text-dim);">- Kandarin shield for pray bonus</div>
-            <div style="color:var(--text-dim);">- Tumeken's Shadow (2-tick burst)</div>
-            <div style="color:var(--text-dim);">- Max prayer bonus gear</div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Source: r/2007scape &mdash; Full relic/pact tree at osrsleaguescountdown.io &mdash; 2026-04-08</div>
-  </div>`;
-}
-
-// ── Render Laef's seeded card (tier-structured) ──
-function crLaefCard() {
-  const tiers = [
-    {
-      label: 'Tier I', title: 'Early Money & Hunter', target: '~600 pts', color: 'var(--green)',
-      steps: [
-        { action: 'Complete League Tutorial tasks', note: 'Opens Leagues menu and rewards initial points' },
-        { action: 'Pickpocket Citizens and Bakery Stalls for coins', note: "Don't open coin pouches yet - save for bulk-open task" },
-        { action: 'Gather tools and supplies from shops', note: 'Pickaxe, axe, fishing rod, net, etc.' },
-        { action: 'Train Thieving, Crafting, Fishing, Mining for tasks', note: 'Multi-skill early for tier point progress' },
-        { action: 'Reach ~600 League Points', note: 'Unlocks Tier II relic choice' },
-      ]
-    },
-    {
-      label: 'Tier II', title: 'Hunter Rumours & Wealthy Citizens', target: '~1500 pts', color: 'var(--blue)',
-      steps: [
-        { action: 'Unlock your Tier II Relic', note: '' },
-        { action: 'Train Thieving to 50', note: 'Unlocks Stealing Valuables minigame' },
-        { action: 'Complete Novice Hunter Rumours', note: '' },
-        { action: 'Complete Adept Hunter Rumours', note: '' },
-        { action: 'Complete Expert Hunter Rumours', note: '' },
-        { action: 'Complete 50 Hunter Rumours total', note: 'Major reward milestone' },
-        { action: 'Accumulate Blessed Bone Shards', note: 'Save for Prayer training in Tier III' },
-        { action: 'Reach ~1500 League Points', note: 'Unlocks Tier III relic choice' },
-      ]
-    },
-    {
-      label: 'Tier III', title: 'Prayer & High Alchemy', target: 'Combat prep', color: 'var(--purple)',
-      steps: [
-        { action: 'Unlock your Tier III Relic', note: '' },
-        { action: 'Obtain Steel / Mithril / Adamant combat gear', note: '' },
-        { action: 'Train 30 Prayer via dragon bone burial', note: '' },
-        { action: 'Reach 55 Magic via Low Level Alchemy', note: '' },
-        { action: 'Prepare for combat-focused activities', note: '' },
-      ]
-    },
-  ];
-
-  const tierHtml = tiers.map(t => `
-    <div style="margin-bottom:0.7rem;border:1px solid var(--border);border-radius:6px;overflow:hidden;">
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:0.5rem 0.8rem;background:var(--bg-dark);">
-        <div style="display:flex;align-items:center;gap:0.6rem;">
-          <span style="background:${t.color};color:#fff;padding:0.15rem 0.5rem;border-radius:8px;font-size:0.7rem;font-weight:700;">${t.label}</span>
-          <span style="font-weight:600;color:var(--text);font-size:0.9rem;">${t.title}</span>
-        </div>
-        <span style="font-size:0.75rem;color:var(--gold);">Target: ${t.target}</span>
-      </div>
-      <div style="padding:0.4rem 0.8rem 0.5rem;">
-        ${t.steps.map(s => `<div style="display:flex;gap:0.5rem;padding:0.28rem 0;border-bottom:1px solid #1e1e1e;font-size:0.82rem;">
-          <span style="color:var(--text-dim);flex-shrink:0;">-</span>
-          <span>${s.action}${s.note ? `<span style="color:var(--text-dim);font-size:0.77rem;"> &mdash; ${s.note}</span>` : ''}</span>
-        </div>`).join('')}
-      </div>
-    </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Laef's Starting Guide</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">by <strong style="color:var(--text);">Laef</strong> &mdash; <span style="color:var(--green);">Universal route (works with any relics / areas)</span></div>
-      </div>
-      <a href="https://oldschool.runescape.wiki/w/Guide:Leagues:_Demonic_pacts_starting_guide_by_Laef" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Wiki Guide &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      Tier I &rarr; IV progression guide. Designed to be universal &mdash; works regardless of chosen relics or areas. Culminates in obtaining Fire Cape. Skilling and combat paths diverge at Tier IV.
-    </div>
-    ${tierHtml}
-    <div style="border:1px solid var(--border);border-radius:6px;overflow:hidden;">
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:0.5rem 0.8rem;background:var(--bg-dark);">
-        <div style="display:flex;align-items:center;gap:0.6rem;">
-          <span style="background:var(--accent);color:#fff;padding:0.15rem 0.5rem;border-radius:8px;font-size:0.7rem;font-weight:700;">Tier IV+</span>
-          <span style="font-weight:600;color:var(--text);font-size:0.9rem;">Choose Your Path &rarr; Fire Cape</span>
-        </div>
-        <span style="font-size:0.75rem;color:var(--gold);">Goal: Fire Cape</span>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;">
-        <div style="padding:0.55rem 0.8rem;border-right:1px solid var(--border);">
-          <div style="font-size:0.72rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.4rem;">Skilling Route</div>
-          <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.22rem;">
-            <div>- Karamja region tasks &amp; diary completion</div>
-            <div>- Fishing, Mining, Woodcutting progression</div>
-            <div>- Complete achievement diaries</div>
-          </div>
-        </div>
-        <div style="padding:0.55rem 0.8rem;">
-          <div style="font-size:0.72rem;color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.4rem;">Combat Route</div>
-          <div style="font-size:0.82rem;display:flex;flex-direction:column;gap:0.22rem;">
-            <div>- Slayer training with Chaeldar</div>
-            <div>- Defeat Sulphur Nagua for equipment</div>
-            <div>- Attempt Moons of Peril boss</div>
-            <div>- Build toward Fight Caves / Fire Cape</div>
-          </div>
-        </div>
-      </div>
-      <div style="padding:0.35rem 0.8rem;background:rgba(192,57,43,0.08);border-top:1px solid var(--accent-dim);font-size:0.78rem;color:var(--accent-glow);font-weight:600;">Both routes converge on Fire Cape as the primary goal</div>
-    </div>
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Source: <a href="https://oldschool.runescape.wiki/w/Guide:Leagues:_Demonic_pacts_starting_guide_by_Laef" target="_blank" rel="noopener" style="color:var(--text-dim);">oldschool.runescape.wiki</a> &mdash; Snapshot: 2026-04-08</div>
-  </div>`;
-}
 
 // ── Render a generic CSV-imported card ──
 function crGenericCard(route) {
@@ -7409,242 +7314,13 @@ function crGenericCard(route) {
   </div>`;
 }
 
-// ── Dad Build Route card ──
-function crDadRouteCard() {
-  const phases = [
-    { label: 'Phase 1 — Spawn', pts: '0 pts', color: 'var(--green)', relic: 'T1 Endless Harvest', steps: [
-      ['custom',      'Pick Endless Harvest relic immediately', 'do this before anything else'],
-      ['gear',        'Buy steel axe + steel pickaxe + air staff from Civitas shops', ''],
-      ['exploration', 'Grab tinderbox + knife from general store', ''],
-      ['skilling',    'Chop a log and light it', 'equip tasks + FM'],
-      ['skilling',    'Mine copper + tin ore at Stone Cutter Outpost', 'easy tasks'],
-      ['quest',       'Complete A Ribbiting Tale quest', '80 pts — biggest early win'],
-      ['exploration', 'Hunter Guild: pick 5 eclipse reds', 'tasks + sell for GP'],
-      ['exploration', 'Winery: fill grape barrel, sell eclipse reds', '30 pts + cash'],
-      ['skilling',    'Mixology: investigate Metzlan on top floor', 'medium task'],
-      ['skilling',    'Fletch 1000 arrow shafts', '30 pts'],
-      ['skilling',    'Make a shortbow, smelt a bronze bar', 'easy tasks'],
-      ['skilling',    'Sawmill: make a plank', 'easy task'],
-      ['gear',        'Buy orange dye, dye cape and equip', 'easy task'],
-      ['combat',      'Gemstone crabs: push to combat level 30', 'safe, 10 min AFK ok'],
-      ['skilling',    'Catch shrimp on east coast', 'easy fishing tasks'],
-      ['skilling',    'Farm shop: buy rake + compost, rake 1 weed', 'easy task'],
-      ['skilling',    'Milk dairy buffalo, shear an alpaca, pick sweetcorn', 'easy tasks'],
-      ['exploration', 'Quetzal: tele to Tal Teklan + Auburnvale', 'easy tasks'],
-      ['skilling',    'Chop and burn 42 oak logs', 'WC + FM levels + tasks'],
-    ]},
-    { label: 'Phase 2 — T2 Hotfoot', pts: '750 pts', color: 'var(--cyan)', relic: 'T2 Hotfoot', steps: [
-      ['custom',      'Pick Hotfoot at 750 pts', 'smithing + cooking now AFK forever'],
-      ['skilling',    'Dragon Nest east of Talaclon: water spells on dragons', 'magic XP + combat tasks'],
-      ['combat',      'Gemstone crabs: push to 50+ combat stats', '10 min AFK ok here'],
-      ['skilling',    'Mine iron ore — Hotfoot auto-smelts in background', 'no action needed'],
-      ['boss',        'Moons of Peril (70+ combat): kill for Blue Moon armor + seeds', '30-80 pts per CA'],
-      ['boss',        'Hueycoatl at 65 Magic: farm for Dragon Hunter Wand', 'BiS early mage weapon'],
-      ['exploration', 'Chain easy Varlamore diary tasks', 'many are quick equip/location tasks'],
-      ['skilling',    'Termite agility course at 50 Agility: collect termites', '10k GP each, good cash'],
-    ]},
-    { label: 'Phase 3 — T3 Evil Eye', pts: '1,500 pts', color: 'var(--purple)', relic: 'T3 Evil Eye', steps: [
-      ['custom',      'Pick Evil Eye at 1,500 pts', 'boss teleports + near-bank access'],
-      ['quest',       'Heart of Darkness quest in Tapoic dungeon', 'required for Echo Amoxliatl'],
-      ['boss',        'Echo Amoxliatl: bring demonbane weapon', 'Infernal Techatl drop'],
-      ['boss',        'Moons of Peril: complete full Blue Moon armor set', 'mage armor until late game'],
-      ['exploration', 'Unlock second region', 'Kandarin recommended'],
-      ['boss',        'Chain Moons CAs with Evil Eye: tele in, kill, tele out', 'zero walk time'],
-      ['combat',      'Start slayer at 40+ Slayer', 'combat tasks + progression'],
-    ]},
-    { label: "Phase 4 — T4 Butler's Bell", pts: '2,500 pts', color: 'var(--gold)', relic: "T4 Butler's Bell", steps: [
-      ['custom',      "Pick Butler's Bell at 2,500 pts", ''],
-      ['custom',      'Set Butler: flax to bowstrings (Crafting) + herbs to unfinished potions (Herblore)', 'background from now on'],
-      ['combat',      'Push combat stats to 70s: attack, strength, defence, magic', 'better tasks + boss access'],
-      ['boss',        'Moons of Peril: all 3 moons, multiple CA tiers', 'high point density'],
-      ['boss',        'Hueycoatl CAs: kill count milestones', '80 pts per step'],
-      ['combat',      'Slayer tasks: chain CA completions on kills', 'each CA tier = 80-200 pts'],
-      ['skilling',    'Collect potion secondaries when convenient', 'finish unfinished pots from Bell'],
-      ['exploration', 'Medium tasks in Varlamore + unlocked regions', '30 pts each'],
-    ]},
-    { label: 'Phase 5 — T5 Soul Harvest', pts: '5,000 pts', color: 'var(--orange)', relic: 'T5 Soul Harvest', steps: [
-      ['custom',      'Pick Soul Harvest at 5,000 pts', 'kills now passively solve Prayer + Runecrafting'],
-      ['skilling',    'Offer soul shards at Tithe Map bowl for Prayer XP', 'no bone runs ever'],
-      ['skilling',    'Use shards as pure essence for Runecrafting', 'passive RC from PVM'],
-      ['combat',      'Slayer: push to 75+ Slayer for superiors', 'superior spawns = elite clue engine'],
-      ['boss',        'Boss CA chains with Evil Eye: tele, kill, complete, repeat', 'very fast cycling'],
-      ['combat',      "Do elite clue scrolls immediately on drop", "200 pts each, don't hoard"],
-      ['boss',        'Fortis Colosseum if combat is ready', 'very high CA point density'],
-    ]},
-    { label: 'Phase 6 — T6 Culling Spree', pts: '8,000 pts', color: 'var(--blue)', relic: 'T6 Culling Spree', steps: [
-      ['custom',      'Pick Culling Spree at 8,000 pts', '3 task choices, boss task always available'],
-      ['combat',      'Slayer: always pick boss task from the 3 choices', 'boss points stack fast'],
-      ['combat',      'Set kill count to 200 for every boss task', 'max kills per task'],
-      ['combat',      'Superior spawns: 50% chain on death, each drops 1-3 elite clues', '200 pts per clue'],
-      ['combat',      'Do elite clues immediately — 200 pts + chance at master clue', 'master = 400 pts'],
-      ['combat',      'Aim for superior chains: kill, 50% spawn, kill, repeat', 'RNG point jackpot'],
-      ['boss',        'Stack multiple CAs per boss visit: each tier = 80-200 pts', ''],
-      ['exploration', 'Open casket stacks together: equip items for tasks on open', ''],
-    ]},
-    { label: 'Phase 7 — Push to T7', pts: '8,000 to 16,000 pts', color: 'var(--accent-glow)', relic: 'Active grind — no AFK', steps: [
-      ['combat',      'Boss slayer loop: 200 kills, complete CAs, get next task', 'Culling Spree makes this fast'],
-      ['boss',        'Moons of Peril hard + elite CAs', '80-200 pts each'],
-      ['boss',        'Colosseum: CA for each wave milestone', 'high value, Evil Eye tele direct'],
-      ['combat',      'Elite clue scroll grind from superior chains', '200 pts each, masters = 400'],
-      ['boss',        'Vardorvis, Hueycoatl, Moons hard CA tiers: complete every step', ''],
-      ['boss',        'Inferno: attempt when ready', 'infernal cape CA = 400 pts'],
-      ['custom',      '*** HIT 16,000 pts — Pick Flow State ***', ''],
-    ]},
-    { label: 'Phase 8 — AFK Mode Begins', pts: '16,000 pts+', color: 'var(--green)', relic: 'T7 Flow State ONLINE', steps: [
-      ['custom',      'Pick Flow State — NOW is when major AFK starts', ''],
-      ['skilling',    'AFK teak trees with rune axe', '5m XP/hr at 2-tick, WC + FM together'],
-      ['skilling',    'AFK iron ore mining', 'Hotfoot auto-smelts, bars auto-bank'],
-      ['custom',      'Set 25-min phone timer, come back and click', 'Endless Harvest + Flow State = idle gains'],
-      ['custom',      "Set Butler's Bell to Crafting overnight", '5.7m XP/day passively'],
-      ['skilling',    'Offer stockpiled soul shards at Tithe Map in bulk', 'all that Prayer XP saved up'],
-      ['skilling',    'Construction: use Bell-gathered planks in 1 focused session', 'fast at 16x XP'],
-      ['boss',        'Echo boss runs with full efficiency', 'Evil Eye tele, Flask of Fervour safety net'],
-    ]},
-  ];
-
-  const catColor = { combat:'var(--accent-glow)', skilling:'var(--green)', boss:'var(--orange)', quest:'var(--cyan)', gear:'var(--gold)', exploration:'var(--purple)', custom:'var(--text-dim)' };
-
-  const rawRoute = phases.map(p => {
-    const header = '## ' + p.label + ' \u2014 ' + p.relic;
-    const steps = p.steps.map(([cat, text, note]) => '[' + cat + '] ' + text + (note ? ' // ' + note : '')).join('\n');
-    return header + '\n' + steps;
-  }).join('\n\n');
-
-  const phaseHtml = phases.map(p => `
-    <div style="margin-bottom:0.7rem;">
-      <div style="display:flex;align-items:center;gap:0.6rem;padding:0.35rem 0.7rem;background:var(--bg-dark);border-radius:4px 4px 0 0;border:1px solid var(--border);border-bottom:none;">
-        <span style="background:${p.color};color:#000;font-size:0.63rem;font-weight:700;padding:0.1rem 0.4rem;border-radius:8px;">${p.pts}</span>
-        <span style="font-weight:700;font-size:0.83rem;color:var(--text);">${p.label}</span>
-        <span style="margin-left:auto;font-size:0.72rem;color:${p.color};">${p.relic}</span>
-      </div>
-      <div style="border:1px solid var(--border);border-radius:0 0 4px 4px;overflow:hidden;">
-        ${p.steps.map(([cat, text, note], i) => `<div style="display:flex;gap:0.5rem;align-items:baseline;padding:0.28rem 0.7rem;font-size:0.79rem;${i % 2 === 1 ? 'background:rgba(0,0,0,0.15);' : ''}border-bottom:1px solid #1a1a1a;"><span style="background:${catColor[cat]||'var(--text-dim)'};color:#000;font-size:0.6rem;font-weight:700;padding:0.05rem 0.35rem;border-radius:6px;flex-shrink:0;">${cat}</span><span style="flex:1;">${text}</span>${note ? '<span style="color:var(--text-dim);font-size:0.72rem;flex-shrink:0;">' + note + '</span>' : ''}</div>`).join('')}
-      </div>
-    </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">Dad Build \u2014 Route to T7</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">No major AFK until Flow State. Active task chaining the whole way.</div>
-      </div>
-      <button onclick="navigator.clipboard.writeText(${JSON.stringify(rawRoute)}).then(()=>{const b=event.currentTarget;b.textContent='Copied!';setTimeout(()=>b.textContent='Copy for Route Planner',1800)})" style="background:var(--accent-dim);color:#fff;border:none;border-radius:4px;padding:0.3rem 0.75rem;font-size:0.82rem;cursor:pointer;font-family:inherit;">Copy for Route Planner</button>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      Paste into <strong style="color:var(--text);">Route Planner tab &rarr; Bulk Import &rarr; Import Route (Replace All)</strong>.
-    </div>
-    ${phaseHtml}
-  </div>`;
-}
-
-// ── Dad Build card ──
-function crDadBuildCard() {
-  const relics = [
-    {
-      tier: 1, name: 'Endless Harvest', color: 'var(--green)',
-      solves: 'Mining, Fishing, Woodcutting, Firemaking, Fletching',
-      why: 'AFK gathering that never stops. Resources auto-banked. Double yield + double XP. Set a 25-min timer on your phone, come back and click. Fishing spots move and your character follows — passive Agility XP too.',
-    },
-    {
-      tier: 2, name: 'Hotfoot', color: 'var(--cyan)',
-      solves: 'Agility (passive), Smithing (auto-smelt), Cooking (auto-cook)',
-      why: 'Agility trains itself from running around. Auto-cooks every fish you catch, auto-smelts every ore you mine. Termite agility course in Varlamore (50 Agility) drops 10k GP per termite — easy early cash for runes. Pairs directly with Endless Harvest (fish + ore already flowing in).',
-    },
-    {
-      tier: 3, name: 'Evil Eye', color: 'var(--purple)',
-      solves: 'Boss access + de-facto bank proximity',
-      why: "Teleport to any boss or raid entrance in the CA list — Hueycoatl in Varlamore has a bank right there. Moons of Peril has 3 bosses, each reachable instantly. Saves ~90 walks over a 30-kill grind. Also functions close to Bank Heist for most content.",
-    },
-    {
-      tier: 4, name: "Butler's Bell", color: 'var(--gold)',
-      solves: 'Herblore, Crafting, Construction',
-      why: "THE dad relic. Gathers and processes resources while you're logged out, sleeping, or on a business trip. Set it on Herblore (herbs -> unfinished potions) + Crafting (flax -> bowstrings = 240k XP/hr = 5.7m XP/day). 7-8 days logged out = 50m Crafting. Construction: let it make planks, log in for 1 hr at 12m XP/hr, done. Solves 3 skills without logging in.",
-    },
-    {
-      tier: 5, name: 'Soul Harvest', color: 'var(--orange)',
-      solves: 'Prayer + Runecrafting',
-      why: "Kills drop soul shards (from bones/ashes). Shards = Prayer XP at the Tithe Map bowl OR pure essence for Runecraft. Solves 2 skills vs Larcenist's 1. Prayer is actually useful for PVM. Thieving is already fast in leagues — don't waste a relic slot on it.",
-    },
-    {
-      tier: 6, name: 'Flexible — see notes', color: 'var(--text-dim)',
-      solves: 'Depends on your regions and packs',
-      why: "Creator picks Culling Spree (boss slayer points, slayer helm effect for big hits, superior chain spawns, elite clues). Pick Grimoire if you need ancients and skipped Desert. Pick Eternal Sustenance if you want infinite food for hard PVM. No wrong answer — choose based on your build.",
-    },
-    {
-      tier: 7, name: 'Flow State', color: 'var(--blue)',
-      solves: 'Doubles speed of everything',
-      why: "All gathering/skilling actions go to 2-tick. Mining: 3t -> 2t (+50% XP). WC: 4t -> 2t (double speed). Smithing: 5t -> 2t. Alchemy: 5t -> 2t. Saves 37 hours across all 50m XP grinds. If going for 200m WC: 5m XP/hr with rune axe on teaks. Synergises with Endless Harvest — now you're gathering at double speed.",
-    },
-  ];
-
-  const skillMap = [
-    { skill: 'Mining',       icon: '⛏', relic: 'Endless Harvest', color: 'var(--green)' },
-    { skill: 'Fishing',      icon: '🎣', relic: 'Endless Harvest', color: 'var(--green)' },
-    { skill: 'Woodcutting',  icon: '🪓', relic: 'Endless Harvest', color: 'var(--green)' },
-    { skill: 'Firemaking',   icon: '🔥', relic: 'Endless Harvest', color: 'var(--green)' },
-    { skill: 'Fletching',    icon: '🏹', relic: 'Endless Harvest', color: 'var(--green)' },
-    { skill: 'Agility',      icon: '🏃', relic: 'Hotfoot (passive)', color: 'var(--cyan)' },
-    { skill: 'Smithing',     icon: '🔨', relic: 'Hotfoot (auto-smelt)', color: 'var(--cyan)' },
-    { skill: 'Cooking',      icon: '🍖', relic: 'Hotfoot (auto-cook)', color: 'var(--cyan)' },
-    { skill: 'Herblore',     icon: '🌿', relic: "Butler's Bell", color: 'var(--gold)' },
-    { skill: 'Crafting',     icon: '💎', relic: "Butler's Bell (bowstrings)", color: 'var(--gold)' },
-    { skill: 'Construction', icon: '🏠', relic: "Butler's Bell (planks)", color: 'var(--gold)' },
-    { skill: 'Prayer',       icon: '🙏', relic: 'Soul Harvest (shards)', color: 'var(--orange)' },
-    { skill: 'Runecrafting', icon: '🔮', relic: 'Soul Harvest (essence)', color: 'var(--orange)' },
-    { skill: 'Combat stats', icon: '⚔', relic: 'AFK Gemstone crabs (10m AFK)', color: 'var(--text-dim)' },
-    { skill: 'Thieving',     icon: '🗝', relic: 'Train manually — already fast', color: 'var(--text-dim)' },
-    { skill: 'Hunter',       icon: '🦎', relic: 'Do rumour tasks — not worth a relic', color: 'var(--text-dim)' },
-    { skill: 'Farming',      icon: '🌱', relic: 'PVM drops (raid seeds, Moons drops)', color: 'var(--text-dim)' },
-    { skill: 'Slayer',       icon: '💀', relic: 'Culling Spree if taken (faster tasks)', color: 'var(--text-dim)' },
-  ];
-
-  const relicRows = relics.map(r => `
-    <div style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:0.5rem;">
-      <div style="display:flex;align-items:center;gap:0.6rem;padding:0.4rem 0.8rem;background:var(--bg-dark);">
-        <span style="background:${r.color};color:#000;font-size:0.65rem;font-weight:700;padding:0.1rem 0.4rem;border-radius:10px;min-width:1.8rem;text-align:center;">T${r.tier}</span>
-        <span style="font-weight:700;color:var(--text);font-size:0.88rem;">${r.name}</span>
-        <span style="font-size:0.72rem;color:var(--cyan);margin-left:auto;">Solves: ${r.solves}</span>
-      </div>
-      <div style="padding:0.35rem 0.8rem 0.45rem;font-size:0.79rem;color:var(--text-dim);">${r.why}</div>
-    </div>`).join('');
-
-  const skillRows = skillMap.map(s => `
-    <div style="display:flex;align-items:center;gap:0.5rem;padding:0.22rem 0;border-bottom:1px solid #1a1a1a;font-size:0.79rem;">
-      <span style="min-width:6.5rem;color:var(--text);font-weight:600;">${s.skill}</span>
-      <span style="color:${s.color};">${s.relic}</span>
-    </div>`).join('');
-
-  return `<div class="card" style="margin-bottom:1.5rem;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">
-      <div>
-        <h3 style="color:var(--gold);">The Dad Build</h3>
-        <div style="font-size:0.8rem;color:var(--text-dim);margin-top:0.2rem;">by <strong style="color:var(--text);">YouTube</strong> &mdash; <span style="color:var(--cyan);">any regions, low-effort AFK, slow and steady</span></div>
-      </div>
-      <a href="https://youtu.be/aKRCTQGVsK4" target="_blank" rel="noopener" style="color:var(--blue);font-size:0.82rem;text-decoration:none;border:1px solid var(--blue);padding:0.25rem 0.6rem;border-radius:4px;white-space:nowrap;">Watch Video &rarr;</a>
-    </div>
-    <div style="font-size:0.8rem;color:var(--text-dim);margin-bottom:0.9rem;padding:0.5rem 0.75rem;background:var(--bg-dark);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;">
-      For players who can't play a lot. Region-agnostic relic path. AFK gathering + offline processing = progress while you sleep. Gemstone crabs handle combat. 13 of 23 skills fully solved by T7 without active play. T8 not covered — pick Minion (AFK combat looting) or Flask of Fervour (safety net).
-    </div>
-    <div style="display:grid;grid-template-columns:2fr 1fr;gap:1rem;">
-      <div>
-        <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:0.5rem;">Relic Choices</div>
-        ${relicRows}
-      </div>
-      <div>
-        <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:0.5rem;">Skills Solved</div>
-        ${skillRows}
-      </div>
-    </div>
-    <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text-dim);text-align:right;">Source: YouTube &mdash; Transcript extracted 2026-04-11</div>
-  </div>`;
-}
 
 // ── Render all routes ──
 function crRenderAll() {
   const container = document.getElementById('crRoutesContainer');
   if (!container) return;
   const stored = crLoad();
-  container.innerHTML = crMyBuildCard() + crDadBuildCard() + crDadRouteCard() + crFigmentCard() + crLaefCard() + crBrokenCombosCard() + crOverhealedCard() + crEchoBossBuildsCard() + stored.map(crGenericCard).join('');
+  container.innerHTML = stored.map(crGenericCard).join('');
 }
 
 // ── Import form logic ──
